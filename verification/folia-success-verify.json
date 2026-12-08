@@ -1,0 +1,95 @@
+{
+  "target": "Folia 1.21.11-14 / BetterModel 3.5.1",
+  "checks": [
+    "logout failure fixture joins",
+    "committed offline deposit is not refunded",
+    "committed offline deposit remains in cargo",
+    "no probe errors"
+  ],
+  "errors": [],
+  "states": [
+    {
+      "plane": {
+        "id": "2c4f1d65-242a-42a6-b005-90bda45517b8",
+        "owner": "b1a3f51e-ff8f-39e0-8c61-b0be9818651f",
+        "type": "biplane",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 8.5,
+        "y": -59.9,
+        "z": 8.5,
+        "yaw": 0,
+        "fuel": 0,
+        "health": 100,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [
+          "rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABXQAAj09dAALRGF0YVZlcnNpb250AAJpZHQABWNvdW50dAAOc2NoZW1hX3ZlcnNpb251cQB+AAYAAAAFdAAeb3JnLmJ1a2tpdC5pbnZlbnRvcnkuSXRlbVN0YWNrc3IAEWphdmEubGFuZy5JbnRlZ2VyEuKgpPeBhzgCAAFJAAV2YWx1ZXhyABBqYXZhLmxhbmcuTnVtYmVyhqyVHQuU4IsCAAB4cAAAEj90ABFtaW5lY3JhZnQ6ZGlhbW9uZHNxAH4ADwAAAAFxAH4AEw=="
+        ],
+        "dye": "white",
+        "banner": "",
+        "slots": {},
+        "boilerFuel": [
+          0
+        ]
+      },
+      "flight": {
+        "vx": 0,
+        "vertical": 0,
+        "vz": 0,
+        "yaw": 0,
+        "pitch": -2.7447581,
+        "throttle": 0,
+        "enginePower": 0,
+        "xInput": 0,
+        "yInput": 0,
+        "zInput": 0,
+        "lastZ": 0,
+        "roll": 0,
+        "waterLevel": 0
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "playerPitch": 0,
+      "exhaustion": 0,
+      "riding": false,
+      "inside": false,
+      "playerY": -59.48500900150875,
+      "inventory": [],
+      "playerZ": 5.5,
+      "food": 20,
+      "carrierPitch": -2.7447581,
+      "nativeInput": {
+        "forward": false,
+        "jump": false,
+        "shift": false,
+        "backward": false
+      },
+      "id": "2c4f1d65-242a-42a6-b005-90bda45517b8",
+      "carrierVelocity": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "messages": [
+    "",
+    " [!] New BetterModel release found: 3.7.1\n [!] New BetterModel snapshot found: 3.7.2-SNAPSHOT-548",
+    "PROBE_STATE {\"plane\":{\"id\":\"2c4f1d65-242a-42a6-b005-90bda45517b8\",\"owner\":\"b1a3f51e-ff8f-39e0-8c61-b0be9818651f\",\"type\":\"biplane\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":8.5,\"y\":-59.9,\"z\":8.5,\"yaw\":0.0,\"fuel\":0.0,\"health\":100.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[\"rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABXQAAj09dAALRGF0YVZlcnNpb250AAJpZHQABWNvdW50dAAOc2NoZW1hX3ZlcnNpb251cQB+AAYAAAAFdAAeb3JnLmJ1a2tpdC5pbnZlbnRvcnkuSXRlbVN0YWNrc3IAEWphdmEubGFuZy5JbnRlZ2VyEuKgpPeBhzgCAAFJAAV2YWx1ZXhyABBqYXZhLmxhbmcuTnVtYmVyhqyVHQuU4IsCAAB4cAAAEj90ABFtaW5lY3JhZnQ6ZGlhbW9uZHNxAH4ADwAAAAFxAH4AEw\\u003d\\u003d\"],\"dye\":\"white\",\"banner\":\"\",\"slots\":{},\"boilerFuel\":[0]},\"flight\":{\"vx\":0.0,\"vertical\":0.0,\"vz\":0.0,\"yaw\":0.0,\"pitch\":-2.7447581,\"throttle\":0.0,\"enginePower\":0.0,\"xInput\":0.0,\"yInput\":0.0,\"zInput\":0.0,\"lastZ\":0.0,\"roll\":0.0,\"waterLevel\":0.0},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"playerPitch\":0.0,\"exhaustion\":0.0,\"riding\":false,\"inside\":false,\"playerY\":-59.48500900150875,\"inventory\":[],\"playerZ\":5.5,\"food\":20,\"carrierPitch\":-2.7447581,\"nativeInput\":{\"forward\":false,\"jump\":false,\"shift\":false,\"backward\":false},\"id\":\"2c4f1d65-242a-42a6-b005-90bda45517b8\",\"carrierVelocity\":[0.0,0.0,0.0]}"
+  ],
+  "menus": [],
+  "jarSha": "178adf4021d6360f66e3201c909d5b765c6e792a234f5599099a9ddf4c738826",
+  "fixture": {
+    "id": "2c4f1d65-242a-42a6-b005-90bda45517b8",
+    "tempPath": "C:\\Users\\VOS-User\\Documents\\Codex\\2026-11-17\\l-l\\work\\aircraft-runtime\\plugins\\CloudAircraft\\aircraft\\2c4f1d65-242a-42a6-b005-90bda45517b8.tmp"
+  }
+}

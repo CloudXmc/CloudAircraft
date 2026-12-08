@@ -1,0 +1,7 @@
+{
+  "core": "Folia 1.21.11-14 529aabc",
+  "method": "MinecraftServer.fuelValues().fuelItems() and burnDuration(new ItemStack(item)); isolated development probe only",
+  "core_sha256": "6bfd94ffd8649cf416d247e849214667ac91759699a4c3536eef2307277c4e33",
+  "count": 280,
+  "values_sha256": "10a11131ec821f141c5fec5083966efdd25eef74661a861b1a2135af2ef08344"
+}

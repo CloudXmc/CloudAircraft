@@ -1,0 +1,152 @@
+[
+  {
+    "file": "entity/InventoryVehicleEntity.java",
+    "method": "getGroundDecay",
+    "sha256": "2df554d62ed7277632e2c3fdbfc53b6c61581d7accf6a911080b9e33d81ea499"
+  },
+  {
+    "file": "entity/InventoryVehicleEntity.java",
+    "method": "getWaterDecay",
+    "sha256": "bf298cf4ca326d72924fd232dd1e4f18823c40c75703d0f1f1544896a3444ea1"
+  },
+  {
+    "file": "entity/InventoryVehicleEntity.java",
+    "method": "getLavaDecay",
+    "sha256": "d9004e00692ef8197b686fe2830790ab921b733428350499af34b0e885929b2c"
+  },
+  {
+    "file": "entity/InventoryVehicleEntity.java",
+    "method": "applyFriction",
+    "sha256": "faa56437eab328e07597bbc13bffe7c07122027391713c31cc32359409925642"
+  },
+  {
+    "file": "entity/AircraftEntity.java",
+    "method": "convertPower",
+    "sha256": "484fc8149ae08ff10063581bb2fb5071d1ceef8dfd7be0c9e43eea98c00b2f35"
+  },
+  {
+    "file": "entity/AircraftEntity.java",
+    "method": "getLiftFactor",
+    "sha256": "0f8385e5d186aa00141a7e678275168edfb6d064c0fc6f0d072801df853f434e"
+  },
+  {
+    "file": "entity/AircraftEntity.java",
+    "method": "getGlideAcceleration",
+    "sha256": "9b7606fd1897dfb69992c146fe1eff388113e7e22b3c43617b628738f9b0df67"
+  },
+  {
+    "file": "entity/AircraftEntity.java",
+    "method": "getGroundDecay",
+    "sha256": "9924964276baa95153692846e59620e821bc1c2268aaca81db4c3416ce492f7b"
+  },
+  {
+    "file": "entity/AircraftEntity.java",
+    "method": "updateController",
+    "sha256": "88cf167be5086cce9e7e2c6cc26ca45e8c47e2b8c047a3604c0e706ca7d84241"
+  },
+  {
+    "file": "entity/AircraftEntity.java",
+    "method": "updateVelocity",
+    "sha256": "b40afec66af97a6a57d6b561aa5bbcb14a8e60fc2df664283e9c6fca37d43ce8"
+  },
+  {
+    "file": "entity/AircraftEntity.java",
+    "method": "getWindStrength",
+    "sha256": "6a25c382fa9b07a8dc915ee981ff84e877cd72efeb63116831175ad57005b8b8"
+  },
+  {
+    "file": "entity/AircraftEntity.java",
+    "method": "getWindEffect",
+    "sha256": "4db2369a3eddbc3dbaa2e68997ede5030a3e99bfb673db24115ec76185a97e7d"
+  },
+  {
+    "file": "entity/AirplaneEntity.java",
+    "method": "getGlideAcceleration",
+    "sha256": "7640e025332fa11b2060cc8743fc06e9686aafee80b79f34a5c5beb5b32c2d32"
+  },
+  {
+    "file": "entity/AirplaneEntity.java",
+    "method": "getDefaultGravity",
+    "sha256": "cd8d5d2882f0a21fc6c42764f32a28335cd235847b973c835c1808725cb6bc29"
+  },
+  {
+    "file": "entity/AirplaneEntity.java",
+    "method": "getLiftFactor",
+    "sha256": "1b3e3d6e74c4996d35930c379c51e5184f24dab99a46c34f70bf91f357bd68c7"
+  },
+  {
+    "file": "entity/AirplaneEntity.java",
+    "method": "getLiftEfficiency",
+    "sha256": "01e7db8ac3f7678dd2dbc469cd74bd6443777aba42ad956bebe445d01810fea2"
+  },
+  {
+    "file": "entity/AirplaneEntity.java",
+    "method": "getBrakeFactor",
+    "sha256": "ec94b2c20d70d242ba3c96ae9063ed363a77e39cb6ce11ad0a70c806d925a2d2"
+  },
+  {
+    "file": "entity/AirplaneEntity.java",
+    "method": "updateController",
+    "sha256": "0de52c20a6af1bb570ea0ff49a16490a4847918ac595216c99f66d9a57385a22"
+  },
+  {
+    "file": "entity/Rotorcraft.java",
+    "method": "getForwardDirection",
+    "sha256": "b43e551bf82bd88e339ddffee70ef03264bde489aa09096d7046855f9dbf2d5b"
+  },
+  {
+    "file": "entity/Rotorcraft.java",
+    "method": "getRightDirection",
+    "sha256": "34f5c1c2d1c2b8916365dd6cf01ab66b853437a22c71f45a9f62fff66e672634"
+  },
+  {
+    "file": "entity/Rotorcraft.java",
+    "method": "convertPower",
+    "sha256": "a94c2d43b4c6aad1456584728800c225e03f3a714c5c47dcbe8af21919c08ba5"
+  },
+  {
+    "file": "entity/AirshipEntity.java",
+    "method": "getDefaultGravity",
+    "sha256": "eeb7bbd74339d4e3678b82c4da9b998a92fc13bce062f23ceea5834468e67736"
+  },
+  {
+    "file": "entity/AirshipEntity.java",
+    "method": "updateController",
+    "sha256": "c44f980fb1fa5880310153ca02077bd68ec12e8b3dcf443c2265393d16d130f4"
+  },
+  {
+    "file": "entity/QuadrocopterEntity.java",
+    "method": "getDefaultGravity",
+    "sha256": "eeb7bbd74339d4e3678b82c4da9b998a92fc13bce062f23ceea5834468e67736"
+  },
+  {
+    "file": "entity/QuadrocopterEntity.java",
+    "method": "updateController",
+    "sha256": "003cd048588f8ca4abf15fe280fe055b4a22327993f6b48c1759f75163dd0261"
+  },
+  {
+    "file": "entity/QuadrocopterEntity.java",
+    "method": "convertPower",
+    "sha256": "a1457c592abfd8873a76e702c94d9c1b5accdc76860a51a35aeb1af46802caa9"
+  },
+  {
+    "file": "entity/GyrodyneEntity.java",
+    "method": "getDefaultGravity",
+    "sha256": "a3059984b99f8b71405b7f0cc026d9093c24b5c2551777faf1305acfebc8bce2"
+  },
+  {
+    "file": "entity/GyrodyneEntity.java",
+    "method": "updateController",
+    "sha256": "030bc8bbc34c6d7630a590e9687b6a6557071d7b0cfe76dcfaaea14e84aa9013"
+  },
+  {
+    "file": "entity/BambooHopperEntity.java",
+    "method": "getDefaultGravity",
+    "sha256": "fbf4f05b0853baabf78e7e543a4c52274de7d2236da2d13c58e91b242c7f06a5"
+  },
+  {
+    "file": "entity/BambooHopperEntity.java",
+    "method": "updateVelocity",
+    "sha256": "4dc59a9af4d1da38084b9cd7996bb8c2e30f1e6fba0e0d9f5ea4a5427af77211"
+  }
+]

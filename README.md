@@ -1,0 +1,48 @@
+# CloudAircraft 1.0.13
+
+目标是把 Immersive Aircraft 按原版源码移植为纯服务端插件。1.0.13 修复离线丢物、事务伤害丢失、武器槽位、高空快照和涉水引擎五项审查问题，详见《更新说明-1.0.13.md》。**当前仍未完成 1:1 还原**；其余可实现待办及客户端限制见《原版还原对照表-1.0.12.md》。
+
+开发者 xWtree，组织 https://github.com/CloudXmc 。原模型、贴图、图标、GUI 图集、原 zh_cn/en_us 与源码改编来源为 Luke100000/Conczin 及贡献者的 Immersive Aircraft，GPL-3.0-only。来源与文件指纹见 THIRD_PARTY.md、ORIGINAL_BASELINE.json。
+
+## 环境与安装
+
+Java 25、Folia/Luminol 1.21.11、BetterModel 3.5.1、CraftEngine 26.9.2。前置插件单独安装，lib/ 只用于编译，不放进服务器 plugins/。运行时公共库由 plugin.yml libraries 下载，业务 Jar 不捆绑 API。
+
+正常停服并备份后更新 Jar，确保仅有一个 CloudAircraft Jar。保留全部配置、aircraft/ 与新增的 item-returns/（失败物品返还数据，不是缓存）。从 1.0.12 升级无需更新资源素材或重新生成资源包；首次安装沿用 1.0.12 完整资源包与配置。原版客户端无需 Fabric/Forge。
+
+Folia 官方调度、PlayerInputEvent 和 teleportAsync 依赖 Paper 下游 API，不承诺纯 Spigot。folia-supported 只允许加载，不是线程安全证明，版本升级后须重验。
+
+## 原版操控
+
+| 机型 | 操作 |
+| --- | --- |
+| 双翼机、竹制浮筒飞机 | 空格加油门，Shift 减油门/刹车，W 压机头，S 拉机头，A/D 转向；默认不随视角转向 |
+| 飞艇、货运飞船、战斗飞艇 | 发动机自动启动；W/S 前后，空格/Shift 上下，A/D 转向 |
+| 四旋翼 | 发动机自动启动；W/S 前后，空格/Shift 上下，A/D 横移，随头部朝向 |
+| 旋翼机 | W 蹬踏蓄力至阈值；空格/Shift 上下，A/D 转向，食物等级须 >5，并消耗饥饿 |
+
+Shift 不下机。原版 R、B、E 专用模组输入无法直接上行至纯服务端，对应入口为现有 /aircraft leave、/aircraft boost、/aircraft manage。原版可选鼠标飞行、自由视角和独立摄像机尚未复刻，不擅自绑定新组合键。
+
+原版参数与 11 种升级 JSON 保存在 Jar 的 original/，升级的负属性先逐份相乘、正属性再累加。钢锅炉是引擎速度/燃耗升级，不是油箱。历史重复升级保持可取回，新 GUI 安装遵守原版去重。
+
+燃料槽存实物，各锅炉独立保存燃烧 tick，<=1000 补料，<=900 低油；煤 1600、煤块 16000 tick，原版额外烈焰粉 1200。燃料表由目标 1.21.11 核心导出 280 项，证据见 VANILLA_FUEL_BASELINE_1.21.11.json。创造模式默认不需要燃料利用率，但已有实物储备仍按原版补料。自创常驻仪表条已撤销，仅用原版燃料/蹬踏提示。
+
+## 菜单与数据
+
+GUI 保留原图集、分组及翻译，支持左右键、半组、逐个、Shift 与货仓拖放；取消存取必须落地的自创限制。不同物品直接交换、机载数字键交换、双击收集尚未支持；大货仓仍分页，不能把原生容器当成模组客户端 Screen 的完整复刻。异步存取提交期间短暂 busy。
+
+每架飞机身份、所有权、锁定/信任、辅助机库、原铁锭维修、残骸领取、旧武器实现仍为兼容旧数据而保留；这些不是原版机制，后续必须继续还原。碰撞仍是保守包络，载体移动/水面高度也有差异，数值公式通过并不代表完整移动管线一致。
+
+配置新增 original.yml，完整中文注释。旧 config.yml 的 speed/acceleration/turn/climb/burn/fuel、fuel-values、flight.ceiling 不再驱动原版积分，保持旧读取 API。其他名称、模型、座位/货仓、权限、数量限制保留。语言 language: zh_cn/en_us，原 JSON 字节不改。
+
+存档新增可缺省 boilerFuel，旧总燃料只迁移至首个锅炉，不复制。回退旧版必须恢复升级前 aircraft/ 备份，不能把新格式直接交给旧版。
+
+## 指令与权限
+
+主指令 /aircraft（别名 /plane、/ca），含补全。menu/list、catalog/help、manage、leave、seat、boost、engine、cargo、fuel、upgrade、banner、pack、repair、lock、trust/untrust、recover、fire、give、reload 保持兼容。乘坐时 UUID 可省略；give/reload 需管理员。
+
+cloudaircraft.use 默认所有人，cloudaircraft.combat、cloudaircraft.admin 默认 OP。PlaceholderAPI 提供 %cloudaircraft_owned%、%cloudaircraft_riding%；Vault 预留联动。AircraftAPI 只返回不可变存档/数值飞行快照，不暴露活实体。
+
+## 验证与构建
+
+JDK 25 下运行 ./build.ps1，执行 23 项 JVM 回归，只打包自身类/资源。Maven 可执行 mvn package，API 统一在 lib/，不做 shade。独立上游抽取方法差分共 7000 组，协议运行测试、真实目标版本、摘要与限制见 TEST_REPORT_1.0.12.md。没有图形客户端验收，不声称模型零闪烁或手感逐帧完全相同。
