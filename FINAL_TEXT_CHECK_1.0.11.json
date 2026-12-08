@@ -1,0 +1,9 @@
+{
+  "runtime_tested_jar_sha256": "6b4f5187865c3d75ee20c41ef3019144394d2014065c990d2b4782eaa479c4f5",
+  "release_jar_sha256": "4e94b3c6045a8c7f84648649049779c840a4553ea65f645dcaf1b5d39b452362",
+  "changed_entries": [
+    "messages.yml"
+  ],
+  "all_business_classes_and_other_resources_identical": true,
+  "change": "Remove redundant literal prefix tag from two new warning messages; TextService already prepends prefix."
+}

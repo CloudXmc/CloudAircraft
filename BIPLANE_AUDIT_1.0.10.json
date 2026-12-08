@@ -1,0 +1,10 @@
+{
+  "source_faces": 97,
+  "native_cubes": 42,
+  "closed_cubes": 10,
+  "remaining_planes": 32,
+  "represented_source_faces": 97,
+  "max_uv_error": 0,
+  "atlas_baking": false,
+  "surface_cube_rotations": 0
+}

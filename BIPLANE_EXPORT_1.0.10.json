@@ -1,0 +1,34 @@
+{
+  "target": "BetterModel 3.5.1",
+  "models": [
+    {
+      "item": "assets/bettermodel/items/c/ca_biplane_native_frame_77587c17.json",
+      "model": "assets/bettermodel/models/c/hd.json",
+      "cubes": 39,
+      "display": false,
+      "element_rotations": false
+    },
+    {
+      "item": "assets/bettermodel/items/c/ca_biplane_native_mesh_189aa55d.json",
+      "model": "assets/bettermodel/models/c/jd.json",
+      "cubes": 1,
+      "display": false,
+      "element_rotations": false
+    },
+    {
+      "item": "assets/bettermodel/items/c/ca_biplane_native_mesh_a4246a04.json",
+      "model": "assets/bettermodel/models/c/kd.json",
+      "cubes": 1,
+      "display": false,
+      "element_rotations": false
+    },
+    {
+      "item": "assets/bettermodel/items/c/ca_biplane_native_mesh_d623a95e.json",
+      "model": "assets/bettermodel/models/c/id.json",
+      "cubes": 1,
+      "display": false,
+      "element_rotations": false
+    }
+  ],
+  "build_sha256": "0305b694665ccfc062e21b2be0cb6c95e6454b2b5a518103a59afff004506d0d"
+}

@@ -1,0 +1,83 @@
+{
+  "ca_airship": {
+    "source_meshes": 7,
+    "source_faces": 229,
+    "surface_cubes": 219,
+    "merged_opposite_faces": 0,
+    "lod_removed": [
+      "lod1"
+    ],
+    "engine_alternate_removed": 0,
+    "max_planarity_error": 1.7763568394002505e-15,
+    "nonplanar_split": 0,
+    "transparent_faces": 10
+  },
+  "ca_bamboo_hopper": {
+    "source_meshes": 0,
+    "source_faces": 0,
+    "surface_cubes": 0,
+    "merged_opposite_faces": 0,
+    "lod_removed": [],
+    "engine_alternate_removed": 0,
+    "max_planarity_error": 0,
+    "nonplanar_split": 0,
+    "transparent_faces": 0
+  },
+  "ca_biplane": {
+    "source_meshes": 4,
+    "source_faces": 97,
+    "surface_cubes": 92,
+    "merged_opposite_faces": 5,
+    "lod_removed": [],
+    "engine_alternate_removed": 0,
+    "max_planarity_error": 0,
+    "nonplanar_split": 0,
+    "transparent_faces": 0
+  },
+  "ca_cargo_airship": {
+    "source_meshes": 8,
+    "source_faces": 290,
+    "surface_cubes": 280,
+    "merged_opposite_faces": 0,
+    "lod_removed": [
+      "lod1"
+    ],
+    "engine_alternate_removed": 0,
+    "max_planarity_error": 1.7763568394002505e-15,
+    "nonplanar_split": 0,
+    "transparent_faces": 10
+  },
+  "ca_gyrodyne": {
+    "source_meshes": 1,
+    "source_faces": 72,
+    "surface_cubes": 72,
+    "merged_opposite_faces": 0,
+    "lod_removed": [],
+    "engine_alternate_removed": 0,
+    "max_planarity_error": 0,
+    "nonplanar_split": 0,
+    "transparent_faces": 0
+  },
+  "ca_quadrocopter": {
+    "source_meshes": 1,
+    "source_faces": 24,
+    "surface_cubes": 24,
+    "merged_opposite_faces": 0,
+    "lod_removed": [],
+    "engine_alternate_removed": 1,
+    "max_planarity_error": 1.7763568394002505e-15,
+    "nonplanar_split": 0,
+    "transparent_faces": 0
+  },
+  "ca_warship": {
+    "source_meshes": 4,
+    "source_faces": 96,
+    "surface_cubes": 94,
+    "merged_opposite_faces": 0,
+    "lod_removed": [],
+    "engine_alternate_removed": 0,
+    "max_planarity_error": 0,
+    "nonplanar_split": 0,
+    "transparent_faces": 2
+  }
+}
