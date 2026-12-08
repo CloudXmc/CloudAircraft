@@ -1,0 +1,44 @@
+{
+  "biplane": {
+    "removed_degenerate_or_untextured_faces": 4,
+    "upgrade_slots": 4,
+    "weapon_slots": 1,
+    "cargo": 16
+  },
+  "airship": {
+    "removed_degenerate_or_untextured_faces": 2,
+    "upgrade_slots": 3,
+    "weapon_slots": 1,
+    "cargo": 16
+  },
+  "cargo_airship": {
+    "removed_degenerate_or_untextured_faces": 2,
+    "upgrade_slots": 4,
+    "weapon_slots": 0,
+    "cargo": 80
+  },
+  "gyrodyne": {
+    "removed_degenerate_or_untextured_faces": 0,
+    "upgrade_slots": 3,
+    "weapon_slots": 1,
+    "cargo": 18
+  },
+  "quadrocopter": {
+    "removed_degenerate_or_untextured_faces": 0,
+    "upgrade_slots": 1,
+    "weapon_slots": 1,
+    "cargo": 6
+  },
+  "bamboo_hopper": {
+    "removed_degenerate_or_untextured_faces": 0,
+    "upgrade_slots": 4,
+    "weapon_slots": 2,
+    "cargo": 16
+  },
+  "warship": {
+    "removed_degenerate_or_untextured_faces": 1,
+    "upgrade_slots": 6,
+    "weapon_slots": 2,
+    "cargo": 66
+  }
+}

@@ -1,0 +1,6 @@
+Immersive Aircraft: Luke100000 / Conczin and contributors
+https://github.com/Luke100000/ImmersiveAircraft
+Source branch: 1.21.1; assets, original recipes and translations adapted under GPL-3.0-only.
+Changes: namespace relocation; model texture embedding, seat bones and animation conversion; GUI adapted for vanilla containers; cargo-airship ingredient adaptation.
+CloudAircraft plugin implementation: xWtree / CloudXmc
+https://github.com/CloudXmc

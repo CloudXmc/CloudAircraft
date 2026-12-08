@@ -1,0 +1,415 @@
+# 辅助列表使用原版原生背包；飞机主界面使用各机型原图集。
+gui-prefix: ''
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+titles:
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  hangar: '@itemGroup.immersive_aircraft.immersive_aircraft_tab'
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  catalog: 合成
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  help: 操作说明
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  manage: <name>
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  cargo: 物品栏
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  upgrades: 升级槽
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  weapons: 武器槽
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  confirm-pack: 回收飞机
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  fuel: 燃料槽
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  dye: 染料槽
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  seats: 座位
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  recipe: 合成
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+states:
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  locked: 已锁定
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  public: 允许登机
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  ACTIVE: 已放置
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  ITEM: 已回收
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  DESTROYED: 已损毁
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+buttons:
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  filler:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: ' '
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - ' '
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  hangar-info:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: '@itemGroup.immersive_aircraft.immersive_aircraft_tab'
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 飞机：<count>
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  catalog:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 合成
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 查看飞机与部件
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  help:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 操作说明
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 查看驾驶操作
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  recipe-help:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 合成配方
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 飞机、部件沿用原模组配方。
+    - 货运飞船使用零件配方，避免吞掉已保存飞机。
+    - 配方可在 CraftEngine 浏览器中查看。
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  status:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: <name>
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 燃料：<fuel>
+    - 耐久：<hp>
+    - <lock>
+    - <world>  <x>, <z>
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  engine:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 发动机
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 启动 / 关闭发动机
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  fuel:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: '@immersive_aircraft.slot.boiler'
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 燃料：<fuel>
+    - 点击选择燃料
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  cargo:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 物品栏
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 查看机载物品栏
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  upgrades:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: '@immersive_aircraft.slot.upgrade'
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 安装飞机升级
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  board:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 座位
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 登上空闲座位
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  lock:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 锁定
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - <lock>
+    - 切换其他玩家登机权限
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  repair:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 修复
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 使用背包中的铁锭维修
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  pack:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 回收飞机
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 保存燃料、装备和物品栏
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  weapons:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: '@immersive_aircraft.slot.weapon'
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 安装武器后可使用
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  dye:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: '@immersive_aircraft.slot.dye'
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 更改飞机颜色
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  trust:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 乘客
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 使用 /aircraft trust <飞机UUID> <玩家>
+    - 将玩家加入信任名单
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  empty-cargo:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 空槽
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 点击背包物品存入
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  cargo-info:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 物品栏
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 点击物品取出，点击背包物品存入
+    - 存取前请降落停稳
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  upgrade:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: '@immersive_aircraft.slot.upgrade'
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 等级：<level>
+    - <effect>
+    - 点击安装背包中的对应部件
+    - 左键安装，右键拆卸返还
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  crossbow:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 重弩
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 重型弩，具有强大的冲击力，需要箭矢。
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  cannon:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 旋转炮
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 使用火药作为弹药的速射炮。
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  bomb:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 炸弹舱
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 投掷 TNT 炸药，不会摧毁方块，但会造成大量伤害。
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  confirm:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 回收
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 需要停稳且全部乘客下机
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  cancel:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 取消
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore: []
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  previous:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 上一页
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore: []
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  next:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 下一页
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore: []
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  back:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 返回
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore: []
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  close:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 关闭
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore: []
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  fuel-help:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: '@immersive_aircraft.slot.boiler'
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 点击背包中的燃料添加
+    - 每次添加一个
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  dye-help:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: '@immersive_aircraft.slot.dye'
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 点击背包中的染料使用
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  controls:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 操作说明
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - W/S：增加 / 减少油门
+    - A/D：转向；鼠标：控制方向
+    - 空格：爬升；低头：下降
+    - Shift：下机
+    - 空手右键：打开飞机界面
+    - 手持箭 / 火药 / TNT 右键：使用对应武器
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  booster:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: '@immersive_aircraft.slot.booster'
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 消耗背包中一枚烟花火箭
+    - 提供 5 秒助推
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  banner:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: '@immersive_aircraft.slot.banner'
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 手持旗帜后点击安装
+    - 再次安装时返还原旗帜
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  recover:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 取回残骸
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 取回货仓、已安装部件与旗帜
+    - 损毁飞机不能重新放置
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  seat:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: 座位 <seat>
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore:
+    - 点击切换到此座位
+    - 座位 1 为驾驶位
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  original-empty:
+    # 显示名；@ 开头读取 lang/ 中的原模组键，否则按 MiniMessage 解析。
+    name: <slot>
+    # 物品说明，MiniMessage 文本列表；@ 开头读取原模组语言键。
+    lore: []
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+plane-lore:
+- <state>
+- 燃料：<fuel>  耐久：<hp>
+- <world>  <x>, <z>
+- 点击查看飞机
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+catalog-lore:
+- <name>
+- 座位：<seats>
+- 点击查看配方
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+upgrade-names:
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  enhanced_propeller: '@item.immersive_aircraft.enhanced_propeller'
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  eco_engine: '@item.immersive_aircraft.eco_engine'
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  nether_engine: '@item.immersive_aircraft.nether_engine'
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  steel_boiler: '@item.immersive_aircraft.steel_boiler'
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  industrial_gears: '@item.immersive_aircraft.industrial_gears'
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  sturdy_pipes: '@item.immersive_aircraft.sturdy_pipes'
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  gyroscope: '@item.immersive_aircraft.gyroscope'
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  gyroscope_hud: '@item.immersive_aircraft.gyroscope_hud'
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  gyroscope_dials: '@item.immersive_aircraft.gyroscope_dials'
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  hull_reinforcement: '@item.immersive_aircraft.hull_reinforcement'
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  improved_landing_gear: '@item.immersive_aircraft.improved_landing_gear'
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  heavy_crossbow: '@item.immersive_aircraft.heavy_crossbow'
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  rotary_cannon: '@item.immersive_aircraft.rotary_cannon'
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  bomb_bay: '@item.immersive_aircraft.bomb_bay'
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+upgrade-effects:
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  enhanced_propeller: 提高加速度，每级 12%
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  eco_engine: 降低燃料消耗
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  nether_engine: 提高最大速度，每级 12%
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  steel_boiler: 增加燃料容量，每级 30%
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  industrial_gears: 提高加速度，每级 12%
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  sturdy_pipes: 降低燃料消耗
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  gyroscope: 限制俯仰变化速度，提高飞行稳定性
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  gyroscope_hud: 电子仪表盘
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  gyroscope_dials: 机械仪表盘
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  hull_reinforcement: 提高机体抗伤害能力
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  improved_landing_gear: 降低碰撞损伤
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  heavy_crossbow: 重型弩，具有强大的冲击力，需要箭矢。
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  rotary_cannon: 使用火药作为弹药的速射炮。
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  bomb_bay: 投掷 TNT 炸药，不会摧毁方块，但会造成大量伤害。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+ammo:
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  ARROW: 箭
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  GUNPOWDER: 火药
+  # 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+  TNT: TNT
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+ingredient-tag: <gray>可用同类材料替换</gray>
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+original-slot-hint: <slot>：点击背包中的对应物品；货仓物品点击取出。
+
+# 飞机标题：<name> 为原模组译名，<fuel>/<capacity> 为当前燃料/容量；MiniMessage 文本。
+original-fuel-title: '<name> <dark_gray>燃料 <fuel>/<capacity></dark_gray>'
+# 原燃料槽说明：<fuel>/<capacity> 为非负燃料值；每次操作最多消费一份，保留原锅炉槽位置。
+original-fuel-lore:
+- '<gray>燃料：<white><fuel> / <capacity></white></gray>'
+- '<yellow>点击此槽，再点击背包燃料添加一份。</yellow>'
+- '<gray>也可拿起燃料点击此槽，或 Shift 点击背包燃料。</gray>'
+- '<gray>驾驶位按 W 启动并加速，空格爬升。</gray>'
+# 基础仪表显示的发动机状态，纯文本；不修改原模组语言 JSON。
+engine-state:
+  # 已启动并有燃料（人力旋翼机除外）时显示的文本。
+  'on': '运行'
+  # 未启动或燃料耗尽时显示的文本。
+  'off': '熄火'

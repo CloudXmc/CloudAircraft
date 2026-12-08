@@ -1,0 +1,97 @@
+[
+  {
+    "file": "adventure-api-4.26.1.jar",
+    "sha256": "551e536b9ea868f30e72c7900a309b35124ee7d4889fa3b3aed0910299751a26",
+    "bytes": 454911
+  },
+  {
+    "file": "adventure-key-4.26.1.jar",
+    "sha256": "eec172d63db77b40eb7abeeb25f65eedea89bd30264d057b68b12fecb731be5e",
+    "bytes": 11368
+  },
+  {
+    "file": "adventure-text-minimessage-4.26.1.jar",
+    "sha256": "1d43451e9af473252dc8af3e8084238d5ce68ad43af0e3b7383eb3d4b63fff9f",
+    "bytes": 193786
+  },
+  {
+    "file": "adventure-text-serializer-plain-4.26.1.jar",
+    "sha256": "39b9bfe5790f645605ff5464382c0e062476f48f9bfb2548801f275f12faf405",
+    "bytes": 13032
+  },
+  {
+    "file": "annotations-23.0.0.jar",
+    "sha256": "7b0f19724082cbfcbc66e5abea2b9bc92cf08a1ea11e191933ed43801eb3cd05",
+    "bytes": 29371
+  },
+  {
+    "file": "BetterModel-3.5.1.jar",
+    "sha256": "b13c8a2ceef632daab59d03e184c5c633add77297fdc1a9b2f1c08c0020646e8",
+    "bytes": 2468676
+  },
+  {
+    "file": "bungeecord-chat-1.21-R0.2-deprecated+build.21.jar",
+    "sha256": "ce930b3ee048520a0ab538eb8d1627b301367fc1b300837235387aded6d89ba1",
+    "bytes": 168064
+  },
+  {
+    "file": "compatibility/BetterModel-3.7.1.jar",
+    "sha256": "8261eeb766e7076a9aff8956115ed1ce6b4135e2cf4868fa22aedc87f73adff7",
+    "bytes": 3318671
+  },
+  {
+    "file": "CraftEngine.jar",
+    "sha256": "1f9e0935a11e7d6c7a979f2d521ec24efb715375c876a57ef3cc11e9fb9895aa",
+    "bytes": 11171983
+  },
+  {
+    "file": "examination-api-1.3.0.jar",
+    "sha256": "c9237ffecb05428f6eff86216246ac70ce0b47b04c08ea7ca35020fde57f8492",
+    "bytes": 23446
+  },
+  {
+    "file": "examination-string-1.3.0.jar",
+    "sha256": "7d01fc25a4bb3af0e1662685455f4541fbf4626216ea5846e455c1491e156b8c",
+    "bytes": 13135
+  },
+  {
+    "file": "failureaccess-1.0.2.jar",
+    "sha256": "8a8f81cf9b359e3f6dfa691a1e776985c061ef2f223c9b2c80753e1b458e8064",
+    "bytes": 4740
+  },
+  {
+    "file": "gson-2.11.0.jar",
+    "sha256": "57928d6e5a6edeb2abd3770a8f95ba44dce45f3b23b7a9dc2b309c581552a78b",
+    "bytes": 298435
+  },
+  {
+    "file": "guava-33.3.1-jre.jar",
+    "sha256": "4bf0e2c5af8e4525c96e8fde17a4f7307f97f8478f11c4c8e35a0e3298ae4e90",
+    "bytes": 3079289
+  },
+  {
+    "file": "jspecify-1.0.0.jar",
+    "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab",
+    "bytes": 3819
+  },
+  {
+    "file": "listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+    "sha256": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99",
+    "bytes": 2199
+  },
+  {
+    "file": "paper-api-1.21.11-R0.1-SNAPSHOT.jar",
+    "sha256": "c577b181c11a8674310e56c92a91e31c010b7f04c9bd10b91c3be18374401070",
+    "bytes": 2811197
+  },
+  {
+    "file": "placeholderapi-2.11.6.jar",
+    "sha256": "b20cb09db1cd79f76b9172e5114dfde6f34c558069e3bd7b72b14f718bc5dffd",
+    "bytes": 933017
+  },
+  {
+    "file": "snakeyaml-2.2.jar",
+    "sha256": "1467931448a0817696ae2805b7b8b20bfb082652bf9c4efaed528930dc49389b",
+    "bytes": 334352
+  }
+]

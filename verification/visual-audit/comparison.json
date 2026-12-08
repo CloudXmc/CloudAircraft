@@ -1,0 +1,58 @@
+{
+  "ca_airship": {
+    "silhouette_iou_two_angles": [
+      0.9992558459028593,
+      0.9991772086804485
+    ],
+    "source_polygons": 213,
+    "surface_polygons": 400
+  },
+  "ca_bamboo_hopper": {
+    "silhouette_iou_two_angles": [
+      1.0,
+      1.0
+    ],
+    "source_polygons": 289,
+    "surface_polygons": 289
+  },
+  "ca_biplane": {
+    "silhouette_iou_two_angles": [
+      0.9998174127385047,
+      0.9998230140703814
+    ],
+    "source_polygons": 97,
+    "surface_polygons": 124
+  },
+  "ca_cargo_airship": {
+    "silhouette_iou_two_angles": [
+      0.9992583840313741,
+      0.9992820804812537
+    ],
+    "source_polygons": 286,
+    "surface_polygons": 534
+  },
+  "ca_gyrodyne": {
+    "silhouette_iou_two_angles": [
+      0.999162052970223,
+      0.9992027166691274
+    ],
+    "source_polygons": 90,
+    "surface_polygons": 162
+  },
+  "ca_quadrocopter": {
+    "silhouette_iou_two_angles": [
+      0.9998706171561651,
+      0.9999529699477966
+    ],
+    "source_polygons": 90,
+    "surface_polygons": 114
+  },
+  "ca_warship": {
+    "silhouette_iou_two_angles": [
+      0.9963555235297378,
+      0.9977676032305767
+    ],
+    "source_polygons": 1494,
+    "surface_polygons": 1586
+  }
+}
