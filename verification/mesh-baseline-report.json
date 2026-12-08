@@ -1,0 +1,37 @@
+{
+  "ca_airship.bbmodel": {
+    "expected_parts": 1392,
+    "actual_parts": 1392,
+    "failures": []
+  },
+  "ca_bamboo_hopper.bbmodel": {
+    "expected_parts": 0,
+    "actual_parts": 0,
+    "failures": []
+  },
+  "ca_biplane.bbmodel": {
+    "expected_parts": 582,
+    "actual_parts": 582,
+    "failures": []
+  },
+  "ca_cargo_airship.bbmodel": {
+    "expected_parts": 1758,
+    "actual_parts": 1758,
+    "failures": []
+  },
+  "ca_gyrodyne.bbmodel": {
+    "expected_parts": 432,
+    "actual_parts": 432,
+    "failures": []
+  },
+  "ca_quadrocopter.bbmodel": {
+    "expected_parts": 288,
+    "actual_parts": 288,
+    "failures": []
+  },
+  "ca_warship.bbmodel": {
+    "expected_parts": 576,
+    "actual_parts": 576,
+    "failures": []
+  }
+}

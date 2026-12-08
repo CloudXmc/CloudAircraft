@@ -1,0 +1,1195 @@
+{
+  "biplane": {
+    "size": 36,
+    "glyph": "",
+    "slots": [
+      {
+        "slot": 9,
+        "type": "boiler",
+        "index": 0
+      },
+      {
+        "slot": 27,
+        "type": "booster",
+        "index": 0
+      },
+      {
+        "slot": 2,
+        "type": "weapon",
+        "index": 0
+      },
+      {
+        "slot": 3,
+        "type": "banner",
+        "index": 0
+      },
+      {
+        "slot": 11,
+        "type": "upgrade",
+        "index": 0
+      },
+      {
+        "slot": 12,
+        "type": "upgrade",
+        "index": 1
+      },
+      {
+        "slot": 29,
+        "type": "upgrade",
+        "index": 2
+      },
+      {
+        "slot": 30,
+        "type": "upgrade",
+        "index": 3
+      },
+      {
+        "slot": 5,
+        "type": "inventory",
+        "index": 0
+      },
+      {
+        "slot": 6,
+        "type": "inventory",
+        "index": 1
+      },
+      {
+        "slot": 7,
+        "type": "inventory",
+        "index": 2
+      },
+      {
+        "slot": 8,
+        "type": "inventory",
+        "index": 3
+      },
+      {
+        "slot": 14,
+        "type": "inventory",
+        "index": 4
+      },
+      {
+        "slot": 15,
+        "type": "inventory",
+        "index": 5
+      },
+      {
+        "slot": 16,
+        "type": "inventory",
+        "index": 6
+      },
+      {
+        "slot": 17,
+        "type": "inventory",
+        "index": 7
+      },
+      {
+        "slot": 23,
+        "type": "inventory",
+        "index": 8
+      },
+      {
+        "slot": 24,
+        "type": "inventory",
+        "index": 9
+      },
+      {
+        "slot": 25,
+        "type": "inventory",
+        "index": 10
+      },
+      {
+        "slot": 26,
+        "type": "inventory",
+        "index": 11
+      },
+      {
+        "slot": 32,
+        "type": "inventory",
+        "index": 12
+      },
+      {
+        "slot": 33,
+        "type": "inventory",
+        "index": 13
+      },
+      {
+        "slot": 34,
+        "type": "inventory",
+        "index": 14
+      },
+      {
+        "slot": 35,
+        "type": "inventory",
+        "index": 15
+      }
+    ],
+    "source_slots": [
+      {
+        "type": "booster",
+        "x": 17,
+        "y": 66
+      },
+      {
+        "type": "weapon",
+        "x": 50,
+        "y": 24
+      },
+      {
+        "type": "banner",
+        "x": 72,
+        "y": 24
+      },
+      {
+        "type": "upgrade",
+        "x": 50,
+        "y": 46
+      },
+      {
+        "type": "upgrade",
+        "x": 72,
+        "y": 46
+      },
+      {
+        "type": "upgrade",
+        "x": 50,
+        "y": 68
+      },
+      {
+        "type": "upgrade",
+        "x": 72,
+        "y": 68
+      },
+      {
+        "type": "boiler",
+        "x": 17,
+        "y": 40
+      },
+      {
+        "type": "inventory",
+        "x": 98,
+        "y": 18,
+        "cols": 4,
+        "rows": 4
+      }
+    ]
+  },
+  "airship": {
+    "size": 36,
+    "glyph": "",
+    "slots": [
+      {
+        "slot": 18,
+        "type": "boiler",
+        "index": 0
+      },
+      {
+        "slot": 2,
+        "type": "weapon",
+        "index": 0
+      },
+      {
+        "slot": 3,
+        "type": "upgrade",
+        "index": 0
+      },
+      {
+        "slot": 20,
+        "type": "upgrade",
+        "index": 1
+      },
+      {
+        "slot": 21,
+        "type": "upgrade",
+        "index": 2
+      },
+      {
+        "slot": 29,
+        "type": "banner",
+        "index": 0
+      },
+      {
+        "slot": 30,
+        "type": "dye",
+        "index": 0
+      },
+      {
+        "slot": 5,
+        "type": "inventory",
+        "index": 0
+      },
+      {
+        "slot": 6,
+        "type": "inventory",
+        "index": 1
+      },
+      {
+        "slot": 7,
+        "type": "inventory",
+        "index": 2
+      },
+      {
+        "slot": 8,
+        "type": "inventory",
+        "index": 3
+      },
+      {
+        "slot": 14,
+        "type": "inventory",
+        "index": 4
+      },
+      {
+        "slot": 15,
+        "type": "inventory",
+        "index": 5
+      },
+      {
+        "slot": 16,
+        "type": "inventory",
+        "index": 6
+      },
+      {
+        "slot": 17,
+        "type": "inventory",
+        "index": 7
+      },
+      {
+        "slot": 23,
+        "type": "inventory",
+        "index": 8
+      },
+      {
+        "slot": 24,
+        "type": "inventory",
+        "index": 9
+      },
+      {
+        "slot": 25,
+        "type": "inventory",
+        "index": 10
+      },
+      {
+        "slot": 26,
+        "type": "inventory",
+        "index": 11
+      },
+      {
+        "slot": 32,
+        "type": "inventory",
+        "index": 12
+      },
+      {
+        "slot": 33,
+        "type": "inventory",
+        "index": 13
+      },
+      {
+        "slot": 34,
+        "type": "inventory",
+        "index": 14
+      },
+      {
+        "slot": 35,
+        "type": "inventory",
+        "index": 15
+      }
+    ],
+    "source_slots": [
+      {
+        "type": "weapon",
+        "x": 50,
+        "y": 24
+      },
+      {
+        "type": "upgrade",
+        "x": 72,
+        "y": 24
+      },
+      {
+        "type": "upgrade",
+        "x": 50,
+        "y": 46
+      },
+      {
+        "type": "upgrade",
+        "x": 72,
+        "y": 46
+      },
+      {
+        "type": "banner",
+        "x": 50,
+        "y": 68
+      },
+      {
+        "type": "dye",
+        "x": 72,
+        "y": 68
+      },
+      {
+        "type": "boiler",
+        "x": 17,
+        "y": 54
+      },
+      {
+        "type": "inventory",
+        "x": 98,
+        "y": 18,
+        "cols": 4,
+        "rows": 4
+      }
+    ]
+  },
+  "cargo_airship": {
+    "size": 54,
+    "glyph": "",
+    "slots": [
+      {
+        "slot": 18,
+        "type": "boiler",
+        "index": 0
+      },
+      {
+        "slot": 2,
+        "type": "upgrade",
+        "index": 0
+      },
+      {
+        "slot": 3,
+        "type": "upgrade",
+        "index": 1
+      },
+      {
+        "slot": 20,
+        "type": "upgrade",
+        "index": 2
+      },
+      {
+        "slot": 21,
+        "type": "upgrade",
+        "index": 3
+      },
+      {
+        "slot": 29,
+        "type": "banner",
+        "index": 0
+      },
+      {
+        "slot": 30,
+        "type": "dye",
+        "index": 0
+      },
+      {
+        "slot": 5,
+        "type": "inventory",
+        "index": 0
+      },
+      {
+        "slot": 6,
+        "type": "inventory",
+        "index": 1
+      },
+      {
+        "slot": 7,
+        "type": "inventory",
+        "index": 2
+      },
+      {
+        "slot": 8,
+        "type": "inventory",
+        "index": 3
+      },
+      {
+        "slot": 14,
+        "type": "inventory",
+        "index": 4
+      },
+      {
+        "slot": 15,
+        "type": "inventory",
+        "index": 5
+      },
+      {
+        "slot": 16,
+        "type": "inventory",
+        "index": 6
+      },
+      {
+        "slot": 17,
+        "type": "inventory",
+        "index": 7
+      },
+      {
+        "slot": 23,
+        "type": "inventory",
+        "index": 8
+      },
+      {
+        "slot": 24,
+        "type": "inventory",
+        "index": 9
+      },
+      {
+        "slot": 25,
+        "type": "inventory",
+        "index": 10
+      },
+      {
+        "slot": 26,
+        "type": "inventory",
+        "index": 11
+      },
+      {
+        "slot": 32,
+        "type": "inventory",
+        "index": 12
+      },
+      {
+        "slot": 33,
+        "type": "inventory",
+        "index": 13
+      },
+      {
+        "slot": 34,
+        "type": "inventory",
+        "index": 14
+      },
+      {
+        "slot": 35,
+        "type": "inventory",
+        "index": 15
+      }
+    ],
+    "source_slots": [
+      {
+        "type": "upgrade",
+        "x": 50,
+        "y": 24
+      },
+      {
+        "type": "upgrade",
+        "x": 72,
+        "y": 24
+      },
+      {
+        "type": "upgrade",
+        "x": 50,
+        "y": 46
+      },
+      {
+        "type": "upgrade",
+        "x": 72,
+        "y": 46
+      },
+      {
+        "type": "banner",
+        "x": 50,
+        "y": 68
+      },
+      {
+        "type": "dye",
+        "x": 72,
+        "y": 68
+      },
+      {
+        "type": "boiler",
+        "x": 17,
+        "y": 54
+      },
+      {
+        "type": "inventory",
+        "x": 98,
+        "y": 18,
+        "cols": 4,
+        "rows": 4
+      },
+      {
+        "type": "inventory",
+        "x": -80,
+        "y": 18,
+        "cols": 4,
+        "rows": 4,
+        "boxed": true
+      },
+      {
+        "type": "inventory",
+        "x": 186,
+        "y": 18,
+        "cols": 4,
+        "rows": 4,
+        "boxed": true
+      },
+      {
+        "type": "inventory",
+        "x": -80,
+        "y": 106,
+        "cols": 4,
+        "rows": 4,
+        "boxed": true
+      },
+      {
+        "type": "inventory",
+        "x": 186,
+        "y": 106,
+        "cols": 4,
+        "rows": 4,
+        "boxed": true
+      }
+    ]
+  },
+  "gyrodyne": {
+    "size": 36,
+    "glyph": "",
+    "slots": [
+      {
+        "slot": 0,
+        "type": "weapon",
+        "index": 0
+      },
+      {
+        "slot": 1,
+        "type": "upgrade",
+        "index": 0
+      },
+      {
+        "slot": 18,
+        "type": "upgrade",
+        "index": 1
+      },
+      {
+        "slot": 19,
+        "type": "upgrade",
+        "index": 2
+      },
+      {
+        "slot": 3,
+        "type": "inventory",
+        "index": 0
+      },
+      {
+        "slot": 4,
+        "type": "inventory",
+        "index": 1
+      },
+      {
+        "slot": 5,
+        "type": "inventory",
+        "index": 2
+      },
+      {
+        "slot": 6,
+        "type": "inventory",
+        "index": 3
+      },
+      {
+        "slot": 7,
+        "type": "inventory",
+        "index": 4
+      },
+      {
+        "slot": 8,
+        "type": "inventory",
+        "index": 5
+      },
+      {
+        "slot": 12,
+        "type": "inventory",
+        "index": 6
+      },
+      {
+        "slot": 13,
+        "type": "inventory",
+        "index": 7
+      },
+      {
+        "slot": 14,
+        "type": "inventory",
+        "index": 8
+      },
+      {
+        "slot": 15,
+        "type": "inventory",
+        "index": 9
+      },
+      {
+        "slot": 16,
+        "type": "inventory",
+        "index": 10
+      },
+      {
+        "slot": 17,
+        "type": "inventory",
+        "index": 11
+      },
+      {
+        "slot": 21,
+        "type": "inventory",
+        "index": 12
+      },
+      {
+        "slot": 22,
+        "type": "inventory",
+        "index": 13
+      },
+      {
+        "slot": 23,
+        "type": "inventory",
+        "index": 14
+      },
+      {
+        "slot": 24,
+        "type": "inventory",
+        "index": 15
+      },
+      {
+        "slot": 25,
+        "type": "inventory",
+        "index": 16
+      },
+      {
+        "slot": 26,
+        "type": "inventory",
+        "index": 17
+      }
+    ],
+    "source_slots": [
+      {
+        "type": "weapon",
+        "x": 14,
+        "y": 24
+      },
+      {
+        "type": "upgrade",
+        "x": 36,
+        "y": 24
+      },
+      {
+        "type": "upgrade",
+        "x": 14,
+        "y": 46
+      },
+      {
+        "type": "upgrade",
+        "x": 36,
+        "y": 46
+      },
+      {
+        "type": "inventory",
+        "x": 62,
+        "y": 18,
+        "cols": 6,
+        "rows": 3
+      }
+    ]
+  },
+  "quadrocopter": {
+    "size": 27,
+    "glyph": "",
+    "slots": [
+      {
+        "slot": 9,
+        "type": "boiler",
+        "index": 0
+      },
+      {
+        "slot": 2,
+        "type": "weapon",
+        "index": 0
+      },
+      {
+        "slot": 3,
+        "type": "upgrade",
+        "index": 0
+      },
+      {
+        "slot": 5,
+        "type": "inventory",
+        "index": 0
+      },
+      {
+        "slot": 6,
+        "type": "inventory",
+        "index": 1
+      },
+      {
+        "slot": 7,
+        "type": "inventory",
+        "index": 2
+      },
+      {
+        "slot": 14,
+        "type": "inventory",
+        "index": 3
+      },
+      {
+        "slot": 15,
+        "type": "inventory",
+        "index": 4
+      },
+      {
+        "slot": 16,
+        "type": "inventory",
+        "index": 5
+      }
+    ],
+    "source_slots": [
+      {
+        "type": "boiler",
+        "x": 17,
+        "y": 32
+      },
+      {
+        "type": "weapon",
+        "x": 50,
+        "y": 24
+      },
+      {
+        "type": "upgrade",
+        "x": 72,
+        "y": 24
+      },
+      {
+        "type": "inventory",
+        "x": 98,
+        "y": 18,
+        "cols": 3,
+        "rows": 2
+      }
+    ]
+  },
+  "bamboo_hopper": {
+    "size": 36,
+    "glyph": "",
+    "slots": [
+      {
+        "slot": 13,
+        "type": "boiler",
+        "index": 0
+      },
+      {
+        "slot": 31,
+        "type": "booster",
+        "index": 0
+      },
+      {
+        "slot": 2,
+        "type": "weapon",
+        "index": 0
+      },
+      {
+        "slot": 6,
+        "type": "weapon",
+        "index": 1
+      },
+      {
+        "slot": 11,
+        "type": "upgrade",
+        "index": 0
+      },
+      {
+        "slot": 15,
+        "type": "upgrade",
+        "index": 1
+      },
+      {
+        "slot": 29,
+        "type": "upgrade",
+        "index": 2
+      },
+      {
+        "slot": 33,
+        "type": "upgrade",
+        "index": 3
+      },
+      {
+        "slot": 0,
+        "type": "inventory",
+        "index": 0
+      },
+      {
+        "slot": 9,
+        "type": "inventory",
+        "index": 1
+      },
+      {
+        "slot": 18,
+        "type": "inventory",
+        "index": 2
+      },
+      {
+        "slot": 27,
+        "type": "inventory",
+        "index": 3
+      },
+      {
+        "slot": 1,
+        "type": "inventory",
+        "index": 4
+      },
+      {
+        "slot": 10,
+        "type": "inventory",
+        "index": 5
+      },
+      {
+        "slot": 19,
+        "type": "inventory",
+        "index": 6
+      },
+      {
+        "slot": 28,
+        "type": "inventory",
+        "index": 7
+      },
+      {
+        "slot": 7,
+        "type": "inventory",
+        "index": 8
+      },
+      {
+        "slot": 16,
+        "type": "inventory",
+        "index": 9
+      },
+      {
+        "slot": 25,
+        "type": "inventory",
+        "index": 10
+      },
+      {
+        "slot": 34,
+        "type": "inventory",
+        "index": 11
+      },
+      {
+        "slot": 8,
+        "type": "inventory",
+        "index": 12
+      },
+      {
+        "slot": 17,
+        "type": "inventory",
+        "index": 13
+      },
+      {
+        "slot": 26,
+        "type": "inventory",
+        "index": 14
+      },
+      {
+        "slot": 35,
+        "type": "inventory",
+        "index": 15
+      }
+    ],
+    "source_slots": [
+      {
+        "type": "boiler",
+        "x": 80,
+        "y": 42
+      },
+      {
+        "type": "booster",
+        "x": 80,
+        "y": 70
+      },
+      {
+        "type": "weapon",
+        "x": 48,
+        "y": 21
+      },
+      {
+        "type": "weapon",
+        "x": 112,
+        "y": 21
+      },
+      {
+        "type": "upgrade",
+        "x": 48,
+        "y": 44
+      },
+      {
+        "type": "upgrade",
+        "x": 112,
+        "y": 44
+      },
+      {
+        "type": "upgrade",
+        "x": 48,
+        "y": 67
+      },
+      {
+        "type": "upgrade",
+        "x": 112,
+        "y": 67
+      },
+      {
+        "type": "inventory",
+        "x": 8,
+        "y": 18,
+        "cols": 2,
+        "rows": 4
+      },
+      {
+        "type": "inventory",
+        "x": 134,
+        "y": 18,
+        "cols": 2,
+        "rows": 4
+      }
+    ]
+  },
+  "warship": {
+    "size": 54,
+    "glyph": "",
+    "slots": [
+      {
+        "slot": 2,
+        "type": "boiler",
+        "index": 0
+      },
+      {
+        "slot": 4,
+        "type": "boiler",
+        "index": 1
+      },
+      {
+        "slot": 6,
+        "type": "boiler",
+        "index": 2
+      },
+      {
+        "slot": 20,
+        "type": "upgrade",
+        "index": 0
+      },
+      {
+        "slot": 21,
+        "type": "upgrade",
+        "index": 1
+      },
+      {
+        "slot": 22,
+        "type": "upgrade",
+        "index": 2
+      },
+      {
+        "slot": 38,
+        "type": "upgrade",
+        "index": 3
+      },
+      {
+        "slot": 39,
+        "type": "upgrade",
+        "index": 4
+      },
+      {
+        "slot": 40,
+        "type": "upgrade",
+        "index": 5
+      },
+      {
+        "slot": 23,
+        "type": "weapon",
+        "index": 0
+      },
+      {
+        "slot": 41,
+        "type": "weapon",
+        "index": 1
+      },
+      {
+        "slot": 24,
+        "type": "dye",
+        "index": 0
+      },
+      {
+        "slot": 42,
+        "type": "booster",
+        "index": 0
+      },
+      {
+        "slot": 0,
+        "type": "inventory",
+        "index": 0
+      },
+      {
+        "slot": 9,
+        "type": "inventory",
+        "index": 1
+      },
+      {
+        "slot": 18,
+        "type": "inventory",
+        "index": 2
+      },
+      {
+        "slot": 27,
+        "type": "inventory",
+        "index": 3
+      },
+      {
+        "slot": 36,
+        "type": "inventory",
+        "index": 4
+      },
+      {
+        "slot": 1,
+        "type": "inventory",
+        "index": 5
+      },
+      {
+        "slot": 10,
+        "type": "inventory",
+        "index": 6
+      },
+      {
+        "slot": 19,
+        "type": "inventory",
+        "index": 7
+      },
+      {
+        "slot": 28,
+        "type": "inventory",
+        "index": 8
+      },
+      {
+        "slot": 37,
+        "type": "inventory",
+        "index": 9
+      },
+      {
+        "slot": 7,
+        "type": "inventory",
+        "index": 10
+      },
+      {
+        "slot": 16,
+        "type": "inventory",
+        "index": 11
+      },
+      {
+        "slot": 25,
+        "type": "inventory",
+        "index": 12
+      },
+      {
+        "slot": 34,
+        "type": "inventory",
+        "index": 13
+      },
+      {
+        "slot": 43,
+        "type": "inventory",
+        "index": 14
+      },
+      {
+        "slot": 8,
+        "type": "inventory",
+        "index": 15
+      },
+      {
+        "slot": 17,
+        "type": "inventory",
+        "index": 16
+      },
+      {
+        "slot": 26,
+        "type": "inventory",
+        "index": 17
+      },
+      {
+        "slot": 35,
+        "type": "inventory",
+        "index": 18
+      },
+      {
+        "slot": 44,
+        "type": "inventory",
+        "index": 19
+      }
+    ],
+    "source_slots": [
+      {
+        "type": "upgrade",
+        "x": 32,
+        "y": 70
+      },
+      {
+        "type": "upgrade",
+        "x": 54,
+        "y": 70
+      },
+      {
+        "type": "upgrade",
+        "x": 76,
+        "y": 70
+      },
+      {
+        "type": "weapon",
+        "x": 102,
+        "y": 70
+      },
+      {
+        "type": "dye",
+        "x": 128,
+        "y": 70
+      },
+      {
+        "type": "upgrade",
+        "x": 32,
+        "y": 92
+      },
+      {
+        "type": "upgrade",
+        "x": 54,
+        "y": 92
+      },
+      {
+        "type": "upgrade",
+        "x": 76,
+        "y": 92
+      },
+      {
+        "type": "weapon",
+        "x": 102,
+        "y": 92
+      },
+      {
+        "type": "booster",
+        "x": 128,
+        "y": 92
+      },
+      {
+        "type": "boiler",
+        "x": 40,
+        "y": 40
+      },
+      {
+        "type": "boiler",
+        "x": 80,
+        "y": 40
+      },
+      {
+        "type": "boiler",
+        "x": 120,
+        "y": 40
+      },
+      {
+        "type": "inventory",
+        "x": -62,
+        "y": 8,
+        "cols": 3,
+        "rows": 11,
+        "boxed": true
+      },
+      {
+        "type": "inventory",
+        "x": 186,
+        "y": 8,
+        "cols": 3,
+        "rows": 11,
+        "boxed": true
+      }
+    ]
+  }
+}
