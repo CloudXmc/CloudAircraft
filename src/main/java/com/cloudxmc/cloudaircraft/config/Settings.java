@@ -1,0 +1,160 @@
+package com.cloudxmc.cloudaircraft.config;
+
+import java.io.File;
+import java.util.*;
+import org.bukkit.configuration.file.YamlConfiguration;
+import org.bukkit.plugin.java.JavaPlugin;
+
+/** 启动/重载时构建不可变配置快照；事件不裸读 getConfig。 */
+public final class Settings {
+  private final JavaPlugin plugin;
+  private volatile Map<String, AircraftType> types = Map.of();
+  private volatile YamlConfiguration config, messages, menus, recipes;
+
+  public Settings(JavaPlugin p) {
+    plugin = p;
+  }
+
+  public synchronized void reload() {
+    for (String name : List.of("config.yml", "messages.yml", "menus.yml", "recipes.yml"))
+      if (!new File(plugin.getDataFolder(), name).exists()) plugin.saveResource(name, false);
+    var c = YamlConfiguration.loadConfiguration(new File(plugin.getDataFolder(), "config.yml"));
+    var m = YamlConfiguration.loadConfiguration(new File(plugin.getDataFolder(), "messages.yml"));
+    var u = YamlConfiguration.loadConfiguration(new File(plugin.getDataFolder(), "menus.yml"));
+    var built = new LinkedHashMap<String, AircraftType>();
+    var section = c.getConfigurationSection("aircraft");
+    if (section == null) throw new IllegalArgumentException("aircraft");
+    for (String id : section.getKeys(false)) {
+      var s = section.getConfigurationSection(id);
+      built.put(
+          id,
+          new AircraftType(
+              id,
+              s.getString("name", id),
+              s.getString("model", "ca_" + id),
+              s.getBoolean("hover"),
+              limit(s.getInt("seats", 1), 1, 6),
+              limit(s.getInt("cargo", 9), 0, 108),
+              positive(s.getDouble("speed", 0.5), 0.1, 1.5),
+              positive(s.getDouble("acceleration", 0.008), 0.001, 0.05),
+              positive(s.getDouble("turn", 2), 0.1, 6),
+              positive(s.getDouble("climb", 0.3), 0.05, 0.8),
+              positive(s.getDouble("fuel", 1200), 1, 100000),
+              positive(s.getDouble("burn", 0.1), 0, 10),
+              positive(s.getDouble("health", 100), 1, 10000),
+              positive(s.getDouble("radius", 2), 0.4, 12),
+              limit(s.getInt("weapons", 0), 0, 6),
+              limit(s.getInt("upgrade-slots", 3), 0, 12),
+              limit(s.getInt("banner-slots", 0), 0, 2),
+              s.getBoolean("booster"),
+              mounts(s.getMapList("weapon-mounts"))));
+    }
+    var r = YamlConfiguration.loadConfiguration(new File(plugin.getDataFolder(), "recipes.yml"));
+    types = Collections.unmodifiableMap(built);
+    config = c;
+    messages = m;
+    menus = u;
+    recipes = r;
+  }
+
+  private List<Map<String, List<WeaponMount>>> mounts(List<Map<?, ?>> groups) {
+    List<Map<String, List<WeaponMount>>> result = new ArrayList<>();
+    for (Map<?, ?> group : groups) {
+      Map<String, List<WeaponMount>> parsed = new HashMap<>();
+      for (var entry : group.entrySet()) {
+        List<WeaponMount> positions = new ArrayList<>();
+        if (entry.getValue() instanceof List<?> list)
+          for (Object value : list)
+            if (value instanceof Map<?, ?> m)
+              positions.add(
+                  new WeaponMount(
+                      number(m, "x"),
+                      number(m, "y"),
+                      number(m, "z"),
+                      (float) number(m, "yaw"),
+                      (float) number(m, "pitch")));
+        parsed.put(entry.getKey().toString(), List.copyOf(positions));
+      }
+      result.add(Map.copyOf(parsed));
+    }
+    return List.copyOf(result);
+  }
+
+  private double number(Map<?, ?> m, String key) {
+    Object v = m.get(key);
+    return v instanceof Number n && Double.isFinite(n.doubleValue()) ? n.doubleValue() : 0;
+  }
+
+  private static int limit(int v, int a, int b) {
+    return Math.max(a, Math.min(b, v));
+  }
+
+  private static double positive(double v, double a, double b) {
+    return Double.isFinite(v) ? Math.max(a, Math.min(b, v)) : a;
+  }
+
+  public Map<String, AircraftType> types() {
+    return types;
+  }
+
+  public AircraftType type(String id) {
+    return types.get(id);
+  }
+
+  public Set<String> itemIds() {
+    var s = recipes.getConfigurationSection("recipes");
+    return s == null ? Set.of() : Set.copyOf(s.getKeys(false));
+  }
+
+  public org.bukkit.configuration.ConfigurationSection recipe(String id) {
+    return recipes.getConfigurationSection("recipes.cloudaircraft:" + id);
+  }
+
+  public String message(String k) {
+    return messages.getString(k, k);
+  }
+
+  public String menu(String k) {
+    return menus.getString(k, k);
+  }
+
+  public List<String> lore(String k) {
+    return menus.getStringList(k);
+  }
+
+  public int maxActive() {
+    return limit(config.getInt("limits.server", 100), 1, 1000);
+  }
+
+  public int maxOwned() {
+    return limit(config.getInt("limits.player", 8), 1, 100);
+  }
+
+  public boolean allowed(String world) {
+    return !config.getStringList("disabled-worlds").contains(world);
+  }
+
+  public int ceiling() {
+    return limit(config.getInt("flight.ceiling", 300), 32, 1024);
+  }
+
+  public boolean combat() {
+    return config.getBoolean("combat.enabled", true);
+  }
+
+  public boolean pvp() {
+    return config.getBoolean("combat.pvp", false);
+  }
+
+  public boolean blockDamage() {
+    return config.getBoolean("combat.block-damage", false);
+  }
+
+  public int autosave() {
+    return limit(config.getInt("autosave-ticks", 100), 20, 1200);
+  }
+
+  public int fuelValue(String material) {
+    return Math.max(0, config.getInt("fuel-values." + material.toLowerCase(Locale.ROOT)));
+  }
+}

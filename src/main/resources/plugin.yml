@@ -1,0 +1,66 @@
+# 插件注册名，固定 CloudAircraft。
+name: CloudAircraft
+# 插件版本，每次发行构建递增。
+version: 1.0.7
+# JavaPlugin 主类完整路径，固定值。
+main: com.cloudxmc.cloudaircraft.CloudAircraftPlugin
+# 目标 Bukkit API 版本，固定 1.21.11。
+api-version: 1.21.11
+# 允许 Folia 加载；true 不代表自动证明线程安全。
+folia-supported: true
+# 作者/移植维护者署名。
+author: xWtree
+# 项目组织网站。
+website: https://github.com/CloudXmc
+# 用途说明，仅文本。
+description: Immersive Aircraft 服务端玩法移植，BetterModel 与 CraftEngine 联动。
+# 必需前置，缺少时服务端拒绝加载本插件。
+depend:
+- BetterModel
+- CraftEngine
+# 可选前置，存在时在本插件之前启用。
+softdepend:
+- Vault
+- PlaceholderAPI
+# 由服务端运行时下载的公共依赖 Maven 坐标，不打入插件 Jar。
+libraries:
+- com.google.code.gson:gson:2.11.0
+- net.kyori:adventure-text-minimessage:4.26.1
+# 注册的主指令定义。
+commands:
+  # 机型定义；键必须与 CraftEngine 物品标识对应。
+  aircraft:
+    # 用途说明，仅文本。
+    description: 飞机管理
+    # 指令用法提示。
+    usage: /aircraft help
+    # 主指令别名列表。
+    aliases:
+    - plane
+    - ca
+    # 使用指令所需权限节点。
+    permission: cloudaircraft.use
+# 权限节点定义。
+permissions:
+  # 本项对应 cloudaircraft.use；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft.use:
+    # 用途说明，仅文本。
+    description: 使用飞机和菜单
+    # 默认授权范围，true 为所有人，op 为管理员。
+    default: true
+  # 本项对应 cloudaircraft.combat；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft.combat:
+    # 用途说明，仅文本。
+    description: 使用机载武器
+    # 默认授权范围，true 为所有人，op 为管理员。
+    default: op
+  # 本项对应 cloudaircraft.admin；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft.admin:
+    # 用途说明，仅文本。
+    description: 给予飞机物品与重载配置
+    # 默认授权范围，true 为所有人，op 为管理员。
+    default: op
+
+
+
+

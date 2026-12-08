@@ -1,0 +1,232 @@
+{
+  "target": "Folia 1.21.11-14 / 529aabc",
+  "checks": [
+    "release 1.0.7 joins Folia with two scheduler threads",
+    "all models with body interaction boxes load and aircraft places",
+    "release fuel transaction persists",
+    "release native seat mounts with body hitboxes",
+    "release aircraft moves and climbs with body hitboxes",
+    "release reload completes",
+    "release smoke has no driver exceptions"
+  ],
+  "errors": [],
+  "states": [
+    {
+      "plane": {
+        "id": "b9828ec6-d998-445d-84fd-30e24647ec3a",
+        "owner": "2da3749b-c21c-3c00-a839-6f77f35bce80",
+        "type": "biplane",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 360.5,
+        "y": -59.9,
+        "z": 8.5,
+        "yaw": 0,
+        "fuel": 0,
+        "health": 100,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": ""
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "riding": false,
+      "id": "b9828ec6-d998-445d-84fd-30e24647ec3a",
+      "inside": false,
+      "playerY": -60,
+      "inventory": [],
+      "playerZ": 2.5
+    },
+    {
+      "plane": {
+        "id": "b9828ec6-d998-445d-84fd-30e24647ec3a",
+        "owner": "2da3749b-c21c-3c00-a839-6f77f35bce80",
+        "type": "biplane",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 360.5,
+        "y": -59.9,
+        "z": 8.5,
+        "yaw": 0,
+        "fuel": 160,
+        "health": 100,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": ""
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "riding": false,
+      "id": "b9828ec6-d998-445d-84fd-30e24647ec3a",
+      "inside": false,
+      "playerY": -60,
+      "inventory": [
+        {
+          "slot": 9,
+          "count": 3,
+          "custom": "",
+          "type": "COAL"
+        }
+      ],
+      "playerZ": 2.5
+    },
+    {
+      "plane": {
+        "id": "b9828ec6-d998-445d-84fd-30e24647ec3a",
+        "owner": "2da3749b-c21c-3c00-a839-6f77f35bce80",
+        "type": "biplane",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 360.5,
+        "y": -59.9,
+        "z": 8.5,
+        "yaw": 0,
+        "fuel": 160,
+        "health": 100,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": ""
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "riding": true,
+      "id": "b9828ec6-d998-445d-84fd-30e24647ec3a",
+      "inside": true,
+      "playerY": -60.00000152587891,
+      "inventory": [
+        {
+          "slot": 9,
+          "count": 3,
+          "custom": "",
+          "type": "COAL"
+        }
+      ],
+      "playerZ": 7.900000095367432
+    },
+    {
+      "plane": {
+        "id": "b9828ec6-d998-445d-84fd-30e24647ec3a",
+        "owner": "2da3749b-c21c-3c00-a839-6f77f35bce80",
+        "type": "biplane",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 360.5,
+        "y": -55.5702256827498,
+        "z": 20.26000000000001,
+        "yaw": 0,
+        "fuel": 155.80100000000002,
+        "health": 100,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": ""
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "riding": true,
+      "id": "b9828ec6-d998-445d-84fd-30e24647ec3a",
+      "inside": true,
+      "playerY": -55.356057739257814,
+      "inventory": [
+        {
+          "slot": 9,
+          "count": 3,
+          "custom": "",
+          "type": "COAL"
+        }
+      ],
+      "playerZ": 20.139999389648438
+    }
+  ],
+  "messages": [
+    "",
+    "[沉浸式飞机] 已组装双翼机。",
+    "PROBE seeded biplane",
+    "PROBE_STATE {\"plane\":{\"id\":\"b9828ec6-d998-445d-84fd-30e24647ec3a\",\"owner\":\"2da3749b-c21c-3c00-a839-6f77f35bce80\",\"type\":\"biplane\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":360.5,\"y\":-59.9,\"z\":8.5,\"yaw\":0.0,\"fuel\":0.0,\"health\":100.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\"},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"riding\":false,\"id\":\"b9828ec6-d998-445d-84fd-30e24647ec3a\",\"inside\":false,\"playerY\":-60.0,\"inventory\":[],\"playerZ\":2.5}",
+    "PROBE item",
+    "[沉浸式飞机] 已添加燃料。",
+    "PROBE_STATE {\"plane\":{\"id\":\"b9828ec6-d998-445d-84fd-30e24647ec3a\",\"owner\":\"2da3749b-c21c-3c00-a839-6f77f35bce80\",\"type\":\"biplane\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":360.5,\"y\":-59.9,\"z\":8.5,\"yaw\":0.0,\"fuel\":160.0,\"health\":100.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\"},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"riding\":false,\"id\":\"b9828ec6-d998-445d-84fd-30e24647ec3a\",\"inside\":false,\"playerY\":-60.0,\"inventory\":[{\"slot\":9,\"count\":3,\"custom\":\"\",\"type\":\"COAL\"}],\"playerZ\":2.5}",
+    "[沉浸式飞机] W/S 调整油门，A/D 转向，鼠标控制方向，空格爬升，低头下降；Shift 下机；空手右键打开界面；/aircraft boost 使用烟花助推。",
+    "PROBE_STATE {\"plane\":{\"id\":\"b9828ec6-d998-445d-84fd-30e24647ec3a\",\"owner\":\"2da3749b-c21c-3c00-a839-6f77f35bce80\",\"type\":\"biplane\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":360.5,\"y\":-59.9,\"z\":8.5,\"yaw\":0.0,\"fuel\":160.0,\"health\":100.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\"},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"riding\":true,\"id\":\"b9828ec6-d998-445d-84fd-30e24647ec3a\",\"inside\":true,\"playerY\":-60.00000152587891,\"inventory\":[{\"slot\":9,\"count\":3,\"custom\":\"\",\"type\":\"COAL\"}],\"playerZ\":7.900000095367432}",
+    "[沉浸式飞机] 发动机已启动。",
+    "PROBE_STATE {\"plane\":{\"id\":\"b9828ec6-d998-445d-84fd-30e24647ec3a\",\"owner\":\"2da3749b-c21c-3c00-a839-6f77f35bce80\",\"type\":\"biplane\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":360.5,\"y\":-55.5702256827498,\"z\":20.26000000000001,\"yaw\":0.0,\"fuel\":155.80100000000002,\"health\":100.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\"},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"riding\":true,\"id\":\"b9828ec6-d998-445d-84fd-30e24647ec3a\",\"inside\":true,\"playerY\":-55.356057739257814,\"inventory\":[{\"slot\":9,\"count\":3,\"custom\":\"\",\"type\":\"COAL\"}],\"playerZ\":20.139999389648438}",
+    "[沉浸式飞机] 配置与语言已重载；已放置飞机保留当前机型参数，回收再放置后更新。"
+  ],
+  "menus": [
+    {
+      "title": "燃料槽",
+      "component": {
+        "italic": 0,
+        "extra": [
+          {
+            "color": "white",
+            "font": "cloudaircraft:gui",
+            "text": ""
+          },
+          {
+            "color": "black",
+            "text": "燃料槽"
+          }
+        ],
+        "text": ""
+      }
+    },
+    {
+      "title": "燃料槽",
+      "component": {
+        "italic": 0,
+        "extra": [
+          {
+            "color": "white",
+            "font": "cloudaircraft:gui",
+            "text": ""
+          },
+          {
+            "color": "black",
+            "text": "燃料槽"
+          }
+        ],
+        "text": ""
+      }
+    }
+  ]
+}
