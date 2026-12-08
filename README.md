@@ -1,4 +1,23 @@
-# CloudAircraft 1.0.17
+<p align="center">
+  <img src=".github/assets/cloudxmc.png" width="112" alt="CloudXmc">
+</p>
+
+<h1 align="center">CloudAircraft</h1>
+
+<p align="center"><strong>沉浸式飞行器玩法的服务端实现与历史版本源码。</strong></p>
+
+<p align="center">
+  <img src=".github/assets/cloudxmc-project.svg" alt="服务端插件">
+  <img src=".github/assets/cloudxmc-status.svg" alt="源码迁移">
+</p>
+
+<p align="center">
+  <a href="https://github.com/CloudXmc">组织首页</a> ·
+  <a href="docs/organization/MIGRATION.md">来源与整理记录</a> ·
+  <a href="docs/organization/CONTRIBUTING.zh-CN.md">参与贡献</a>
+</p>
+
+---
 
 目标是把 Immersive Aircraft 按原版源码移植为纯服务端插件。1.0.15 按用户要求调整冲突键：再次右键当前座位下机，Shift/Ctrl 减油门/下降，F 打开机载界面，并统一骑乘右键开火。1.0.13 修复离线丢物、事务伤害丢失、武器槽位、高空快照和涉水引擎五项审查问题，详见《更新说明-1.0.13.md》。**当前仍未完成 1:1 还原**；其余可实现待办及客户端限制见《原版还原对照表-1.0.12.md》。
 
