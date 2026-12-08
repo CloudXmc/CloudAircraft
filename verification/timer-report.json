@@ -1,0 +1,23 @@
+{
+  "target": "Folia 1.21.11-14 / BetterModel 3.5.1",
+  "checks": [
+    "timer client joins",
+    "expired aircraft exists before scheduled scan",
+    "official scheduler automatically clears expired aircraft without scan command"
+  ],
+  "errors": [],
+  "states": [],
+  "messages": [
+    "",
+    "",
+    "[沉浸式飞机] 已组装双翼机。",
+    "PROBE seeded biplane",
+    "AUDIT_OFFLINE 956e7557-959d-4f2c-89dd-75ae8d687475",
+    "[沉浸式飞机] 配置与语言已重载；已放置飞机保留当前机型参数，回收再放置后更新。",
+    "AUDIT scan requested",
+    "[沉浸式飞机] 配置与语言已重载；已放置飞机保留当前机型参数，回收再放置后更新。"
+  ],
+  "menus": [],
+  "jarSha": "3482b29c22f1e190288414a00d118852ce34f80e0bf877b8870dd4423c0a06ea",
+  "after": "§7[沉浸式飞机] §b飞机 956e7557-959d-4f2c-89dd-75ae8d687475\n§7机型：§fbiplane §7状态：§f已清除\n§7所有者：§fb528b2aa-f394-3866-b616-aa2f468066d2\n§7位置：§funloaded_aircraft_test_world 10.00, 80.00, 10.00\n§7创建：§f2026-11-14T13:31:17.512Z\n§7最后使用：§f2026-11-14T13:31:17.512Z\n§7删除：§f2026-11-22T13:31:29.250Z\n§7原因：§f超过闲置期限\n"
+}

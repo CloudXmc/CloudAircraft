@@ -1,0 +1,32 @@
+{
+  "version": "1.0.17",
+  "jarSha256": "3482b29c22f1e190288414a00d118852ce34f80e0bf877b8870dd4423c0a06ea",
+  "jvmChecks": 55,
+  "runtimeChecks": [
+    {
+      "file": "archives-luminol-report.json",
+      "checks": 23
+    },
+    {
+      "file": "archives-folia-report.json",
+      "checks": 23
+    },
+    {
+      "file": "restart-report.json",
+      "checks": 8
+    },
+    {
+      "file": "timer-report.json",
+      "checks": 3
+    }
+  ],
+  "protocolChecks": 57,
+  "targets": [
+    "Luminol 1.21.11",
+    "Folia 1.21.11-14 / 529aabc"
+  ],
+  "bettermodel": "3.5.1",
+  "craftengine": "26.9.2",
+  "graphicalClientTest": false,
+  "ghostAfterRestart": "uncertain; not reproduced"
+}

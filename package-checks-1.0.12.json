@@ -1,0 +1,407 @@
+{
+  "version": "1.0.12",
+  "models": {
+    "ca_airship": {
+      "cubes": 251,
+      "groups": 28,
+      "texture_dimensions": [
+        [
+          128,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          1024,
+          128
+        ]
+      ],
+      "body_and_seat_geometry_preserved": true
+    },
+    "ca_bamboo_hopper": {
+      "cubes": 157,
+      "groups": 70,
+      "texture_dimensions": [
+        [
+          256,
+          256
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ]
+      ],
+      "body_and_seat_geometry_preserved": true
+    },
+    "ca_biplane": {
+      "cubes": 85,
+      "groups": 36,
+      "texture_dimensions": [
+        [
+          128,
+          128
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ]
+      ],
+      "body_and_seat_geometry_preserved": true
+    },
+    "ca_cargo_airship": {
+      "cubes": 287,
+      "groups": 21,
+      "texture_dimensions": [
+        [
+          128,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          1024,
+          128
+        ]
+      ],
+      "body_and_seat_geometry_preserved": true
+    },
+    "ca_gyrodyne": {
+      "cubes": 109,
+      "groups": 26,
+      "texture_dimensions": [
+        [
+          128,
+          128
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          1024,
+          32
+        ]
+      ],
+      "body_and_seat_geometry_preserved": true
+    },
+    "ca_quadrocopter": {
+      "cubes": 56,
+      "groups": 18,
+      "texture_dimensions": [
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          256,
+          16
+        ]
+      ],
+      "body_and_seat_geometry_preserved": true
+    },
+    "ca_warship": {
+      "cubes": 450,
+      "groups": 161,
+      "texture_dimensions": [
+        [
+          512,
+          512
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          1024,
+          128
+        ]
+      ],
+      "body_and_seat_geometry_preserved": true
+    }
+  },
+  "languages": {
+    "zh_cn": {
+      "keys": 145,
+      "sha256": "8ebc2ebeb1e130efe93775a5bc7fce82dab3064cf1a9f20a0b78a0dacab88ba5",
+      "unchanged_from_mod": true
+    },
+    "en_us": {
+      "keys": 145,
+      "sha256": "e7b0afdfe2dcf020352f99fbae53fad023e08bb9aca97d337677407d07a85a8e",
+      "unchanged_from_mod": true
+    }
+  },
+  "pack": {
+    "entries": 5852,
+    "json_files": 5609,
+    "cube_elements": 9421,
+    "aircraft_item_models": 192,
+    "missing_references": [],
+    "aircraft_mesh_triangle_references": 0,
+    "sha1": "dffb01abb1c039f0d257053a4aad3500c78e31d6"
+  },
+  "original_baseline": {
+    "fingerprinted_files": 201,
+    "aircraft": 7,
+    "upgrades": 11,
+    "byte_preserved": true
+  },
+  "vanilla_fuels": {
+    "entries": 280,
+    "coal": 1600,
+    "coal_block": 16000
+  },
+  "jar_sha256": "4cc200fd929446b9a3409b4917117601166787bfe7e4b8dff8a8b075d64690f3"
+}

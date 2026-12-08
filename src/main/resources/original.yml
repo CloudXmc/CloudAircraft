@@ -1,0 +1,17 @@
+# 对照 Immersive Aircraft Config.java 的服务端参数。旧 config.yml 中 speed/turn/climb/burn/fuel 不再用于原版积分。
+# 燃料消耗倍率，有限数 0–100；原版默认 1，0 表示不需燃料。
+fuel-consumption: 1.0
+# 创造模式是否也需要燃料利用率，true/false；原版默认 false。
+burn-fuel-in-creative: false
+# 接受原版熔炉燃料，true/false；原版默认 true。
+accept-vanilla-fuel: true
+# 额外燃料：原版材质名小写到燃烧 tick，整数 0–100000；0 为禁用，超过范围截断以保护存档边界。
+fuel-list:
+  # 原版 Config.java 的唯一默认额外燃料，烈焰粉燃烧 1200 tick。
+  blaze_powder: 1200
+# 晴天风强度，有限数 0–100；原版默认 1。
+wind-clear-weather: 1.0
+# 雨天风强度，有限数 0–100；原版默认 3。
+wind-rain-weather: 3.0
+# 雷暴风强度，有限数 0–100；原版默认 3。
+wind-thunder-weather: 3.0

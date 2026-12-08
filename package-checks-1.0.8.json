@@ -1,0 +1,19 @@
+{
+  "version": "1.0.8",
+  "jar_sha256": "668507DE17138F65BD1302E66021B31950110069330B3B63EB3B1702BDD8B305",
+  "models": {
+    "ca_airship": 1,
+    "ca_bamboo_hopper": 27,
+    "ca_biplane": 14,
+    "ca_cargo_airship": 1,
+    "ca_gyrodyne": 8,
+    "ca_quadrocopter": 1,
+    "ca_warship": 1
+  },
+  "reports": {
+    "luminol351": 28,
+    "folia371": 28
+  },
+  "business_java_sources_unchanged_from_1_0_7": true,
+  "target_logs_no_errors_and_shutdown_clean": true
+}
