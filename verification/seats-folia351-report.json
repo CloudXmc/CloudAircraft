@@ -1,0 +1,281 @@
+{
+  "target": "folia351",
+  "checks": [
+    "client joined seat regression target",
+    "body packet mounts native seat and both registries",
+    "third-party cancellation leaves native and both registry states consistent",
+    "leave command clears native passenger, BetterModel cache and aircraft state",
+    "leave packet removes player from seat on client",
+    "reboard works after leave",
+    "Shift clears native passenger and both registries",
+    "Shift sends client passenger removal",
+    "explicit leave permits reboard after Shift control",
+    "BetterModel native dismount remains guarded; Shift uses explicit input path",
+    "seat switch preserves exactly one passenger record",
+    "passenger-seat leave clears state",
+    "target core rejects teleportAsync while still riding without corrupting seat state",
+    "cross-region teleport after dismount leaves no ride ownership",
+    "old aircraft retains no mounted player after cross-region teleport",
+    "no probe errors"
+  ],
+  "errors": [],
+  "states": [
+    {
+      "plane": {
+        "id": "a376f0a5-6bcc-4685-b215-855f2656a3f8",
+        "owner": "c1f37893-37d7-36e9-93ac-f9a731159077",
+        "type": "airship",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 296.5,
+        "y": -59.9,
+        "z": 8.5,
+        "yaw": 0,
+        "fuel": 0,
+        "health": 160,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": "",
+        "slots": {},
+        "boilerFuel": [
+          0
+        ]
+      },
+      "mainhand": "AIR",
+      "flight": {
+        "vx": 0,
+        "vertical": 0,
+        "vz": 0,
+        "yaw": 0,
+        "pitch": 0,
+        "throttle": 1,
+        "enginePower": 0.56882286,
+        "xInput": 0,
+        "yInput": 0,
+        "zInput": 0,
+        "lastZ": 0,
+        "roll": 0,
+        "waterLevel": 0
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "playerPitch": 0,
+      "exhaustion": 0,
+      "riding": true,
+      "inside": true,
+      "playerY": -60.25000152587891,
+      "inventory": [],
+      "playerZ": 8.800000190734863,
+      "food": 20,
+      "offhand": "AIR",
+      "carrierPitch": 0,
+      "nativeInput": {
+        "sprint": false,
+        "forward": false,
+        "jump": false,
+        "backward": false,
+        "shift": false
+      },
+      "id": "a376f0a5-6bcc-4685-b215-855f2656a3f8",
+      "carrierVelocity": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "plane": {
+        "id": "a376f0a5-6bcc-4685-b215-855f2656a3f8",
+        "owner": "c1f37893-37d7-36e9-93ac-f9a731159077",
+        "type": "airship",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 296.5,
+        "y": -59.9,
+        "z": 8.5,
+        "yaw": 0,
+        "fuel": 0,
+        "health": 160,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": "",
+        "slots": {},
+        "boilerFuel": [
+          0
+        ]
+      },
+      "mainhand": "AIR",
+      "flight": {
+        "vx": 0,
+        "vertical": 0,
+        "vz": 0,
+        "yaw": 0,
+        "pitch": 0,
+        "throttle": 0,
+        "enginePower": 0.20917694,
+        "xInput": 0,
+        "yInput": 0,
+        "zInput": 0,
+        "lastZ": 0,
+        "roll": 0,
+        "waterLevel": 0
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "playerPitch": 0,
+      "exhaustion": 0,
+      "riding": false,
+      "inside": false,
+      "playerY": -60,
+      "inventory": [],
+      "playerZ": 5000.5,
+      "food": 20,
+      "offhand": "AIR",
+      "nativeInput": {
+        "sprint": false,
+        "forward": false,
+        "jump": false,
+        "backward": false,
+        "shift": false
+      },
+      "id": "a376f0a5-6bcc-4685-b215-855f2656a3f8"
+    }
+  ],
+  "messages": [
+    "",
+    "[沉浸式飞机] 已组装双翼机。",
+    "PROBE seeded biplane",
+    "PROBE_BODY [{\"name\":\"b_body_hitbox_3\",\"id\":5850},{\"name\":\"b_body_hitbox_1\",\"id\":5846},{\"name\":\"b_body_hitbox_6\",\"id\":5856},{\"name\":\"b_body_hitbox_9\",\"id\":5862},{\"name\":\"b_body_hitbox_2\",\"id\":5848},{\"name\":\"b_body_hitbox_4\",\"id\":5852},{\"name\":\"b_body_hitbox_8\",\"id\":5860},{\"name\":\"b_body_hitbox_10\",\"id\":5864},{\"name\":\"b_body_hitbox_13\",\"id\":5870},{\"name\":\"b_body_hitbox_0\",\"id\":5844},{\"name\":\"b_body_hitbox_12\",\"id\":5868},{\"name\":\"b_body_hitbox_5\",\"id\":5854},{\"name\":\"b_body_hitbox_7\",\"id\":5858},{\"name\":\"b_body_hitbox_11\",\"id\":5866}]",
+    "[沉浸式飞机] 空格加油门，疾跑键（默认 Ctrl）减油门/刹车，W 压机头，S 拉机头，A/D 转向；F（交换副手键）打开机载界面，Shift 下机；命令 /aircraft manage、/aircraft leave 仍可使用。",
+    "PROBE_SEAT {\"vehicleId\":5843,\"cache\":true,\"total\":1,\"playerId\":5829,\"riding\":true,\"inside\":true}",
+    "PROBE_SEAT {\"vehicleId\":-1,\"cache\":false,\"total\":0,\"playerId\":5829,\"riding\":false,\"inside\":false}",
+    "PROBE_BODY [{\"name\":\"b_body_hitbox_3\",\"id\":5850},{\"name\":\"b_body_hitbox_1\",\"id\":5846},{\"name\":\"b_body_hitbox_6\",\"id\":5856},{\"name\":\"b_body_hitbox_9\",\"id\":5862},{\"name\":\"b_body_hitbox_2\",\"id\":5848},{\"name\":\"b_body_hitbox_4\",\"id\":5852},{\"name\":\"b_body_hitbox_8\",\"id\":5860},{\"name\":\"b_body_hitbox_10\",\"id\":5864},{\"name\":\"b_body_hitbox_13\",\"id\":5870},{\"name\":\"b_body_hitbox_0\",\"id\":5844},{\"name\":\"b_body_hitbox_12\",\"id\":5868},{\"name\":\"b_body_hitbox_5\",\"id\":5854},{\"name\":\"b_body_hitbox_7\",\"id\":5858},{\"name\":\"b_body_hitbox_11\",\"id\":5866}]",
+    " [!] New BetterModel release found: 3.7.1\n [!] New BetterModel snapshot found: 3.7.2-SNAPSHOT-548",
+    "[沉浸式飞机] 空格加油门，疾跑键（默认 Ctrl）减油门/刹车，W 压机头，S 拉机头，A/D 转向；F（交换副手键）打开机载界面，Shift 下机；命令 /aircraft manage、/aircraft leave 仍可使用。",
+    "PROBE_SEAT {\"vehicleId\":-1,\"cache\":false,\"total\":0,\"playerId\":5829,\"riding\":false,\"inside\":false}",
+    "PROBE_BODY [{\"name\":\"b_body_hitbox_3\",\"id\":5850},{\"name\":\"b_body_hitbox_1\",\"id\":5846},{\"name\":\"b_body_hitbox_6\",\"id\":5856},{\"name\":\"b_body_hitbox_9\",\"id\":5862},{\"name\":\"b_body_hitbox_2\",\"id\":5848},{\"name\":\"b_body_hitbox_4\",\"id\":5852},{\"name\":\"b_body_hitbox_8\",\"id\":5860},{\"name\":\"b_body_hitbox_10\",\"id\":5864},{\"name\":\"b_body_hitbox_13\",\"id\":5870},{\"name\":\"b_body_hitbox_0\",\"id\":5844},{\"name\":\"b_body_hitbox_12\",\"id\":5868},{\"name\":\"b_body_hitbox_5\",\"id\":5854},{\"name\":\"b_body_hitbox_7\",\"id\":5858},{\"name\":\"b_body_hitbox_11\",\"id\":5866}]",
+    "[沉浸式飞机] 空格加油门，疾跑键（默认 Ctrl）减油门/刹车，W 压机头，S 拉机头，A/D 转向；F（交换副手键）打开机载界面，Shift 下机；命令 /aircraft manage、/aircraft leave 仍可使用。",
+    "PROBE_SEAT {\"vehicleId\":5843,\"cache\":true,\"total\":1,\"playerId\":5829,\"riding\":true,\"inside\":true}",
+    "PROBE_SEAT {\"vehicleId\":-1,\"cache\":false,\"total\":0,\"playerId\":5829,\"riding\":false,\"inside\":false}",
+    "PROBE_BODY [{\"name\":\"b_body_hitbox_3\",\"id\":5850},{\"name\":\"b_body_hitbox_1\",\"id\":5846},{\"name\":\"b_body_hitbox_6\",\"id\":5856},{\"name\":\"b_body_hitbox_9\",\"id\":5862},{\"name\":\"b_body_hitbox_2\",\"id\":5848},{\"name\":\"b_body_hitbox_4\",\"id\":5852},{\"name\":\"b_body_hitbox_8\",\"id\":5860},{\"name\":\"b_body_hitbox_10\",\"id\":5864},{\"name\":\"b_body_hitbox_13\",\"id\":5870},{\"name\":\"b_body_hitbox_0\",\"id\":5844},{\"name\":\"b_body_hitbox_12\",\"id\":5868},{\"name\":\"b_body_hitbox_5\",\"id\":5854},{\"name\":\"b_body_hitbox_7\",\"id\":5858},{\"name\":\"b_body_hitbox_11\",\"id\":5866}]",
+    "[沉浸式飞机] 空格加油门，疾跑键（默认 Ctrl）减油门/刹车，W 压机头，S 拉机头，A/D 转向；F（交换副手键）打开机载界面，Shift 下机；命令 /aircraft manage、/aircraft leave 仍可使用。",
+    "PROBE_SEAT {\"vehicleId\":5843,\"cache\":true,\"total\":1,\"playerId\":5829,\"riding\":true,\"inside\":true}",
+    "PROBE_SEAT {\"vehicleId\":5843,\"cache\":true,\"total\":1,\"playerId\":5829,\"riding\":true,\"inside\":true}",
+    "[沉浸式飞机] 已组装飞艇。",
+    "PROBE seeded airship",
+    "PROBE_BODY [{\"name\":\"b_body_hitbox_0\",\"id\":6334}]",
+    "[沉浸式飞机] 发动机自动启动；W/S 前后，空格上升、疾跑键（默认 Ctrl）下降，A/D 转向（四旋翼为横移）；F（交换副手键）打开界面，Shift 下机；命令 /aircraft manage、/aircraft leave 仍可使用。",
+    "[沉浸式飞机] 已切换到座位 2。",
+    "PROBE_SEAT {\"vehicleId\":6333,\"cache\":true,\"total\":1,\"playerId\":5829,\"riding\":true,\"inside\":true}",
+    "PROBE_SEAT {\"vehicleId\":-1,\"cache\":false,\"total\":0,\"playerId\":5829,\"riding\":false,\"inside\":false}",
+    "PROBE_BODY [{\"name\":\"b_body_hitbox_0\",\"id\":6334}]",
+    "[沉浸式飞机] 发动机自动启动；W/S 前后，空格上升、疾跑键（默认 Ctrl）下降，A/D 转向（四旋翼为横移）；F（交换副手键）打开界面，Shift 下机；命令 /aircraft manage、/aircraft leave 仍可使用。",
+    "PROBE_STATE {\"plane\":{\"id\":\"a376f0a5-6bcc-4685-b215-855f2656a3f8\",\"owner\":\"c1f37893-37d7-36e9-93ac-f9a731159077\",\"type\":\"airship\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":296.5,\"y\":-59.9,\"z\":8.5,\"yaw\":0.0,\"fuel\":0.0,\"health\":160.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\",\"slots\":{},\"boilerFuel\":[0]},\"mainhand\":\"AIR\",\"flight\":{\"vx\":0.0,\"vertical\":0.0,\"vz\":0.0,\"yaw\":0.0,\"pitch\":0.0,\"throttle\":1.0,\"enginePower\":0.56882286,\"xInput\":0.0,\"yInput\":0.0,\"zInput\":0.0,\"lastZ\":0.0,\"roll\":0.0,\"waterLevel\":0.0},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"playerPitch\":0.0,\"exhaustion\":0.0,\"riding\":true,\"inside\":true,\"playerY\":-60.25000152587891,\"inventory\":[],\"playerZ\":8.800000190734863,\"food\":20,\"offhand\":\"AIR\",\"carrierPitch\":0.0,\"nativeInput\":{\"sprint\":false,\"forward\":false,\"jump\":false,\"backward\":false,\"shift\":false},\"id\":\"a376f0a5-6bcc-4685-b215-855f2656a3f8\",\"carrierVelocity\":[0.0,0.0,0.0]}",
+    "PROBE_STATE {\"plane\":{\"id\":\"a376f0a5-6bcc-4685-b215-855f2656a3f8\",\"owner\":\"c1f37893-37d7-36e9-93ac-f9a731159077\",\"type\":\"airship\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":296.5,\"y\":-59.9,\"z\":8.5,\"yaw\":0.0,\"fuel\":0.0,\"health\":160.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\",\"slots\":{},\"boilerFuel\":[0]},\"mainhand\":\"AIR\",\"flight\":{\"vx\":0.0,\"vertical\":0.0,\"vz\":0.0,\"yaw\":0.0,\"pitch\":0.0,\"throttle\":0.0,\"enginePower\":0.20917694,\"xInput\":0.0,\"yInput\":0.0,\"zInput\":0.0,\"lastZ\":0.0,\"roll\":0.0,\"waterLevel\":0.0},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"playerPitch\":0.0,\"exhaustion\":0.0,\"riding\":false,\"inside\":false,\"playerY\":-60.0,\"inventory\":[],\"playerZ\":5000.5,\"food\":20,\"offhand\":\"AIR\",\"nativeInput\":{\"sprint\":false,\"forward\":false,\"jump\":false,\"backward\":false,\"shift\":false},\"id\":\"a376f0a5-6bcc-4685-b215-855f2656a3f8\"}",
+    "PROBE_SEAT {\"vehicleId\":-1,\"cache\":false,\"total\":0,\"playerId\":5829,\"riding\":false,\"inside\":false}"
+  ],
+  "menus": [],
+  "jarSha": "dfbe58df4e45af20d79be4bb56de2888187afee1e4e7b35ab415326a2afdad3a",
+  "seats": [
+    {
+      "vehicleId": 5843,
+      "cache": true,
+      "total": 1,
+      "playerId": 5829,
+      "riding": true,
+      "inside": true
+    },
+    {
+      "vehicleId": -1,
+      "cache": false,
+      "total": 0,
+      "playerId": 5829,
+      "riding": false,
+      "inside": false
+    },
+    {
+      "vehicleId": -1,
+      "cache": false,
+      "total": 0,
+      "playerId": 5829,
+      "riding": false,
+      "inside": false
+    },
+    {
+      "vehicleId": 5843,
+      "cache": true,
+      "total": 1,
+      "playerId": 5829,
+      "riding": true,
+      "inside": true
+    },
+    {
+      "vehicleId": -1,
+      "cache": false,
+      "total": 0,
+      "playerId": 5829,
+      "riding": false,
+      "inside": false
+    },
+    {
+      "vehicleId": 5843,
+      "cache": true,
+      "total": 1,
+      "playerId": 5829,
+      "riding": true,
+      "inside": true
+    },
+    {
+      "vehicleId": 5843,
+      "cache": true,
+      "total": 1,
+      "playerId": 5829,
+      "riding": true,
+      "inside": true
+    },
+    {
+      "vehicleId": 6333,
+      "cache": true,
+      "total": 1,
+      "playerId": 5829,
+      "riding": true,
+      "inside": true
+    },
+    {
+      "vehicleId": -1,
+      "cache": false,
+      "total": 0,
+      "playerId": 5829,
+      "riding": false,
+      "inside": false
+    },
+    {
+      "vehicleId": -1,
+      "cache": false,
+      "total": 0,
+      "playerId": 5829,
+      "riding": false,
+      "inside": false
+    }
+  ]
+}
