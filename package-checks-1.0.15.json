@@ -1,0 +1,17 @@
+[
+  {
+    "file": "CloudAircraft-1.0.15-修复包.zip",
+    "sha256": "3eed83b6eaae5a281d3bb2aaf38d6d5daee4fa214f26d9b953fa3235bcf37289",
+    "bytes": 249276
+  },
+  {
+    "file": "CloudAircraft-1.0.15-源码.zip",
+    "sha256": "9368de1b863e9700ba1f33a11cfcd4e0a6e2a1d5427f61f49c15f5700348f3a4",
+    "bytes": 23888463
+  },
+  {
+    "file": "CloudAircraft-1.0.15.jar",
+    "sha256": "d4ee9d527c94a71d78464423b4266bfdc0e02beb048b595108ad5916b55157a7",
+    "bytes": 211536
+  }
+]

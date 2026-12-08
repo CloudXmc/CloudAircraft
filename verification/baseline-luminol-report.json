@@ -1,0 +1,78 @@
+{
+  "target": "luminol 1.21.11 / BetterModel 3.5.1 / CraftEngine 26.9.2",
+  "checks": [
+    "mount client joins",
+    "real carrier entity found",
+    "baseline carrier packet silently fails to board",
+    "baseline Bukkit carrier event silently fails to board",
+    "baseline model hitbox entry still boards, proving missing test path",
+    "leave cleans native and plugin riding state"
+  ],
+  "errors": [],
+  "states": [],
+  "messages": [
+    "",
+    "[沉浸式飞机] 已组装双翼机。",
+    "PROBE seeded biplane",
+    "PROBE_CARRIER 8714",
+    "PROBE_SEAT {\"vehicleId\":-1,\"cache\":false,\"total\":0,\"playerId\":8713,\"riding\":false,\"inside\":false}",
+    "PROBE_CARRIER 8714",
+    "PROBE_SEAT {\"vehicleId\":-1,\"cache\":false,\"total\":0,\"playerId\":8713,\"riding\":false,\"inside\":false}",
+    "PROBE_BODY [{\"name\":\"b_body_hitbox_13\",\"id\":8754},{\"name\":\"b_body_hitbox_0\",\"id\":8728},{\"name\":\"b_body_hitbox_8\",\"id\":8744},{\"name\":\"b_body_hitbox_11\",\"id\":8750},{\"name\":\"b_body_hitbox_3\",\"id\":8734},{\"name\":\"b_body_hitbox_6\",\"id\":8740},{\"name\":\"b_body_hitbox_7\",\"id\":8742},{\"name\":\"b_body_hitbox_4\",\"id\":8736},{\"name\":\"b_body_hitbox_10\",\"id\":8748},{\"name\":\"b_body_hitbox_9\",\"id\":8746},{\"name\":\"b_body_hitbox_1\",\"id\":8730},{\"name\":\"b_body_hitbox_5\",\"id\":8738},{\"name\":\"b_body_hitbox_2\",\"id\":8732},{\"name\":\"b_body_hitbox_12\",\"id\":8752}]",
+    "[沉浸式飞机] 空格加油门，Shift／Ctrl 减油门/刹车，W 压机头，S 拉机头，A/D 转向；F（交换副手键）打开机载界面，再次右键当前座位下机；命令 /aircraft manage、/aircraft leave 仍可使用。",
+    "PROBE_SEAT {\"vehicleId\":8727,\"cache\":true,\"total\":1,\"playerId\":8713,\"riding\":true,\"inside\":true}",
+    "PROBE_SEAT {\"vehicleId\":-1,\"cache\":false,\"total\":0,\"playerId\":8713,\"riding\":false,\"inside\":false}"
+  ],
+  "menus": [],
+  "jarSha": "d4ee9d527c94a71d78464423b4266bfdc0e02beb048b595108ad5916b55157a7",
+  "seats": [
+    {
+      "vehicleId": -1,
+      "cache": false,
+      "total": 0,
+      "playerId": 8713,
+      "riding": false,
+      "inside": false
+    },
+    {
+      "vehicleId": -1,
+      "cache": false,
+      "total": 0,
+      "playerId": 8713,
+      "riding": false,
+      "inside": false
+    },
+    {
+      "vehicleId": 8727,
+      "cache": true,
+      "total": 1,
+      "playerId": 8713,
+      "riding": true,
+      "inside": true
+    },
+    {
+      "vehicleId": -1,
+      "cache": false,
+      "total": 0,
+      "playerId": 8713,
+      "riding": false,
+      "inside": false
+    }
+  ],
+  "carrierPacket": {
+    "vehicleId": -1,
+    "cache": false,
+    "total": 0,
+    "playerId": 8713,
+    "riding": false,
+    "inside": false
+  },
+  "carrierEvent": {
+    "vehicleId": -1,
+    "cache": false,
+    "total": 0,
+    "playerId": 8713,
+    "riding": false,
+    "inside": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "version": "1.0.13",
+  "jarSha256": "178adf4021d6360f66e3201c909d5b765c6e792a234f5599099a9ddf4c738826",
+  "ownClasses": 58,
+  "dependenciesShaded": false,
+  "probeShipped": false,
+  "wrapperViolations": [],
+  "changedFiles": [
+    "src/main/resources/plugin.yml",
+    "src/main/java/com/cloudxmc/cloudaircraft/flight/FlightPhysics.java",
+    "src/main/java/com/cloudxmc/cloudaircraft/flight/PlaneSession.java",
+    "src/main/java/com/cloudxmc/cloudaircraft/gui/SlotInteractionService.java",
+    "src/main/java/com/cloudxmc/cloudaircraft/integration/WeaponSlots.java",
+    "src/main/java/com/cloudxmc/cloudaircraft/listener/AircraftListener.java",
+    "src/main/java/com/cloudxmc/cloudaircraft/manager/AircraftManager.java",
+    "src/main/java/com/cloudxmc/cloudaircraft/manager/ItemReturnService.java",
+    "src/main/java/com/cloudxmc/cloudaircraft/manager/WeaponService.java",
+    "src/main/java/com/cloudxmc/cloudaircraft/storage/ItemReturnStore.java",
+    "src/main/java/com/cloudxmc/cloudaircraft/storage/PlaneData.java",
+    "src/main/java/com/cloudxmc/cloudaircraft/storage/PlaneStore.java",
+    "src/test/java/com/cloudxmc/cloudaircraft/RegressionChecks.java"
+  ]
+}

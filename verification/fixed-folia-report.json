@@ -1,0 +1,186 @@
+{
+  "target": "folia 1.21.11 / BetterModel 3.5.1 / CraftEngine 26.9.2",
+  "checks": [
+    "mount client joins",
+    "real carrier entity found",
+    "carrier INTERACT packet boards with normal cooldown",
+    "leave cleans native and plugin riding state",
+    "Bukkit carrier event boards without double-consuming cooldown",
+    "current seat right click exits after carrier mount",
+    "seat exit removes client passenger",
+    "paired INTERACT_AT and INTERACT packets mount exactly once",
+    "leave cleans native and plugin riding state",
+    "model hitbox entry retains normal mounting",
+    "leave cleans native and plugin riding state",
+    "sneak right click carrier opens original GUI",
+    "sneak interaction does not mount",
+    "plain right click works again after closing menu",
+    "Shift aboard still keeps player seated",
+    "leave cleans native and plugin riding state",
+    "no driver errors"
+  ],
+  "errors": [],
+  "states": [],
+  "messages": [
+    "",
+    "[沉浸式飞机] 已组装双翼机。",
+    "PROBE seeded biplane",
+    "PROBE_CARRIER 9309",
+    "[沉浸式飞机] 空格加油门，Shift／Ctrl 减油门/刹车，W 压机头，S 拉机头，A/D 转向；F（交换副手键）打开机载界面，再次右键当前座位下机；命令 /aircraft manage、/aircraft leave 仍可使用。",
+    "PROBE_SEAT {\"inside\":true,\"riding\":true,\"playerId\":9308,\"total\":1,\"cache\":true,\"vehicleId\":9322}",
+    "PROBE_SEAT {\"inside\":false,\"riding\":false,\"playerId\":9308,\"total\":0,\"cache\":false,\"vehicleId\":-1}",
+    "PROBE_CARRIER 9309",
+    "[沉浸式飞机] 空格加油门，Shift／Ctrl 减油门/刹车，W 压机头，S 拉机头，A/D 转向；F（交换副手键）打开机载界面，再次右键当前座位下机；命令 /aircraft manage、/aircraft leave 仍可使用。",
+    "PROBE_SEAT {\"inside\":true,\"riding\":true,\"playerId\":9308,\"total\":1,\"cache\":true,\"vehicleId\":9322}",
+    "PROBE_SEAT {\"inside\":false,\"riding\":false,\"playerId\":9308,\"total\":0,\"cache\":false,\"vehicleId\":-1}",
+    "PROBE_CARRIER 9309",
+    "[沉浸式飞机] 空格加油门，Shift／Ctrl 减油门/刹车，W 压机头，S 拉机头，A/D 转向；F（交换副手键）打开机载界面，再次右键当前座位下机；命令 /aircraft manage、/aircraft leave 仍可使用。",
+    "PROBE_SEAT {\"inside\":true,\"riding\":true,\"playerId\":9308,\"total\":1,\"cache\":true,\"vehicleId\":9322}",
+    "PROBE_SEAT {\"inside\":false,\"riding\":false,\"playerId\":9308,\"total\":0,\"cache\":false,\"vehicleId\":-1}",
+    "PROBE_BODY [{\"id\":9347,\"name\":\"b_body_hitbox_12\"},{\"id\":9341,\"name\":\"b_body_hitbox_9\"},{\"id\":9349,\"name\":\"b_body_hitbox_13\"},{\"id\":9337,\"name\":\"b_body_hitbox_7\"},{\"id\":9323,\"name\":\"b_body_hitbox_0\"},{\"id\":9345,\"name\":\"b_body_hitbox_11\"},{\"id\":9331,\"name\":\"b_body_hitbox_4\"},{\"id\":9339,\"name\":\"b_body_hitbox_8\"},{\"id\":9343,\"name\":\"b_body_hitbox_10\"},{\"id\":9333,\"name\":\"b_body_hitbox_5\"},{\"id\":9329,\"name\":\"b_body_hitbox_3\"},{\"id\":9335,\"name\":\"b_body_hitbox_6\"},{\"id\":9327,\"name\":\"b_body_hitbox_2\"},{\"id\":9325,\"name\":\"b_body_hitbox_1\"}]",
+    "[沉浸式飞机] 空格加油门，Shift／Ctrl 减油门/刹车，W 压机头，S 拉机头，A/D 转向；F（交换副手键）打开机载界面，再次右键当前座位下机；命令 /aircraft manage、/aircraft leave 仍可使用。",
+    "PROBE_SEAT {\"inside\":true,\"riding\":true,\"playerId\":9308,\"total\":1,\"cache\":true,\"vehicleId\":9322}",
+    "PROBE_SEAT {\"inside\":false,\"riding\":false,\"playerId\":9308,\"total\":0,\"cache\":false,\"vehicleId\":-1}",
+    "PROBE_SEAT {\"inside\":false,\"riding\":false,\"playerId\":9308,\"total\":0,\"cache\":false,\"vehicleId\":-1}",
+    "[沉浸式飞机] 空格加油门，Shift／Ctrl 减油门/刹车，W 压机头，S 拉机头，A/D 转向；F（交换副手键）打开机载界面，再次右键当前座位下机；命令 /aircraft manage、/aircraft leave 仍可使用。",
+    "PROBE_SEAT {\"inside\":true,\"riding\":true,\"playerId\":9308,\"total\":1,\"cache\":true,\"vehicleId\":9322}",
+    "PROBE_SEAT {\"inside\":true,\"riding\":true,\"playerId\":9308,\"total\":1,\"cache\":true,\"vehicleId\":9322}",
+    "PROBE_SEAT {\"inside\":false,\"riding\":false,\"playerId\":9308,\"total\":0,\"cache\":false,\"vehicleId\":-1}",
+    " [!] New BetterModel release found: 3.7.1\n [!] New BetterModel snapshot found: 3.7.2-SNAPSHOT-548"
+  ],
+  "menus": [
+    {
+      "title": "双翼机",
+      "component": {
+        "italic": 0,
+        "extra": [
+          {
+            "color": "white",
+            "font": "cloudaircraft:aircraft_gui",
+            "text": ""
+          },
+          {
+            "color": "black",
+            "text": "双翼机"
+          }
+        ],
+        "text": ""
+      }
+    }
+  ],
+  "jarSha": "133870a590fff267d8b14a3fe7bc54b0d87c3168b0a392bcff51970982ffb1dc",
+  "seats": [
+    {
+      "inside": true,
+      "riding": true,
+      "playerId": 9308,
+      "total": 1,
+      "cache": true,
+      "vehicleId": 9322
+    },
+    {
+      "inside": false,
+      "riding": false,
+      "playerId": 9308,
+      "total": 0,
+      "cache": false,
+      "vehicleId": -1
+    },
+    {
+      "inside": true,
+      "riding": true,
+      "playerId": 9308,
+      "total": 1,
+      "cache": true,
+      "vehicleId": 9322
+    },
+    {
+      "inside": false,
+      "riding": false,
+      "playerId": 9308,
+      "total": 0,
+      "cache": false,
+      "vehicleId": -1
+    },
+    {
+      "inside": true,
+      "riding": true,
+      "playerId": 9308,
+      "total": 1,
+      "cache": true,
+      "vehicleId": 9322
+    },
+    {
+      "inside": false,
+      "riding": false,
+      "playerId": 9308,
+      "total": 0,
+      "cache": false,
+      "vehicleId": -1
+    },
+    {
+      "inside": true,
+      "riding": true,
+      "playerId": 9308,
+      "total": 1,
+      "cache": true,
+      "vehicleId": 9322
+    },
+    {
+      "inside": false,
+      "riding": false,
+      "playerId": 9308,
+      "total": 0,
+      "cache": false,
+      "vehicleId": -1
+    },
+    {
+      "inside": false,
+      "riding": false,
+      "playerId": 9308,
+      "total": 0,
+      "cache": false,
+      "vehicleId": -1
+    },
+    {
+      "inside": true,
+      "riding": true,
+      "playerId": 9308,
+      "total": 1,
+      "cache": true,
+      "vehicleId": 9322
+    },
+    {
+      "inside": true,
+      "riding": true,
+      "playerId": 9308,
+      "total": 1,
+      "cache": true,
+      "vehicleId": 9322
+    },
+    {
+      "inside": false,
+      "riding": false,
+      "playerId": 9308,
+      "total": 0,
+      "cache": false,
+      "vehicleId": -1
+    }
+  ],
+  "carrierPacket": {
+    "inside": true,
+    "riding": true,
+    "playerId": 9308,
+    "total": 1,
+    "cache": true,
+    "vehicleId": 9322
+  },
+  "carrierEvent": {
+    "inside": true,
+    "riding": true,
+    "playerId": 9308,
+    "total": 1,
+    "cache": true,
+    "vehicleId": 9322
+  }
+}

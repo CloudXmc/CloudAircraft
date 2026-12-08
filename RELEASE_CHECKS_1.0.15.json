@@ -1,0 +1,42 @@
+{
+  "version": "1.0.15",
+  "jar_sha256": "d4ee9d527c94a71d78464423b4266bfdc0e02beb048b595108ad5916b55157a7",
+  "jvm_checks": 47,
+  "runtime_checks": [
+    {
+      "file": "terrain-fixed-report.json",
+      "checks": 5,
+      "jarSha": "d4ee9d527c94a71d78464423b4266bfdc0e02beb048b595108ad5916b55157a7",
+      "target": "Luminol 1.21.11 / BetterModel 3.5.1 / CraftEngine 26.9.2; copied user terrain"
+    },
+    {
+      "file": "focused-report.json",
+      "checks": 32,
+      "jarSha": "d4ee9d527c94a71d78464423b4266bfdc0e02beb048b595108ad5916b55157a7",
+      "target": "Luminol 1.21.11 / BetterModel 3.5.1 / CraftEngine 26.9.2"
+    },
+    {
+      "file": "native-luminol-report.json",
+      "checks": 38,
+      "jarSha": "d4ee9d527c94a71d78464423b4266bfdc0e02beb048b595108ad5916b55157a7",
+      "target": "Luminol 1.21.11 / BetterModel 3.5.1"
+    },
+    {
+      "file": "edges-folia-report.json",
+      "checks": 12,
+      "jarSha": "d4ee9d527c94a71d78464423b4266bfdc0e02beb048b595108ad5916b55157a7",
+      "target": "Folia 1.21.11-14 / BetterModel 3.5.1 / CraftEngine 26.9.2"
+    },
+    {
+      "file": "focused-folia-report.json",
+      "checks": 32,
+      "jarSha": "d4ee9d527c94a71d78464423b4266bfdc0e02beb048b595108ad5916b55157a7",
+      "target": "Folia 1.21.11-14 / BetterModel 3.5.1 / CraftEngine 26.9.2"
+    }
+  ],
+  "protocol_checks": 119,
+  "target": "Folia/Luminol 1.21.11; BetterModel 3.5.1; CraftEngine 26.9.2",
+  "renderValidation": false,
+  "noBundledDependencyClasses": true,
+  "originalGuiAndLanguagePreserved": true
+}

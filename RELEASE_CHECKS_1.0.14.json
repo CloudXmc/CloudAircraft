@@ -1,0 +1,32 @@
+{
+  "version": "1.0.14",
+  "jar_sha256": "dfbe58df4e45af20d79be4bb56de2888187afee1e4e7b35ab415326a2afdad3a",
+  "jvm_checks": 36,
+  "runtime_checks": [
+    {
+      "file": "seats-folia351-report.json",
+      "checks": 16,
+      "jarSha": "dfbe58df4e45af20d79be4bb56de2888187afee1e4e7b35ab415326a2afdad3a"
+    },
+    {
+      "file": "keys-folia-report.json",
+      "checks": 21,
+      "jarSha": "dfbe58df4e45af20d79be4bb56de2888187afee1e4e7b35ab415326a2afdad3a"
+    },
+    {
+      "file": "seats-luminol351-report.json",
+      "checks": 16,
+      "jarSha": "dfbe58df4e45af20d79be4bb56de2888187afee1e4e7b35ab415326a2afdad3a"
+    },
+    {
+      "file": "keys-luminol-report.json",
+      "checks": 21,
+      "jarSha": "dfbe58df4e45af20d79be4bb56de2888187afee1e4e7b35ab415326a2afdad3a"
+    }
+  ],
+  "protocol_checks": 74,
+  "target": "Folia/Luminol 1.21.11; BetterModel 3.5.1; CraftEngine 26.9.2",
+  "renderValidation": false,
+  "noBundledDependencyClasses": true,
+  "originalGuiAndLanguagePreserved": true
+}
