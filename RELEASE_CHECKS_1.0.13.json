@@ -1,0 +1,93 @@
+{
+  "version": "1.0.13",
+  "jarSha256": "178adf4021d6360f66e3201c909d5b765c6e792a234f5599099a9ddf4c738826",
+  "javaChecks": 36,
+  "numericComparisons": 7000,
+  "runtimeAssertions": 166,
+  "runtimeReports": {
+    "folia-evidence.json": {
+      "target": "Folia 1.21.11-14 / BetterModel 3.5.1",
+      "checks": 13,
+      "errors": []
+    },
+    "luminol-evidence.json": {
+      "target": "Luminol 1.21.11 / BetterModel 3.5.1",
+      "checks": 13,
+      "errors": []
+    },
+    "folia-edges.json": {
+      "target": "folia 1.21.11 / BetterModel 3.5.1",
+      "checks": 10,
+      "errors": []
+    },
+    "luminol-edges.json": {
+      "target": "luminol 1.21.11 / BetterModel 3.5.1",
+      "checks": 10,
+      "errors": []
+    },
+    "native-folia-report.json": {
+      "target": "Folia 1.21.11-14 / BetterModel 3.5.1 / CloudAircraft 1.0.13",
+      "checks": 38,
+      "errors": []
+    },
+    "native-luminol-report.json": {
+      "target": "Luminol 1.21.11 / BetterModel 3.5.1 / CloudAircraft 1.0.13",
+      "checks": 38,
+      "errors": []
+    },
+    "folia-logout-reserve.json": {
+      "target": "Folia 1.21.11-14 / BetterModel 3.5.1",
+      "checks": 6,
+      "errors": []
+    },
+    "folia-logout-verify.json": {
+      "target": "Folia 1.21.11-14 / BetterModel 3.5.1",
+      "checks": 4,
+      "errors": []
+    },
+    "luminol-logout-reserve.json": {
+      "target": "Luminol 1.21.11 / BetterModel 3.5.1",
+      "checks": 6,
+      "errors": []
+    },
+    "luminol-logout-verify.json": {
+      "target": "Luminol 1.21.11 / BetterModel 3.5.1",
+      "checks": 4,
+      "errors": []
+    },
+    "folia-success-reserve.json": {
+      "target": "Folia 1.21.11-14 / BetterModel 3.5.1",
+      "checks": 6,
+      "errors": []
+    },
+    "folia-success-verify.json": {
+      "target": "Folia 1.21.11-14 / BetterModel 3.5.1",
+      "checks": 4,
+      "errors": []
+    },
+    "folia-restart-reserve.json": {
+      "target": "Folia 1.21.11-14 / BetterModel 3.5.1",
+      "checks": 6,
+      "errors": []
+    },
+    "luminol-restart-deletefailure.json": {
+      "target": "Luminol 1.21.11 / BetterModel 3.5.1",
+      "checks": 4,
+      "errors": []
+    },
+    "luminol-restart-verify.json": {
+      "target": "Luminol 1.21.11 / BetterModel 3.5.1",
+      "checks": 4,
+      "errors": []
+    }
+  },
+  "deployed": false,
+  "graphicClientVerified": false,
+  "cleanup": {
+    "isolatedListenerStopped": true,
+    "originalProbeRestored": true,
+    "faultDirectoriesRemoved": true,
+    "refundLedgerDrained": true,
+    "userServerDeployed": false
+  }
+}

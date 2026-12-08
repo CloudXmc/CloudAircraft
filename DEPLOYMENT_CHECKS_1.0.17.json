@@ -1,0 +1,46 @@
+{
+  "version": "1.0.17",
+  "serverRunning": true,
+  "pluginEnabled": true,
+  "minecraftStatus": {
+    "version": {
+      "name": "Ciallo～(∠・ω< )⌒☆ 1.21.11",
+      "protocol": 774
+    },
+    "onlinePlayers": 0
+  },
+  "bettermodel": "3.5.1",
+  "craftengine": "26.9.2",
+  "jarSha256": "3482b29c22f1e190288414a00d118852ce34f80e0bf877b8870dd4423c0a06ea",
+  "backup": "C:\\Users\\VOS-User\\Desktop\\项目\\测试服\\backups\\CloudAircraft-before-1.0.17-20261122-213423",
+  "preservedAircraftRecords": 19,
+  "otherConfigurationPreserved": true,
+  "changedKeys": [
+    "config.idle-cleanup.enabled",
+    "config.idle-cleanup.days",
+    "config.idle-cleanup.check-seconds",
+    "config.idle-cleanup.batch-size",
+    "messages.archive-usage",
+    "messages.archive-header",
+    "messages.archive-row",
+    "messages.archive-info",
+    "messages.archive-deleted",
+    "messages.archive-missing",
+    "messages.archive-already-deleted",
+    "messages.idle-cleaned",
+    "messages.archive-status-item",
+    "messages.archive-status-active",
+    "messages.archive-status-destroyed",
+    "messages.archive-status-deleted",
+    "messages.archive-none",
+    "messages.archive-reason-command",
+    "messages.archive-reason-idle"
+  ],
+  "resourceFilesPreserved": 200,
+  "archiveMigrationPreservedOldFields": true,
+  "oldAircraftGraceDays": 7,
+  "returnLedgerInitialized": true,
+  "testProbeInstalled": false,
+  "cloudAircraftErrors": [],
+  "packUploaded": true
+}

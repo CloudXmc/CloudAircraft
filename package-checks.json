@@ -1,0 +1,51 @@
+{
+  "version": "1.0.7",
+  "target": "Folia 1.21.11-14 / 529aabc",
+  "jar_sha256": "6FBFD4ED32FDC8142DE854BE42F06ADB1926027FA33B78C17E037C3134F2986C",
+  "own_class_files_only": 35,
+  "yaml_files_parsed": 9,
+  "models": {
+    "ca_airship": {
+      "seats": 2,
+      "body_boxes": 1,
+      "embedded_textures": 10
+    },
+    "ca_bamboo_hopper": {
+      "seats": 3,
+      "body_boxes": 27,
+      "embedded_textures": 16
+    },
+    "ca_biplane": {
+      "seats": 1,
+      "body_boxes": 14,
+      "embedded_textures": 9
+    },
+    "ca_cargo_airship": {
+      "seats": 2,
+      "body_boxes": 1,
+      "embedded_textures": 5
+    },
+    "ca_gyrodyne": {
+      "seats": 2,
+      "body_boxes": 8,
+      "embedded_textures": 5
+    },
+    "ca_quadrocopter": {
+      "seats": 1,
+      "body_boxes": 1,
+      "embedded_textures": 7
+    },
+    "ca_warship": {
+      "seats": 4,
+      "body_boxes": 1,
+      "embedded_textures": 23
+    }
+  },
+  "craftengine_items": 27,
+  "craftengine_recipes": 27,
+  "client_pack_entries": 3147,
+  "client_pack_bettermodel_assets": 2918,
+  "client_pack_cloudaircraft_assets": 216,
+  "final_log_no_errors_or_exceptions": true,
+  "normal_shutdown_completed": true
+}
