@@ -1,0 +1,659 @@
+{
+  "target": "Luminol 1.21.11 / BetterModel 3.5.1 / CraftEngine 26.9.2",
+  "checks": [
+    "protocol client joins",
+    "biplane empty optional weapon trees hidden",
+    "biplane base body visible",
+    "airship empty optional weapon trees hidden",
+    "airship base body visible",
+    "cargo_airship empty optional weapon trees hidden",
+    "cargo_airship base body visible",
+    "warship empty optional weapon trees hidden",
+    "warship base body visible",
+    "gyrodyne empty optional weapon trees hidden",
+    "gyrodyne base body visible",
+    "quadrocopter empty optional weapon trees hidden",
+    "quadrocopter base body visible",
+    "bamboo_hopper empty optional weapon trees hidden",
+    "bamboo_hopper base body visible",
+    "real model interaction mounts all seat registries",
+    "Space increases throttle",
+    "Shift reduces throttle and keeps pilot mounted",
+    "original weapon slot installs crossbow",
+    "equipped weapon subtree visible",
+    "other weapon subtrees remain hidden",
+    "right click current seat clears all registries",
+    "seat right click sends client passenger removal",
+    "seat exit with ammunition never fires",
+    "reboard works after right click exit",
+    "leave remains unlimited safety exit",
+    "uninstall hides weapon descendants",
+    "passenger seat also exits by right click",
+    "command burst grants exactly one aircraft",
+    "command works again after cooldown",
+    "cooldown feedback does not spam",
+    "no driver exceptions"
+  ],
+  "errors": [],
+  "states": [
+    {
+      "plane": {
+        "id": "4a9cf923-4917-4663-9252-8c3f8a74a33a",
+        "owner": "4ebd505e-d6e7-3452-a2a3-bfd0369b2a0d",
+        "type": "biplane",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 232.5,
+        "y": -59.93999999910593,
+        "z": 8.588812096597549,
+        "yaw": 0.5028803,
+        "fuel": 0,
+        "health": 100,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": "",
+        "slots": {},
+        "boilerFuel": [
+          0
+        ]
+      },
+      "mainhand": "AIR",
+      "flight": {
+        "vx": -0.000243081702446341,
+        "vertical": 0,
+        "vz": 0.027694858354277086,
+        "yaw": 0.5028803,
+        "pitch": -3.9998925,
+        "throttle": 1,
+        "enginePower": 0.519498,
+        "xInput": 0,
+        "yInput": 0.86491483,
+        "zInput": 0,
+        "lastZ": 0,
+        "roll": 0,
+        "waterLevel": 0
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "playerPitch": 0,
+      "exhaustion": 0,
+      "riding": true,
+      "inside": true,
+      "playerY": -60.039998626708986,
+      "inventory": [],
+      "playerZ": 7.988834857940674,
+      "food": 20,
+      "offhand": "AIR",
+      "carrierPitch": -3.9998925,
+      "nativeInput": {
+        "shift": false,
+        "backward": false,
+        "jump": true,
+        "forward": false,
+        "sprint": false
+      },
+      "id": "4a9cf923-4917-4663-9252-8c3f8a74a33a",
+      "carrierVelocity": [
+        -0.000243081702446341,
+        0,
+        0.027694858354277086
+      ]
+    },
+    {
+      "plane": {
+        "id": "4a9cf923-4917-4663-9252-8c3f8a74a33a",
+        "owner": "4ebd505e-d6e7-3452-a2a3-bfd0369b2a0d",
+        "type": "biplane",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 232.5,
+        "y": -59.93999999910593,
+        "z": 10.088193297473172,
+        "yaw": 0.5028803,
+        "fuel": 0,
+        "health": 100,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": "",
+        "slots": {},
+        "boilerFuel": [
+          0
+        ]
+      },
+      "mainhand": "AIR",
+      "flight": {
+        "vx": -0.00010413785341408827,
+        "vertical": 0,
+        "vz": 0.011864665544944879,
+        "yaw": 0.5028803,
+        "pitch": -3.9999964,
+        "throttle": 0,
+        "enginePower": 0.34057426,
+        "xInput": 0,
+        "yInput": -0.78580046,
+        "zInput": 0,
+        "lastZ": 0,
+        "roll": 0,
+        "waterLevel": 0
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "playerPitch": 0,
+      "exhaustion": 0,
+      "riding": true,
+      "inside": true,
+      "playerY": -60.039998626708986,
+      "inventory": [],
+      "playerZ": 9.488216400146484,
+      "food": 20,
+      "offhand": "AIR",
+      "carrierPitch": -3.9999964,
+      "nativeInput": {
+        "shift": true,
+        "backward": false,
+        "jump": false,
+        "forward": false,
+        "sprint": false
+      },
+      "id": "4a9cf923-4917-4663-9252-8c3f8a74a33a",
+      "carrierVelocity": [
+        -0.00010413785341408827,
+        0,
+        0.011864665544944879
+      ]
+    },
+    {
+      "plane": {
+        "id": "4a9cf923-4917-4663-9252-8c3f8a74a33a",
+        "owner": "4ebd505e-d6e7-3452-a2a3-bfd0369b2a0d",
+        "type": "biplane",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 232.5,
+        "y": -59.93999999910593,
+        "z": 10.184319597763487,
+        "yaw": 0.5028803,
+        "fuel": 0,
+        "health": 100,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {
+          "heavy_crossbow": 1
+        },
+        "cargo": [],
+        "dye": "white",
+        "banner": "",
+        "slots": {
+          "weapon:0": "rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABnQAAj09dAALRGF0YVZlcnNpb250AAJpZHQABWNvdW50dAAKY29tcG9uZW50c3QADnNjaGVtYV92ZXJzaW9udXEAfgAGAAAABnQAHm9yZy5idWtraXQuaW52ZW50b3J5Lkl0ZW1TdGFja3NyABFqYXZhLmxhbmcuSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHAAABI/dAAPbWluZWNyYWZ0OnBhcGVyc3EAfgAQAAAAAXNyABdqYXZhLnV0aWwuTGlua2VkSGFzaE1hcDTATlwQbMD7AgABWgALYWNjZXNzT3JkZXJ4cgARamF2YS51dGlsLkhhc2hNYXAFB9rBwxZg0QMAAkYACmxvYWRGYWN0b3JJAAl0aHJlc2hvbGR4cD9AAAAAAAAMdwgAAAAQAAAAA3QADm1pbmVjcmFmdDpsb3JldABYW3tjb2xvcjoiZ3JheSIsaXRhbGljOjBiLHRleHQ6IumHjeWei+W8qe+8jOWFt+acieW8uuWkp+eahOWGsuWHu+WKm++8jOmcgOimgeeureefouOAgiJ9XXQAFW1pbmVjcmFmdDpjdXN0b21fZGF0YXQAMXsiY3JhZnRlbmdpbmU6aWQiOiJjbG91ZGFpcmNyYWZ0OmhlYXZ5X2Nyb3NzYm93In10ABNtaW5lY3JhZnQ6aXRlbV9uYW1ldAAZe2l0YWxpYzowYix0ZXh0OiLph43lvKkifXgAcQB+ABQ="
+        },
+        "boilerFuel": [
+          0
+        ]
+      },
+      "mainhand": "AIR",
+      "flight": {
+        "vx": -0.00000281697505913665,
+        "vertical": 0,
+        "vz": 0.00032094445803687057,
+        "yaw": 0.5028803,
+        "pitch": -3.999999,
+        "throttle": 0,
+        "enginePower": 0.041579507,
+        "xInput": 0,
+        "yInput": -0.039541673,
+        "zInput": 0,
+        "lastZ": 0,
+        "roll": 0,
+        "waterLevel": 0
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "playerPitch": 0,
+      "exhaustion": 0,
+      "riding": true,
+      "inside": true,
+      "playerY": -60.039998626708986,
+      "inventory": [],
+      "playerZ": 9.584342956542969,
+      "food": 20,
+      "offhand": "AIR",
+      "carrierPitch": -3.999999,
+      "nativeInput": {
+        "shift": false,
+        "backward": false,
+        "jump": false,
+        "forward": false,
+        "sprint": false
+      },
+      "id": "4a9cf923-4917-4663-9252-8c3f8a74a33a",
+      "carrierVelocity": [
+        -0.00000281697505913665,
+        0,
+        0.00032094445803687057
+      ]
+    },
+    {
+      "plane": {
+        "id": "4a9cf923-4917-4663-9252-8c3f8a74a33a",
+        "owner": "4ebd505e-d6e7-3452-a2a3-bfd0369b2a0d",
+        "type": "biplane",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 232.5,
+        "y": -59.93999999910593,
+        "z": 10.184319597763487,
+        "yaw": 0.5028803,
+        "fuel": 0,
+        "health": 100,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {
+          "heavy_crossbow": 1
+        },
+        "cargo": [],
+        "dye": "white",
+        "banner": "",
+        "slots": {
+          "weapon:0": "rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABnQAAj09dAALRGF0YVZlcnNpb250AAJpZHQABWNvdW50dAAKY29tcG9uZW50c3QADnNjaGVtYV92ZXJzaW9udXEAfgAGAAAABnQAHm9yZy5idWtraXQuaW52ZW50b3J5Lkl0ZW1TdGFja3NyABFqYXZhLmxhbmcuSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHAAABI/dAAPbWluZWNyYWZ0OnBhcGVyc3EAfgAQAAAAAXNyABdqYXZhLnV0aWwuTGlua2VkSGFzaE1hcDTATlwQbMD7AgABWgALYWNjZXNzT3JkZXJ4cgARamF2YS51dGlsLkhhc2hNYXAFB9rBwxZg0QMAAkYACmxvYWRGYWN0b3JJAAl0aHJlc2hvbGR4cD9AAAAAAAAMdwgAAAAQAAAAA3QADm1pbmVjcmFmdDpsb3JldABYW3tjb2xvcjoiZ3JheSIsaXRhbGljOjBiLHRleHQ6IumHjeWei+W8qe+8jOWFt+acieW8uuWkp+eahOWGsuWHu+WKm++8jOmcgOimgeeureefouOAgiJ9XXQAFW1pbmVjcmFmdDpjdXN0b21fZGF0YXQAMXsiY3JhZnRlbmdpbmU6aWQiOiJjbG91ZGFpcmNyYWZ0OmhlYXZ5X2Nyb3NzYm93In10ABNtaW5lY3JhZnQ6aXRlbV9uYW1ldAAZe2l0YWxpYzowYix0ZXh0OiLph43lvKkifXgAcQB+ABQ="
+        },
+        "boilerFuel": [
+          0
+        ]
+      },
+      "mainhand": "ARROW",
+      "flight": {
+        "vx": 0,
+        "vertical": 0,
+        "vz": 0,
+        "yaw": 0.5028803,
+        "pitch": -3.999999,
+        "throttle": 0,
+        "enginePower": 0.0023518035,
+        "xInput": 0,
+        "yInput": 0,
+        "zInput": 0,
+        "lastZ": 0,
+        "roll": 0,
+        "waterLevel": 0
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "playerPitch": 0,
+      "exhaustion": 0,
+      "riding": false,
+      "inside": false,
+      "playerY": -59.439998626708984,
+      "inventory": [
+        {
+          "type": "ARROW",
+          "slot": 0,
+          "count": 5,
+          "custom": ""
+        }
+      ],
+      "playerZ": 9.584342956542969,
+      "food": 20,
+      "offhand": "AIR",
+      "carrierPitch": -3.999999,
+      "nativeInput": {
+        "shift": false,
+        "backward": false,
+        "jump": false,
+        "forward": false,
+        "sprint": false
+      },
+      "id": "4a9cf923-4917-4663-9252-8c3f8a74a33a",
+      "carrierVelocity": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "plane": {
+        "id": "8a0eb091-82c2-4777-9269-fb79a9f0c032",
+        "owner": "4ebd505e-d6e7-3452-a2a3-bfd0369b2a0d",
+        "type": "airship",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 264.5083279378199,
+        "y": -59.93999999910593,
+        "z": 8.508854294550265,
+        "yaw": 1.0095285,
+        "fuel": 0,
+        "health": 160,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": "",
+        "slots": {},
+        "boilerFuel": [
+          0
+        ]
+      },
+      "mainhand": "PAPER",
+      "flight": {
+        "vx": -4.483687307113083e-155,
+        "vertical": 0,
+        "vz": 2.544452878616321e-153,
+        "yaw": 1.0095285,
+        "pitch": 7.4420837e-14,
+        "throttle": 0,
+        "enginePower": 0.06236492,
+        "xInput": 0,
+        "yInput": 0,
+        "zInput": 0,
+        "lastZ": 0,
+        "roll": 0,
+        "waterLevel": 0
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "playerPitch": 0,
+      "exhaustion": 0,
+      "riding": false,
+      "inside": false,
+      "playerY": -59.689998626708984,
+      "inventory": [
+        {
+          "type": "PAPER",
+          "slot": 0,
+          "count": 1,
+          "custom": "cloudaircraft:biplane"
+        }
+      ],
+      "playerZ": 8.208900451660156,
+      "food": 20,
+      "offhand": "AIR",
+      "carrierPitch": 7.4420837e-14,
+      "nativeInput": {
+        "shift": false,
+        "backward": false,
+        "jump": false,
+        "forward": false,
+        "sprint": false
+      },
+      "id": "8a0eb091-82c2-4777-9269-fb79a9f0c032",
+      "carrierVelocity": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "plane": {
+        "id": "8a0eb091-82c2-4777-9269-fb79a9f0c032",
+        "owner": "4ebd505e-d6e7-3452-a2a3-bfd0369b2a0d",
+        "type": "airship",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 264.5083279378199,
+        "y": -59.93999999910593,
+        "z": 8.508854294550265,
+        "yaw": 1.0095285,
+        "fuel": 0,
+        "health": 160,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": "",
+        "slots": {},
+        "boilerFuel": [
+          0
+        ]
+      },
+      "mainhand": "PAPER",
+      "flight": {
+        "vx": 0,
+        "vertical": 0,
+        "vz": 0,
+        "yaw": 1.0095285,
+        "pitch": 8.7743375e-17,
+        "throttle": 0,
+        "enginePower": 0.032671954,
+        "xInput": 0,
+        "yInput": 0,
+        "zInput": 0,
+        "lastZ": 0,
+        "roll": 0,
+        "waterLevel": 0
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "playerPitch": 0,
+      "exhaustion": 0,
+      "riding": false,
+      "inside": false,
+      "playerY": -59.689998626708984,
+      "inventory": [
+        {
+          "type": "PAPER",
+          "slot": 0,
+          "count": 1,
+          "custom": "cloudaircraft:biplane"
+        },
+        {
+          "type": "PAPER",
+          "slot": 1,
+          "count": 1,
+          "custom": "cloudaircraft:biplane"
+        }
+      ],
+      "playerZ": 8.208900451660156,
+      "food": 20,
+      "offhand": "AIR",
+      "carrierPitch": 8.7743375e-17,
+      "nativeInput": {
+        "shift": false,
+        "backward": false,
+        "jump": false,
+        "forward": false,
+        "sprint": false
+      },
+      "id": "8a0eb091-82c2-4777-9269-fb79a9f0c032",
+      "carrierVelocity": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "messages": [
+    "",
+    "[沉浸式飞机] 已组装双翼机。",
+    "PROBE seeded biplane",
+    "AUDIT_VISUAL [{\"name\":\"native_frame_77587c17\",\"invisible\":false,\"entityId\":7307,\"ancestors\":[\"native_frame_77587c17\",\"airframe\"]},{\"name\":\"native_mesh_d623a95e\",\"invisible\":false,\"entityId\":7308,\"ancestors\":[\"native_mesh_d623a95e\",\"rudder\",\"airframe\"]},{\"name\":\"native_mesh_189aa55d\",\"invisible\":false,\"entityId\":7309,\"ancestors\":[\"native_mesh_189aa55d\",\"elevator\",\"airframe\"]},{\"name\":\"native_mesh_a4246a04\",\"invisible\":false,\"entityId\":7310,\"ancestors\":[\"native_mesh_a4246a04\",\"propeller\",\"airframe\"]},{\"name\":\"banner_slot\",\"invisible\":true,\"entityId\":7311,\"ancestors\":[\"banner_slot\",\"banners\",\"airframe\"]},{\"name\":\"w0_heavy_crossbow_mount0\",\"invisible\":true,\"entityId\":7312,\"ancestors\":[\"w0_heavy_crossbow_mount0\",\"weapon_heavy_crossbow_0\"]},{\"name\":\"w0_heavy_crossbow_mount1\",\"invisible\":true,\"entityId\":7313,\"ancestors\":[\"w0_heavy_crossbow_mount1\",\"weapon_heavy_crossbow_0\"]},{\"name\":\"w0_rotary_cannon_mount0\",\"invisible\":true,\"entityId\":7315,\"ancestors\":[\"w0_rotary_cannon_mount0\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_rotary_cannon_0_roll\",\"invisible\":true,\"entityId\":7314,\"ancestors\":[\"w0_rotary_cannon_0_roll\",\"w0_rotary_cannon_0_pitch\",\"w0_rotary_cannon_0_yaw\",\"w0_rotary_cannon_mount0\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_bomb_bay_mount0\",\"invisible\":true,\"entityId\":7316,\"ancestors\":[\"w0_bomb_bay_mount0\",\"weapon_bomb_bay_0\"]},{\"name\":\"w0_bomb_bay_mount1\",\"invisible\":true,\"entityId\":7317,\"ancestors\":[\"w0_bomb_bay_mount1\",\"weapon_bomb_bay_0\"]}]",
+    "[沉浸式飞机] 已组装飞艇。",
+    "PROBE seeded airship",
+    "AUDIT_VISUAL [{\"name\":\"surface_mesh_68da22b5\",\"invisible\":false,\"entityId\":7936,\"ancestors\":[\"surface_mesh_68da22b5\",\"controller\",\"airframe\"]},{\"name\":\"propeller\",\"invisible\":false,\"entityId\":7937,\"ancestors\":[\"propeller\",\"airframe\"]},{\"name\":\"surface_frame_90deb0c9\",\"invisible\":false,\"entityId\":7938,\"ancestors\":[\"surface_frame_90deb0c9\",\"airframe\"]},{\"name\":\"uncolored\",\"invisible\":false,\"entityId\":7939,\"ancestors\":[\"uncolored\",\"airframe\"]},{\"name\":\"colored\",\"invisible\":true,\"entityId\":7940,\"ancestors\":[\"colored\",\"dye_colored\",\"airframe\"]},{\"name\":\"banner_slot\",\"invisible\":true,\"entityId\":7941,\"ancestors\":[\"banner_slot\",\"banners\",\"airframe\"]},{\"name\":\"surface_flag_front_e3e67424\",\"invisible\":false,\"entityId\":7942,\"ancestors\":[\"surface_flag_front_e3e67424\",\"lod0\",\"airframe\"]},{\"name\":\"surface_flag_small_bc944184\",\"invisible\":false,\"entityId\":7943,\"ancestors\":[\"surface_flag_small_bc944184\",\"lod0\",\"airframe\"]},{\"name\":\"surface_flag_c43bcc13\",\"invisible\":false,\"entityId\":7944,\"ancestors\":[\"surface_flag_c43bcc13\",\"lod0\",\"airframe\"]},{\"name\":\"w0_heavy_crossbow_mount0\",\"invisible\":true,\"entityId\":7945,\"ancestors\":[\"w0_heavy_crossbow_mount0\",\"weapon_heavy_crossbow_0\"]},{\"name\":\"w0_heavy_crossbow_mount1\",\"invisible\":true,\"entityId\":7946,\"ancestors\":[\"w0_heavy_crossbow_mount1\",\"weapon_heavy_crossbow_0\"]},{\"name\":\"w0_rotary_cannon_mount0\",\"invisible\":true,\"entityId\":7948,\"ancestors\":[\"w0_rotary_cannon_mount0\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_rotary_cannon_0_roll\",\"invisible\":true,\"entityId\":7947,\"ancestors\":[\"w0_rotary_cannon_0_roll\",\"w0_rotary_cannon_0_pitch\",\"w0_rotary_cannon_0_yaw\",\"w0_rotary_cannon_mount0\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_bomb_bay_mount0\",\"invisible\":true,\"entityId\":7949,\"ancestors\":[\"w0_bomb_bay_mount0\",\"weapon_bomb_bay_0\"]},{\"name\":\"w0_bomb_bay_mount1\",\"invisible\":true,\"entityId\":7950,\"ancestors\":[\"w0_bomb_bay_mount1\",\"weapon_bomb_bay_0\"]}]",
+    " [!] New BetterModel release found: 3.7.1\n [!] New BetterModel snapshot found: 3.7.2-SNAPSHOT-548",
+    "[沉浸式飞机] 已组装货运飞船。",
+    "PROBE seeded cargo_airship",
+    "AUDIT_VISUAL [{\"name\":\"surface_mesh_ac9531f4\",\"invisible\":false,\"entityId\":8273,\"ancestors\":[\"surface_mesh_ac9531f4\",\"controller\",\"airframe\"]},{\"name\":\"propeller\",\"invisible\":false,\"entityId\":8274,\"ancestors\":[\"propeller\",\"airframe\"]},{\"name\":\"surface_frame_5852677b\",\"invisible\":false,\"entityId\":8275,\"ancestors\":[\"surface_frame_5852677b\",\"airframe\"]},{\"name\":\"uncolored\",\"invisible\":false,\"entityId\":8276,\"ancestors\":[\"uncolored\",\"airframe\"]},{\"name\":\"colored\",\"invisible\":true,\"entityId\":8277,\"ancestors\":[\"colored\",\"dye_colored\",\"airframe\"]},{\"name\":\"banner_slot\",\"invisible\":true,\"entityId\":8278,\"ancestors\":[\"banner_slot\",\"banners\",\"airframe\"]},{\"name\":\"surface_storage_4e8a3272\",\"invisible\":false,\"entityId\":8279,\"ancestors\":[\"surface_storage_4e8a3272\",\"airframe\"]},{\"name\":\"small_propeller_left\",\"invisible\":false,\"entityId\":8280,\"ancestors\":[\"small_propeller_left\",\"airframe\"]},{\"name\":\"small_propeller_right\",\"invisible\":false,\"entityId\":8281,\"ancestors\":[\"small_propeller_right\",\"airframe\"]},{\"name\":\"surface_flag_front_ad8858a5\",\"invisible\":false,\"entityId\":8282,\"ancestors\":[\"surface_flag_front_ad8858a5\",\"lod2\",\"airframe\"]},{\"name\":\"surface_flag_small_b9c30b2c\",\"invisible\":false,\"entityId\":8283,\"ancestors\":[\"surface_flag_small_b9c30b2c\",\"lod2\",\"airframe\"]},{\"name\":\"surface_flag_b0e2b8cd\",\"invisible\":false,\"entityId\":8284,\"ancestors\":[\"surface_flag_b0e2b8cd\",\"lod2\",\"airframe\"]}]",
+    "[沉浸式飞机] 已组装战斗飞艇。",
+    "PROBE seeded warship",
+    "AUDIT_VISUAL [{\"name\":\"turret_neck\",\"invisible\":false,\"entityId\":8764,\"ancestors\":[\"turret_neck\",\"copper_turret\",\"left_copper_turret_module\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"turret_neck3\",\"invisible\":false,\"entityId\":8765,\"ancestors\":[\"turret_neck3\",\"copper_turret3\",\"left_rear_copper_turret_module\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"turret_neck4\",\"invisible\":false,\"entityId\":8766,\"ancestors\":[\"turret_neck4\",\"copper_turret4\",\"right_rear_copper_turret_module\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"turret_neck2\",\"invisible\":false,\"entityId\":8767,\"ancestors\":[\"turret_neck2\",\"copper_turret2\",\"right_copper_turret_module\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"left_engine_module\",\"invisible\":false,\"entityId\":8769,\"ancestors\":[\"left_engine_module\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"propeller2\",\"invisible\":false,\"entityId\":8768,\"ancestors\":[\"propeller2\",\"left_engine_module\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"middle_engine_module\",\"invisible\":false,\"entityId\":8771,\"ancestors\":[\"middle_engine_module\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"propeller4\",\"invisible\":false,\"entityId\":8770,\"ancestors\":[\"propeller4\",\"middle_engine_module\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"right_engine_module\",\"invisible\":false,\"entityId\":8773,\"ancestors\":[\"right_engine_module\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"propeller3\",\"invisible\":false,\"entityId\":8772,\"ancestors\":[\"propeller3\",\"right_engine_module\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"nose_left_teather\",\"invisible\":false,\"entityId\":8774,\"ancestors\":[\"nose_left_teather\",\"tethers\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"nose_right_teather\",\"invisible\":false,\"entityId\":8775,\"ancestors\":[\"nose_right_teather\",\"tethers\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"tail_left_teather2\",\"invisible\":false,\"entityId\":8776,\"ancestors\":[\"tail_left_teather2\",\"tethers\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"tail_right_teather2\",\"invisible\":false,\"entityId\":8777,\"ancestors\":[\"tail_right_teather2\",\"tethers\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"nose_under_struts\",\"invisible\":false,\"entityId\":8778,\"ancestors\":[\"nose_under_struts\",\"struts\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"nose_under_struts2\",\"invisible\":false,\"entityId\":8779,\"ancestors\":[\"nose_under_struts2\",\"struts\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"left_struts\",\"invisible\":false,\"entityId\":8780,\"ancestors\":[\"left_struts\",\"struts\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"right_struts\",\"invisible\":false,\"entityId\":8781,\"ancestors\":[\"right_struts\",\"struts\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"nose_struts\",\"invisible\":false,\"entityId\":8782,\"ancestors\":[\"nose_struts\",\"struts\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"tail_struts\",\"invisible\":false,\"entityId\":8783,\"ancestors\":[\"tail_struts\",\"struts\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"left_side_nose_adapters\",\"invisible\":false,\"entityId\":8784,\"ancestors\":[\"left_side_nose_adapters\",\"adapters\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"right_side_nose_adapters\",\"invisible\":false,\"entityId\":8785,\"ancestors\":[\"right_side_nose_adapters\",\"adapters\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"left_side_tail_adapters\",\"invisible\":false,\"entityId\":8786,\"ancestors\":[\"left_side_tail_adapters\",\"adapters\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"right_side_tail_adapters\",\"invisible\":false,\"entityId\":8787,\"ancestors\":[\"right_side_tail_adapters\",\"adapters\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"left_adapter2\",\"invisible\":false,\"entityId\":8788,\"ancestors\":[\"left_adapter2\",\"nose_adapters\",\"adapters\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"right_adapter2\",\"invisible\":false,\"entityId\":8790,\"ancestors\":[\"right_adapter2\",\"nose_adapters\",\"adapters\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"centre_adapter\",\"invisible\":false,\"entityId\":8789,\"ancestors\":[\"centre_adapter\",\"nose_adapters2\",\"right_adapter2\",\"nose_adapters\",\"adapters\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"centre_adapter2\",\"invisible\":false,\"entityId\":8791,\"ancestors\":[\"centre_adapter2\",\"tail_adapters\",\"adapters\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"left_adapter3\",\"invisible\":false,\"entityId\":8792,\"ancestors\":[\"left_adapter3\",\"tail_adapters\",\"adapters\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"right_adapter3\",\"invisible\":false,\"entityId\":8793,\"ancestors\":[\"right_adapter3\",\"tail_adapters\",\"adapters\",\"rib_work\",\"envelope\",\"airframe\"]},{\"name\":\"centre_baloon\",\"invisible\":false,\"entityId\":8805,\"ancestors\":[\"centre_baloon\",\"envelope\",\"airframe\"]},{\"name\":\"surface_nose_fin_bottom_flag_2a6ecb05\",\"invisible\":false,\"entityId\":8794,\"ancestors\":[\"surface_nose_fin_bottom_flag_2a6ecb05\",\"centre_baloon\",\"envelope\",\"airframe\"]},{\"name\":\"surface_nose_fin_top_flag_5c6c02b4\",\"invisible\":false,\"entityId\":8795,\"ancestors\":[\"surface_nose_fin_top_flag_5c6c02b4\",\"centre_baloon\",\"envelope\",\"airframe\"]},{\"name\":\"surface_net_5bef6649\",\"invisible\":false,\"entityId\":8796,\"ancestors\":[\"surface_net_5bef6649\",\"centre_baloon\",\"envelope\",\"airframe\"]},{\"name\":\"surface_tail_fin_flag_644fef37\",\"invisible\":false,\"entityId\":8797,\"ancestors\":[\"surface_tail_fin_flag_644fef37\",\"centre_baloon\",\"envelope\",\"airframe\"]},{\"name\":\"dye_centre_balloon_colored\",\"invisible\":false,\"entityId\":8798,\"ancestors\":[\"dye_centre_balloon_colored\",\"centre_baloon\",\"envelope\",\"airframe\"]},{\"name\":\"left_balloon\",\"invisible\":false,\"entityId\":8800,\"ancestors\":[\"left_balloon\",\"centre_baloon\",\"envelope\",\"airframe\"]},{\"name\":\"dye_left_balloon_colored\",\"invisible\":false,\"entityId\":8799,\"ancestors\":[\"dye_left_balloon_colored\",\"left_balloon\",\"centre_baloon\",\"envelope\",\"airframe\"]},{\"name\":\"right_balloon\",\"invisible\":false,\"entityId\":8802,\"ancestors\":[\"right_balloon\",\"centre_baloon\",\"envelope\",\"airframe\"]},{\"name\":\"dye_right_balloon_colored\",\"invisible\":false,\"entityId\":8801,\"ancestors\":[\"dye_right_balloon_colored\",\"right_balloon\",\"centre_baloon\",\"envelope\",\"airframe\"]},{\"name\":\"left_armour_plating\",\"invisible\":false,\"entityId\":8803,\"ancestors\":[\"left_armour_plating\",\"centre_baloon\",\"envelope\",\"airframe\"]},{\"name\":\"right_armour_plating\",\"invisible\":false,\"entityId\":8804,\"ancestors\":[\"right_armour_plating\",\"centre_baloon\",\"envelope\",\"airframe\"]},{\"name\":\"arms_joint\",\"invisible\":false,\"entityId\":8828,\"ancestors\":[\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"left_verticle_arm\",\"invisible\":false,\"entityId\":8807,\"ancestors\":[\"left_verticle_arm\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"left_horizontal_arm\",\"invisible\":false,\"entityId\":8806,\"ancestors\":[\"left_horizontal_arm\",\"left_verticle_arm\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"right_verticle_arm\",\"invisible\":false,\"entityId\":8809,\"ancestors\":[\"right_verticle_arm\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"right_horizontal_arm\",\"invisible\":false,\"entityId\":8808,\"ancestors\":[\"right_horizontal_arm\",\"right_verticle_arm\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"turret_seat\",\"invisible\":false,\"entityId\":8827,\"ancestors\":[\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"cross_bow\",\"invisible\":false,\"entityId\":8820,\"ancestors\":[\"cross_bow\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"joystick_crossbow\",\"invisible\":false,\"entityId\":8810,\"ancestors\":[\"joystick_crossbow\",\"cross_bow\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"bolt\",\"invisible\":false,\"entityId\":8811,\"ancestors\":[\"bolt\",\"limb\",\"cross_bow\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"left_limb_base\",\"invisible\":false,\"entityId\":8815,\"ancestors\":[\"left_limb_base\",\"left_limb\",\"limb\",\"cross_bow\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"mid_limb_hinge\",\"invisible\":false,\"entityId\":8814,\"ancestors\":[\"mid_limb_hinge\",\"left_limb_base\",\"left_limb\",\"limb\",\"cross_bow\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"limb_tip\",\"invisible\":false,\"entityId\":8813,\"ancestors\":[\"limb_tip\",\"mid_limb_hinge\",\"left_limb_base\",\"left_limb\",\"limb\",\"cross_bow\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"string_hinge\",\"invisible\":false,\"entityId\":8812,\"ancestors\":[\"string_hinge\",\"limb_tip\",\"mid_limb_hinge\",\"left_limb_base\",\"left_limb\",\"limb\",\"cross_bow\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"right_limb_base\",\"invisible\":false,\"entityId\":8819,\"ancestors\":[\"right_limb_base\",\"right_limb\",\"limb\",\"cross_bow\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"mid_limb_hinge2\",\"invisible\":false,\"entityId\":8818,\"ancestors\":[\"mid_limb_hinge2\",\"right_limb_base\",\"right_limb\",\"limb\",\"cross_bow\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"limb_tip2\",\"invisible\":false,\"entityId\":8817,\"ancestors\":[\"limb_tip2\",\"mid_limb_hinge2\",\"right_limb_base\",\"right_limb\",\"limb\",\"cross_bow\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"string_hinge2\",\"invisible\":false,\"entityId\":8816,\"ancestors\":[\"string_hinge2\",\"limb_tip2\",\"mid_limb_hinge2\",\"right_limb_base\",\"right_limb\",\"limb\",\"cross_bow\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"nose_barrier\",\"invisible\":false,\"entityId\":8826,\"ancestors\":[\"nose_barrier\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"left_armour_plate\",\"invisible\":false,\"entityId\":8821,\"ancestors\":[\"left_armour_plate\",\"nose_barrier\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"right_armour_plate\",\"invisible\":false,\"entityId\":8822,\"ancestors\":[\"right_armour_plate\",\"nose_barrier\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"glass\",\"invisible\":false,\"entityId\":8823,\"ancestors\":[\"glass\",\"nose_barrier\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"bolt_quiver\",\"invisible\":false,\"entityId\":8825,\"ancestors\":[\"bolt_quiver\",\"nose_barrier\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"bolts\",\"invisible\":false,\"entityId\":8824,\"ancestors\":[\"bolts\",\"bolt_quiver\",\"nose_barrier\",\"turret_seat\",\"arms_joint\",\"turret_module\",\"gondola\",\"airframe\"]},{\"name\":\"right_chest_storage_module_a2\",\"invisible\":false,\"entityId\":8830,\"ancestors\":[\"right_chest_storage_module_a2\",\"gondala_adapters\",\"gondola\",\"airframe\"]},{\"name\":\"lid4\",\"invisible\":false,\"entityId\":8829,\"ancestors\":[\"lid4\",\"right_chest_storage_module_a2\",\"gondala_adapters\",\"gondola\",\"airframe\"]},{\"name\":\"left_chest_storage_module_a3\",\"invisible\":false,\"entityId\":8832,\"ancestors\":[\"left_chest_storage_module_a3\",\"gondala_adapters\",\"gondola\",\"airframe\"]},{\"name\":\"lid2\",\"invisible\":false,\"entityId\":8831,\"ancestors\":[\"lid2\",\"left_chest_storage_module_a3\",\"gondala_adapters\",\"gondola\",\"airframe\"]},{\"name\":\"left_chest_storage_module_a2\",\"invisible\":false,\"entityId\":8834,\"ancestors\":[\"left_chest_storage_module_a2\",\"gondala_adapters\",\"gondola\",\"airframe\"]},{\"name\":\"lid5\",\"invisible\":false,\"entityId\":8833,\"ancestors\":[\"lid5\",\"left_chest_storage_module_a2\",\"gondala_adapters\",\"gondola\",\"airframe\"]},{\"name\":\"right_chest_storage_module_a\",\"invisible\":false,\"entityId\":8836,\"ancestors\":[\"right_chest_storage_module_a\",\"gondala_adapters\",\"gondola\",\"airframe\"]},{\"name\":\"lid3\",\"invisible\":false,\"entityId\":8835,\"ancestors\":[\"lid3\",\"right_chest_storage_module_a\",\"gondala_adapters\",\"gondola\",\"airframe\"]},{\"name\":\"left_nose_gondala_adapter\",\"invisible\":false,\"entityId\":8837,\"ancestors\":[\"left_nose_gondala_adapter\",\"gondala_adapters\",\"gondola\",\"airframe\"]},{\"name\":\"right_nose_gondala_adapter\",\"invisible\":false,\"entityId\":8838,\"ancestors\":[\"right_nose_gondala_adapter\",\"gondala_adapters\",\"gondola\",\"airframe\"]},{\"name\":\"left_tail_gondala_adapter\",\"invisible\":false,\"entityId\":8839,\"ancestors\":[\"left_tail_gondala_adapter\",\"gondala_adapters\",\"gondola\",\"airframe\"]},{\"name\":\"right_tail_gondala_adapter\",\"invisible\":false,\"entityId\":8840,\"ancestors\":[\"right_tail_gondala_adapter\",\"gondala_adapters\",\"gondola\",\"airframe\"]},{\"name\":\"gondola_wooden_body\",\"invisible\":false,\"entityId\":8848,\"ancestors\":[\"gondola_wooden_body\",\"gondola\",\"airframe\"]},{\"name\":\"joystick\",\"invisible\":false,\"entityId\":8841,\"ancestors\":[\"joystick\",\"gondola_wooden_body\",\"gondola\",\"airframe\"]},{\"name\":\"left_runner\",\"invisible\":false,\"entityId\":8842,\"ancestors\":[\"left_runner\",\"gondola_wooden_body\",\"gondola\",\"airframe\"]},{\"name\":\"right_runner\",\"invisible\":false,\"entityId\":8843,\"ancestors\":[\"right_runner\",\"gondola_wooden_body\",\"gondola\",\"airframe\"]},{\"name\":\"engine\",\"invisible\":false,\"entityId\":8845,\"ancestors\":[\"engine\",\"gondola_wooden_body\",\"gondola\",\"airframe\"]},{\"name\":\"propeller\",\"invisible\":false,\"entityId\":8844,\"ancestors\":[\"propeller\",\"engine\",\"gondola_wooden_body\",\"gondola\",\"airframe\"]},{\"name\":\"left_cab_plate\",\"invisible\":false,\"entityId\":8846,\"ancestors\":[\"left_cab_plate\",\"gondola_wooden_body\",\"gondola\",\"airframe\"]},{\"name\":\"right_cab_plate\",\"invisible\":false,\"entityId\":8847,\"ancestors\":[\"right_cab_plate\",\"gondola_wooden_body\",\"gondola\",\"airframe\"]},{\"name\":\"w0_heavy_crossbow_mount0\",\"invisible\":true,\"entityId\":8849,\"ancestors\":[\"w0_heavy_crossbow_mount0\",\"weapon_heavy_crossbow_0\"]},{\"name\":\"w0_heavy_crossbow_mount1\",\"invisible\":true,\"entityId\":8850,\"ancestors\":[\"w0_heavy_crossbow_mount1\",\"weapon_heavy_crossbow_0\"]},{\"name\":\"w0_heavy_crossbow_mount2\",\"invisible\":true,\"entityId\":8851,\"ancestors\":[\"w0_heavy_crossbow_mount2\",\"weapon_heavy_crossbow_0\"]},{\"name\":\"w0_heavy_crossbow_mount3\",\"invisible\":true,\"entityId\":8852,\"ancestors\":[\"w0_heavy_crossbow_mount3\",\"weapon_heavy_crossbow_0\"]},{\"name\":\"w0_rotary_cannon_mount0\",\"invisible\":true,\"entityId\":8854,\"ancestors\":[\"w0_rotary_cannon_mount0\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_rotary_cannon_0_roll\",\"invisible\":true,\"entityId\":8853,\"ancestors\":[\"w0_rotary_cannon_0_roll\",\"w0_rotary_cannon_0_pitch\",\"w0_rotary_cannon_0_yaw\",\"w0_rotary_cannon_mount0\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_rotary_cannon_mount1\",\"invisible\":true,\"entityId\":8856,\"ancestors\":[\"w0_rotary_cannon_mount1\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_rotary_cannon_1_roll\",\"invisible\":true,\"entityId\":8855,\"ancestors\":[\"w0_rotary_cannon_1_roll\",\"w0_rotary_cannon_1_pitch\",\"w0_rotary_cannon_1_yaw\",\"w0_rotary_cannon_mount1\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_rotary_cannon_mount2\",\"invisible\":true,\"entityId\":8858,\"ancestors\":[\"w0_rotary_cannon_mount2\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_rotary_cannon_2_roll\",\"invisible\":true,\"entityId\":8857,\"ancestors\":[\"w0_rotary_cannon_2_roll\",\"w0_rotary_cannon_2_pitch\",\"w0_rotary_cannon_2_yaw\",\"w0_rotary_cannon_mount2\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_rotary_cannon_mount3\",\"invisible\":true,\"entityId\":8860,\"ancestors\":[\"w0_rotary_cannon_mount3\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_rotary_cannon_3_roll\",\"invisible\":true,\"entityId\":8859,\"ancestors\":[\"w0_rotary_cannon_3_roll\",\"w0_rotary_cannon_3_pitch\",\"w0_rotary_cannon_3_yaw\",\"w0_rotary_cannon_mount3\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_bomb_bay_mount0\",\"invisible\":true,\"entityId\":8861,\"ancestors\":[\"w0_bomb_bay_mount0\",\"weapon_bomb_bay_0\"]},{\"name\":\"w0_bomb_bay_mount1\",\"invisible\":true,\"entityId\":8862,\"ancestors\":[\"w0_bomb_bay_mount1\",\"weapon_bomb_bay_0\"]},{\"name\":\"w0_bomb_bay_mount2\",\"invisible\":true,\"entityId\":8863,\"ancestors\":[\"w0_bomb_bay_mount2\",\"weapon_bomb_bay_0\"]},{\"name\":\"w0_bomb_bay_mount3\",\"invisible\":true,\"entityId\":8864,\"ancestors\":[\"w0_bomb_bay_mount3\",\"weapon_bomb_bay_0\"]},{\"name\":\"w1_heavy_crossbow_mount0\",\"invisible\":true,\"entityId\":8865,\"ancestors\":[\"w1_heavy_crossbow_mount0\",\"weapon_heavy_crossbow_1\"]},{\"name\":\"w1_heavy_crossbow_mount1\",\"invisible\":true,\"entityId\":8866,\"ancestors\":[\"w1_heavy_crossbow_mount1\",\"weapon_heavy_crossbow_1\"]},{\"name\":\"w1_rotary_cannon_mount0\",\"invisible\":true,\"entityId\":8868,\"ancestors\":[\"w1_rotary_cannon_mount0\",\"weapon_rotary_cannon_1\"]},{\"name\":\"w1_rotary_cannon_0_roll\",\"invisible\":true,\"entityId\":8867,\"ancestors\":[\"w1_rotary_cannon_0_roll\",\"w1_rotary_cannon_0_pitch\",\"w1_rotary_cannon_0_yaw\",\"w1_rotary_cannon_mount0\",\"weapon_rotary_cannon_1\"]},{\"name\":\"w1_rotary_cannon_mount1\",\"invisible\":true,\"entityId\":8870,\"ancestors\":[\"w1_rotary_cannon_mount1\",\"weapon_rotary_cannon_1\"]},{\"name\":\"w1_rotary_cannon_1_roll\",\"invisible\":true,\"entityId\":8869,\"ancestors\":[\"w1_rotary_cannon_1_roll\",\"w1_rotary_cannon_1_pitch\",\"w1_rotary_cannon_1_yaw\",\"w1_rotary_cannon_mount1\",\"weapon_rotary_cannon_1\"]},{\"name\":\"w1_bomb_bay_mount0\",\"invisible\":true,\"entityId\":8871,\"ancestors\":[\"w1_bomb_bay_mount0\",\"weapon_bomb_bay_1\"]},{\"name\":\"w1_bomb_bay_mount1\",\"invisible\":true,\"entityId\":8872,\"ancestors\":[\"w1_bomb_bay_mount1\",\"weapon_bomb_bay_1\"]}]",
+    "[沉浸式飞机] 已组装固定旋翼机。",
+    "PROBE seeded gyrodyne",
+    "AUDIT_VISUAL [{\"name\":\"controller\",\"invisible\":false,\"entityId\":9400,\"ancestors\":[\"controller\",\"airframe\"]},{\"name\":\"surface_frame_6c634f10\",\"invisible\":false,\"entityId\":9401,\"ancestors\":[\"surface_frame_6c634f10\",\"airframe\"]},{\"name\":\"propeller\",\"invisible\":false,\"entityId\":9402,\"ancestors\":[\"propeller\",\"airframe\"]},{\"name\":\"wings\",\"invisible\":false,\"entityId\":9403,\"ancestors\":[\"wings\",\"airframe\"]},{\"name\":\"controller_2\",\"invisible\":false,\"entityId\":9404,\"ancestors\":[\"controller_2\",\"airframe\"]},{\"name\":\"w0_heavy_crossbow_mount0\",\"invisible\":true,\"entityId\":9405,\"ancestors\":[\"w0_heavy_crossbow_mount0\",\"weapon_heavy_crossbow_0\"]},{\"name\":\"w0_rotary_cannon_mount0\",\"invisible\":true,\"entityId\":9407,\"ancestors\":[\"w0_rotary_cannon_mount0\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_rotary_cannon_0_roll\",\"invisible\":true,\"entityId\":9406,\"ancestors\":[\"w0_rotary_cannon_0_roll\",\"w0_rotary_cannon_0_pitch\",\"w0_rotary_cannon_0_yaw\",\"w0_rotary_cannon_mount0\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_bomb_bay_mount0\",\"invisible\":true,\"entityId\":9408,\"ancestors\":[\"w0_bomb_bay_mount0\",\"weapon_bomb_bay_0\"]},{\"name\":\"w0_bomb_bay_mount1\",\"invisible\":true,\"entityId\":9409,\"ancestors\":[\"w0_bomb_bay_mount1\",\"weapon_bomb_bay_0\"]}]",
+    "[沉浸式飞机] 已组装四轴飞行器。",
+    "PROBE seeded quadrocopter",
+    "AUDIT_VISUAL [{\"name\":\"airframe\",\"invisible\":false,\"entityId\":9597,\"ancestors\":[\"airframe\"]},{\"name\":\"surface_engine_0_bb70ce5a\",\"invisible\":false,\"entityId\":9592,\"ancestors\":[\"surface_engine_0_bb70ce5a\",\"engine\",\"airframe\"]},{\"name\":\"propellor_3\",\"invisible\":false,\"entityId\":9593,\"ancestors\":[\"propellor_3\",\"airframe\"]},{\"name\":\"propellor_2\",\"invisible\":false,\"entityId\":9594,\"ancestors\":[\"propellor_2\",\"airframe\"]},{\"name\":\"propellor_1\",\"invisible\":false,\"entityId\":9595,\"ancestors\":[\"propellor_1\",\"airframe\"]},{\"name\":\"propellor_0\",\"invisible\":false,\"entityId\":9596,\"ancestors\":[\"propellor_0\",\"airframe\"]},{\"name\":\"w0_heavy_crossbow_mount0\",\"invisible\":true,\"entityId\":9598,\"ancestors\":[\"w0_heavy_crossbow_mount0\",\"weapon_heavy_crossbow_0\"]},{\"name\":\"w0_rotary_cannon_mount0\",\"invisible\":true,\"entityId\":9600,\"ancestors\":[\"w0_rotary_cannon_mount0\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_rotary_cannon_0_roll\",\"invisible\":true,\"entityId\":9599,\"ancestors\":[\"w0_rotary_cannon_0_roll\",\"w0_rotary_cannon_0_pitch\",\"w0_rotary_cannon_0_yaw\",\"w0_rotary_cannon_mount0\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_bomb_bay_mount0\",\"invisible\":true,\"entityId\":9601,\"ancestors\":[\"w0_bomb_bay_mount0\",\"weapon_bomb_bay_0\"]}]",
+    "[沉浸式飞机] 已组装竹制浮筒飞机。",
+    "PROBE seeded bamboo_hopper",
+    "AUDIT_VISUAL [{\"name\":\"airframe\",\"invisible\":false,\"entityId\":9786,\"ancestors\":[\"airframe\"]},{\"name\":\"propellor_center\",\"invisible\":false,\"entityId\":9778,\"ancestors\":[\"propellor_center\",\"airframe\"]},{\"name\":\"right_rudder\",\"invisible\":false,\"entityId\":9779,\"ancestors\":[\"right_rudder\",\"airframe\"]},{\"name\":\"left_rudder\",\"invisible\":false,\"entityId\":9780,\"ancestors\":[\"left_rudder\",\"airframe\"]},{\"name\":\"flap\",\"invisible\":false,\"entityId\":9781,\"ancestors\":[\"flap\",\"airframe\"]},{\"name\":\"left\",\"invisible\":false,\"entityId\":9782,\"ancestors\":[\"left\",\"struts3\",\"airframe\"]},{\"name\":\"right\",\"invisible\":false,\"entityId\":9783,\"ancestors\":[\"right\",\"struts3\",\"airframe\"]},{\"name\":\"propellor_left\",\"invisible\":false,\"entityId\":9784,\"ancestors\":[\"propellor_left\",\"airframe\"]},{\"name\":\"propellor_right\",\"invisible\":false,\"entityId\":9785,\"ancestors\":[\"propellor_right\",\"airframe\"]},{\"name\":\"w0_heavy_crossbow_mount0\",\"invisible\":true,\"entityId\":9787,\"ancestors\":[\"w0_heavy_crossbow_mount0\",\"weapon_heavy_crossbow_0\"]},{\"name\":\"w0_heavy_crossbow_mount1\",\"invisible\":true,\"entityId\":9788,\"ancestors\":[\"w0_heavy_crossbow_mount1\",\"weapon_heavy_crossbow_0\"]},{\"name\":\"w0_rotary_cannon_mount0\",\"invisible\":true,\"entityId\":9790,\"ancestors\":[\"w0_rotary_cannon_mount0\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_rotary_cannon_0_roll\",\"invisible\":true,\"entityId\":9789,\"ancestors\":[\"w0_rotary_cannon_0_roll\",\"w0_rotary_cannon_0_pitch\",\"w0_rotary_cannon_0_yaw\",\"w0_rotary_cannon_mount0\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_rotary_cannon_mount1\",\"invisible\":true,\"entityId\":9792,\"ancestors\":[\"w0_rotary_cannon_mount1\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_rotary_cannon_1_roll\",\"invisible\":true,\"entityId\":9791,\"ancestors\":[\"w0_rotary_cannon_1_roll\",\"w0_rotary_cannon_1_pitch\",\"w0_rotary_cannon_1_yaw\",\"w0_rotary_cannon_mount1\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_bomb_bay_mount0\",\"invisible\":true,\"entityId\":9793,\"ancestors\":[\"w0_bomb_bay_mount0\",\"weapon_bomb_bay_0\"]},{\"name\":\"w0_bomb_bay_mount1\",\"invisible\":true,\"entityId\":9794,\"ancestors\":[\"w0_bomb_bay_mount1\",\"weapon_bomb_bay_0\"]},{\"name\":\"w1_heavy_crossbow_mount0\",\"invisible\":true,\"entityId\":9795,\"ancestors\":[\"w1_heavy_crossbow_mount0\",\"weapon_heavy_crossbow_1\"]},{\"name\":\"w1_heavy_crossbow_mount1\",\"invisible\":true,\"entityId\":9796,\"ancestors\":[\"w1_heavy_crossbow_mount1\",\"weapon_heavy_crossbow_1\"]},{\"name\":\"w1_rotary_cannon_mount0\",\"invisible\":true,\"entityId\":9798,\"ancestors\":[\"w1_rotary_cannon_mount0\",\"weapon_rotary_cannon_1\"]},{\"name\":\"w1_rotary_cannon_0_roll\",\"invisible\":true,\"entityId\":9797,\"ancestors\":[\"w1_rotary_cannon_0_roll\",\"w1_rotary_cannon_0_pitch\",\"w1_rotary_cannon_0_yaw\",\"w1_rotary_cannon_mount0\",\"weapon_rotary_cannon_1\"]},{\"name\":\"w1_rotary_cannon_mount1\",\"invisible\":true,\"entityId\":9800,\"ancestors\":[\"w1_rotary_cannon_mount1\",\"weapon_rotary_cannon_1\"]},{\"name\":\"w1_rotary_cannon_1_roll\",\"invisible\":true,\"entityId\":9799,\"ancestors\":[\"w1_rotary_cannon_1_roll\",\"w1_rotary_cannon_1_pitch\",\"w1_rotary_cannon_1_yaw\",\"w1_rotary_cannon_mount1\",\"weapon_rotary_cannon_1\"]},{\"name\":\"w1_bomb_bay_mount0\",\"invisible\":true,\"entityId\":9801,\"ancestors\":[\"w1_bomb_bay_mount0\",\"weapon_bomb_bay_1\"]},{\"name\":\"w1_bomb_bay_mount1\",\"invisible\":true,\"entityId\":9802,\"ancestors\":[\"w1_bomb_bay_mount1\",\"weapon_bomb_bay_1\"]}]",
+    "[沉浸式飞机] 已组装双翼机。",
+    "PROBE seeded biplane",
+    "PROBE_BODY [{\"id\":10363,\"name\":\"b_body_hitbox_10\"},{\"id\":10369,\"name\":\"b_body_hitbox_13\"},{\"id\":10355,\"name\":\"b_body_hitbox_6\"},{\"id\":10367,\"name\":\"b_body_hitbox_12\"},{\"id\":10347,\"name\":\"b_body_hitbox_2\"},{\"id\":10345,\"name\":\"b_body_hitbox_1\"},{\"id\":10361,\"name\":\"b_body_hitbox_9\"},{\"id\":10353,\"name\":\"b_body_hitbox_5\"},{\"id\":10349,\"name\":\"b_body_hitbox_3\"},{\"id\":10365,\"name\":\"b_body_hitbox_11\"},{\"id\":10351,\"name\":\"b_body_hitbox_4\"},{\"id\":10359,\"name\":\"b_body_hitbox_8\"},{\"id\":10343,\"name\":\"b_body_hitbox_0\"},{\"id\":10357,\"name\":\"b_body_hitbox_7\"}]",
+    "[沉浸式飞机] 空格加油门，Shift／Ctrl 减油门/刹车，W 压机头，S 拉机头，A/D 转向；F（交换副手键）打开机载界面，再次右键当前座位下机；命令 /aircraft manage、/aircraft leave 仍可使用。",
+    "PROBE_SEAT {\"vehicleId\":10342,\"inside\":true,\"riding\":true,\"playerId\":7305,\"total\":1,\"cache\":true}",
+    "PROBE_STATE {\"plane\":{\"id\":\"4a9cf923-4917-4663-9252-8c3f8a74a33a\",\"owner\":\"4ebd505e-d6e7-3452-a2a3-bfd0369b2a0d\",\"type\":\"biplane\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":232.5,\"y\":-59.93999999910593,\"z\":8.588812096597549,\"yaw\":0.5028803,\"fuel\":0.0,\"health\":100.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\",\"slots\":{},\"boilerFuel\":[0]},\"mainhand\":\"AIR\",\"flight\":{\"vx\":-2.43081702446341E-4,\"vertical\":0.0,\"vz\":0.027694858354277086,\"yaw\":0.5028803,\"pitch\":-3.9998925,\"throttle\":1.0,\"enginePower\":0.519498,\"xInput\":0.0,\"yInput\":0.86491483,\"zInput\":0.0,\"lastZ\":0.0,\"roll\":-0.0,\"waterLevel\":0.0},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"playerPitch\":0.0,\"exhaustion\":0.0,\"riding\":true,\"inside\":true,\"playerY\":-60.039998626708986,\"inventory\":[],\"playerZ\":7.988834857940674,\"food\":20,\"offhand\":\"AIR\",\"carrierPitch\":-3.9998925,\"nativeInput\":{\"shift\":false,\"backward\":false,\"jump\":true,\"forward\":false,\"sprint\":false},\"id\":\"4a9cf923-4917-4663-9252-8c3f8a74a33a\",\"carrierVelocity\":[-2.43081702446341E-4,0.0,0.027694858354277086]}",
+    "PROBE_STATE {\"plane\":{\"id\":\"4a9cf923-4917-4663-9252-8c3f8a74a33a\",\"owner\":\"4ebd505e-d6e7-3452-a2a3-bfd0369b2a0d\",\"type\":\"biplane\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":232.5,\"y\":-59.93999999910593,\"z\":10.088193297473172,\"yaw\":0.5028803,\"fuel\":0.0,\"health\":100.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\",\"slots\":{},\"boilerFuel\":[0]},\"mainhand\":\"AIR\",\"flight\":{\"vx\":-1.0413785341408827E-4,\"vertical\":0.0,\"vz\":0.011864665544944879,\"yaw\":0.5028803,\"pitch\":-3.9999964,\"throttle\":0.0,\"enginePower\":0.34057426,\"xInput\":0.0,\"yInput\":-0.78580046,\"zInput\":0.0,\"lastZ\":0.0,\"roll\":-0.0,\"waterLevel\":0.0},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"playerPitch\":0.0,\"exhaustion\":0.0,\"riding\":true,\"inside\":true,\"playerY\":-60.039998626708986,\"inventory\":[],\"playerZ\":9.488216400146484,\"food\":20,\"offhand\":\"AIR\",\"carrierPitch\":-3.9999964,\"nativeInput\":{\"shift\":true,\"backward\":false,\"jump\":false,\"forward\":false,\"sprint\":false},\"id\":\"4a9cf923-4917-4663-9252-8c3f8a74a33a\",\"carrierVelocity\":[-1.0413785341408827E-4,0.0,0.011864665544944879]}",
+    "PROBE_STATE {\"plane\":{\"id\":\"4a9cf923-4917-4663-9252-8c3f8a74a33a\",\"owner\":\"4ebd505e-d6e7-3452-a2a3-bfd0369b2a0d\",\"type\":\"biplane\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":232.5,\"y\":-59.93999999910593,\"z\":10.184319597763487,\"yaw\":0.5028803,\"fuel\":0.0,\"health\":100.0,\"locked\":true,\"trusted\":[],\"upgrades\":{\"heavy_crossbow\":1},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\",\"slots\":{\"weapon:0\":\"rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABnQAAj09dAALRGF0YVZlcnNpb250AAJpZHQABWNvdW50dAAKY29tcG9uZW50c3QADnNjaGVtYV92ZXJzaW9udXEAfgAGAAAABnQAHm9yZy5idWtraXQuaW52ZW50b3J5Lkl0ZW1TdGFja3NyABFqYXZhLmxhbmcuSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHAAABI/dAAPbWluZWNyYWZ0OnBhcGVyc3EAfgAQAAAAAXNyABdqYXZhLnV0aWwuTGlua2VkSGFzaE1hcDTATlwQbMD7AgABWgALYWNjZXNzT3JkZXJ4cgARamF2YS51dGlsLkhhc2hNYXAFB9rBwxZg0QMAAkYACmxvYWRGYWN0b3JJAAl0aHJlc2hvbGR4cD9AAAAAAAAMdwgAAAAQAAAAA3QADm1pbmVjcmFmdDpsb3JldABYW3tjb2xvcjoiZ3JheSIsaXRhbGljOjBiLHRleHQ6IumHjeWei+W8qe+8jOWFt+acieW8uuWkp+eahOWGsuWHu+WKm++8jOmcgOimgeeureefouOAgiJ9XXQAFW1pbmVjcmFmdDpjdXN0b21fZGF0YXQAMXsiY3JhZnRlbmdpbmU6aWQiOiJjbG91ZGFpcmNyYWZ0OmhlYXZ5X2Nyb3NzYm93In10ABNtaW5lY3JhZnQ6aXRlbV9uYW1ldAAZe2l0YWxpYzowYix0ZXh0OiLph43lvKkifXgAcQB+ABQ\\u003d\"},\"boilerFuel\":[0]},\"mainhand\":\"AIR\",\"flight\":{\"vx\":-2.81697505913665E-6,\"vertical\":0.0,\"vz\":3.2094445803687057E-4,\"yaw\":0.5028803,\"pitch\":-3.999999,\"throttle\":0.0,\"enginePower\":0.041579507,\"xInput\":0.0,\"yInput\":-0.039541673,\"zInput\":0.0,\"lastZ\":0.0,\"roll\":-0.0,\"waterLevel\":0.0},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"playerPitch\":0.0,\"exhaustion\":0.0,\"riding\":true,\"inside\":true,\"playerY\":-60.039998626708986,\"inventory\":[],\"playerZ\":9.584342956542969,\"food\":20,\"offhand\":\"AIR\",\"carrierPitch\":-3.999999,\"nativeInput\":{\"shift\":false,\"backward\":false,\"jump\":false,\"forward\":false,\"sprint\":false},\"id\":\"4a9cf923-4917-4663-9252-8c3f8a74a33a\",\"carrierVelocity\":[-2.81697505913665E-6,0.0,3.2094445803687057E-4]}",
+    "AUDIT_VISUAL [{\"name\":\"native_frame_77587c17\",\"invisible\":false,\"entityId\":10290,\"ancestors\":[\"native_frame_77587c17\",\"airframe\"]},{\"name\":\"native_mesh_d623a95e\",\"invisible\":false,\"entityId\":10291,\"ancestors\":[\"native_mesh_d623a95e\",\"rudder\",\"airframe\"]},{\"name\":\"native_mesh_189aa55d\",\"invisible\":false,\"entityId\":10292,\"ancestors\":[\"native_mesh_189aa55d\",\"elevator\",\"airframe\"]},{\"name\":\"native_mesh_a4246a04\",\"invisible\":false,\"entityId\":10293,\"ancestors\":[\"native_mesh_a4246a04\",\"propeller\",\"airframe\"]},{\"name\":\"banner_slot\",\"invisible\":true,\"entityId\":10294,\"ancestors\":[\"banner_slot\",\"banners\",\"airframe\"]},{\"name\":\"w0_heavy_crossbow_mount0\",\"invisible\":false,\"entityId\":10295,\"ancestors\":[\"w0_heavy_crossbow_mount0\",\"weapon_heavy_crossbow_0\"]},{\"name\":\"w0_heavy_crossbow_mount1\",\"invisible\":false,\"entityId\":10296,\"ancestors\":[\"w0_heavy_crossbow_mount1\",\"weapon_heavy_crossbow_0\"]},{\"name\":\"w0_rotary_cannon_mount0\",\"invisible\":true,\"entityId\":10298,\"ancestors\":[\"w0_rotary_cannon_mount0\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_rotary_cannon_0_roll\",\"invisible\":true,\"entityId\":10297,\"ancestors\":[\"w0_rotary_cannon_0_roll\",\"w0_rotary_cannon_0_pitch\",\"w0_rotary_cannon_0_yaw\",\"w0_rotary_cannon_mount0\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_bomb_bay_mount0\",\"invisible\":true,\"entityId\":10299,\"ancestors\":[\"w0_bomb_bay_mount0\",\"weapon_bomb_bay_0\"]},{\"name\":\"w0_bomb_bay_mount1\",\"invisible\":true,\"entityId\":10300,\"ancestors\":[\"w0_bomb_bay_mount1\",\"weapon_bomb_bay_0\"]}]",
+    "PROBE item",
+    "PROBE_SEAT {\"vehicleId\":-1,\"inside\":false,\"riding\":false,\"playerId\":7305,\"total\":0,\"cache\":false}",
+    "PROBE_STATE {\"plane\":{\"id\":\"4a9cf923-4917-4663-9252-8c3f8a74a33a\",\"owner\":\"4ebd505e-d6e7-3452-a2a3-bfd0369b2a0d\",\"type\":\"biplane\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":232.5,\"y\":-59.93999999910593,\"z\":10.184319597763487,\"yaw\":0.5028803,\"fuel\":0.0,\"health\":100.0,\"locked\":true,\"trusted\":[],\"upgrades\":{\"heavy_crossbow\":1},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\",\"slots\":{\"weapon:0\":\"rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABnQAAj09dAALRGF0YVZlcnNpb250AAJpZHQABWNvdW50dAAKY29tcG9uZW50c3QADnNjaGVtYV92ZXJzaW9udXEAfgAGAAAABnQAHm9yZy5idWtraXQuaW52ZW50b3J5Lkl0ZW1TdGFja3NyABFqYXZhLmxhbmcuSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHAAABI/dAAPbWluZWNyYWZ0OnBhcGVyc3EAfgAQAAAAAXNyABdqYXZhLnV0aWwuTGlua2VkSGFzaE1hcDTATlwQbMD7AgABWgALYWNjZXNzT3JkZXJ4cgARamF2YS51dGlsLkhhc2hNYXAFB9rBwxZg0QMAAkYACmxvYWRGYWN0b3JJAAl0aHJlc2hvbGR4cD9AAAAAAAAMdwgAAAAQAAAAA3QADm1pbmVjcmFmdDpsb3JldABYW3tjb2xvcjoiZ3JheSIsaXRhbGljOjBiLHRleHQ6IumHjeWei+W8qe+8jOWFt+acieW8uuWkp+eahOWGsuWHu+WKm++8jOmcgOimgeeureefouOAgiJ9XXQAFW1pbmVjcmFmdDpjdXN0b21fZGF0YXQAMXsiY3JhZnRlbmdpbmU6aWQiOiJjbG91ZGFpcmNyYWZ0OmhlYXZ5X2Nyb3NzYm93In10ABNtaW5lY3JhZnQ6aXRlbV9uYW1ldAAZe2l0YWxpYzowYix0ZXh0OiLph43lvKkifXgAcQB+ABQ\\u003d\"},\"boilerFuel\":[0]},\"mainhand\":\"ARROW\",\"flight\":{\"vx\":0.0,\"vertical\":0.0,\"vz\":0.0,\"yaw\":0.5028803,\"pitch\":-3.999999,\"throttle\":0.0,\"enginePower\":0.0023518035,\"xInput\":0.0,\"yInput\":0.0,\"zInput\":0.0,\"lastZ\":0.0,\"roll\":-0.0,\"waterLevel\":0.0},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"playerPitch\":0.0,\"exhaustion\":0.0,\"riding\":false,\"inside\":false,\"playerY\":-59.439998626708984,\"inventory\":[{\"type\":\"ARROW\",\"slot\":0,\"count\":5,\"custom\":\"\"}],\"playerZ\":9.584342956542969,\"food\":20,\"offhand\":\"AIR\",\"carrierPitch\":-3.999999,\"nativeInput\":{\"shift\":false,\"backward\":false,\"jump\":false,\"forward\":false,\"sprint\":false},\"id\":\"4a9cf923-4917-4663-9252-8c3f8a74a33a\",\"carrierVelocity\":[0.0,0.0,0.0]}",
+    "PROBE_BODY [{\"id\":10363,\"name\":\"b_body_hitbox_10\"},{\"id\":10369,\"name\":\"b_body_hitbox_13\"},{\"id\":10355,\"name\":\"b_body_hitbox_6\"},{\"id\":10367,\"name\":\"b_body_hitbox_12\"},{\"id\":10347,\"name\":\"b_body_hitbox_2\"},{\"id\":10345,\"name\":\"b_body_hitbox_1\"},{\"id\":10361,\"name\":\"b_body_hitbox_9\"},{\"id\":10353,\"name\":\"b_body_hitbox_5\"},{\"id\":10349,\"name\":\"b_body_hitbox_3\"},{\"id\":10365,\"name\":\"b_body_hitbox_11\"},{\"id\":10351,\"name\":\"b_body_hitbox_4\"},{\"id\":10359,\"name\":\"b_body_hitbox_8\"},{\"id\":10343,\"name\":\"b_body_hitbox_0\"},{\"id\":10357,\"name\":\"b_body_hitbox_7\"}]",
+    "[沉浸式飞机] 空格加油门，Shift／Ctrl 减油门/刹车，W 压机头，S 拉机头，A/D 转向；F（交换副手键）打开机载界面，再次右键当前座位下机；命令 /aircraft manage、/aircraft leave 仍可使用。",
+    "PROBE_SEAT {\"vehicleId\":10342,\"inside\":true,\"riding\":true,\"playerId\":7305,\"total\":1,\"cache\":true}",
+    "PROBE_SEAT {\"vehicleId\":-1,\"inside\":false,\"riding\":false,\"playerId\":7305,\"total\":0,\"cache\":false}",
+    "",
+    "",
+    "AUDIT_VISUAL [{\"name\":\"native_frame_77587c17\",\"invisible\":false,\"entityId\":10290,\"ancestors\":[\"native_frame_77587c17\",\"airframe\"]},{\"name\":\"native_mesh_d623a95e\",\"invisible\":false,\"entityId\":10291,\"ancestors\":[\"native_mesh_d623a95e\",\"rudder\",\"airframe\"]},{\"name\":\"native_mesh_189aa55d\",\"invisible\":false,\"entityId\":10292,\"ancestors\":[\"native_mesh_189aa55d\",\"elevator\",\"airframe\"]},{\"name\":\"native_mesh_a4246a04\",\"invisible\":false,\"entityId\":10293,\"ancestors\":[\"native_mesh_a4246a04\",\"propeller\",\"airframe\"]},{\"name\":\"banner_slot\",\"invisible\":true,\"entityId\":10294,\"ancestors\":[\"banner_slot\",\"banners\",\"airframe\"]},{\"name\":\"w0_heavy_crossbow_mount0\",\"invisible\":true,\"entityId\":10295,\"ancestors\":[\"w0_heavy_crossbow_mount0\",\"weapon_heavy_crossbow_0\"]},{\"name\":\"w0_heavy_crossbow_mount1\",\"invisible\":true,\"entityId\":10296,\"ancestors\":[\"w0_heavy_crossbow_mount1\",\"weapon_heavy_crossbow_0\"]},{\"name\":\"w0_rotary_cannon_mount0\",\"invisible\":true,\"entityId\":10298,\"ancestors\":[\"w0_rotary_cannon_mount0\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_rotary_cannon_0_roll\",\"invisible\":true,\"entityId\":10297,\"ancestors\":[\"w0_rotary_cannon_0_roll\",\"w0_rotary_cannon_0_pitch\",\"w0_rotary_cannon_0_yaw\",\"w0_rotary_cannon_mount0\",\"weapon_rotary_cannon_0\"]},{\"name\":\"w0_bomb_bay_mount0\",\"invisible\":true,\"entityId\":10299,\"ancestors\":[\"w0_bomb_bay_mount0\",\"weapon_bomb_bay_0\"]},{\"name\":\"w0_bomb_bay_mount1\",\"invisible\":true,\"entityId\":10300,\"ancestors\":[\"w0_bomb_bay_mount1\",\"weapon_bomb_bay_0\"]}]",
+    "[沉浸式飞机] 已组装飞艇。",
+    "PROBE seeded airship",
+    "PROBE_BODY [{\"id\":14674,\"name\":\"b_body_hitbox_0\"}]",
+    "[沉浸式飞机] 发动机自动启动；W/S 前后，空格上升、Shift／Ctrl 下降，A/D 转向（四旋翼为横移）；F（交换副手键）打开界面，再次右键当前座位下机；命令 /aircraft manage、/aircraft leave 仍可使用。",
+    "[沉浸式飞机] 已切换到座位 2。",
+    "PROBE_SEAT {\"vehicleId\":14673,\"inside\":true,\"riding\":true,\"playerId\":7305,\"total\":1,\"cache\":true}",
+    "PROBE_SEAT {\"vehicleId\":-1,\"inside\":false,\"riding\":false,\"playerId\":7305,\"total\":0,\"cache\":false}",
+    "PROBE item",
+    "[沉浸式飞机] 操作太快，请稍后再试。",
+    "",
+    "PROBE_STATE {\"plane\":{\"id\":\"8a0eb091-82c2-4777-9269-fb79a9f0c032\",\"owner\":\"4ebd505e-d6e7-3452-a2a3-bfd0369b2a0d\",\"type\":\"airship\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":264.5083279378199,\"y\":-59.93999999910593,\"z\":8.508854294550265,\"yaw\":1.0095285,\"fuel\":0.0,\"health\":160.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\",\"slots\":{},\"boilerFuel\":[0]},\"mainhand\":\"PAPER\",\"flight\":{\"vx\":-4.483687307113083E-155,\"vertical\":0.0,\"vz\":2.544452878616321E-153,\"yaw\":1.0095285,\"pitch\":7.4420837E-14,\"throttle\":0.0,\"enginePower\":0.06236492,\"xInput\":0.0,\"yInput\":0.0,\"zInput\":0.0,\"lastZ\":0.0,\"roll\":-0.0,\"waterLevel\":0.0},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"playerPitch\":0.0,\"exhaustion\":0.0,\"riding\":false,\"inside\":false,\"playerY\":-59.689998626708984,\"inventory\":[{\"type\":\"PAPER\",\"slot\":0,\"count\":1,\"custom\":\"cloudaircraft:biplane\"}],\"playerZ\":8.208900451660156,\"food\":20,\"offhand\":\"AIR\",\"carrierPitch\":7.4420837E-14,\"nativeInput\":{\"shift\":false,\"backward\":false,\"jump\":false,\"forward\":false,\"sprint\":false},\"id\":\"8a0eb091-82c2-4777-9269-fb79a9f0c032\",\"carrierVelocity\":[0.0,0.0,0.0]}",
+    "[沉浸式飞机] 已获得飞机或部件。",
+    "PROBE_STATE {\"plane\":{\"id\":\"8a0eb091-82c2-4777-9269-fb79a9f0c032\",\"owner\":\"4ebd505e-d6e7-3452-a2a3-bfd0369b2a0d\",\"type\":\"airship\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":264.5083279378199,\"y\":-59.93999999910593,\"z\":8.508854294550265,\"yaw\":1.0095285,\"fuel\":0.0,\"health\":160.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\",\"slots\":{},\"boilerFuel\":[0]},\"mainhand\":\"PAPER\",\"flight\":{\"vx\":0.0,\"vertical\":0.0,\"vz\":0.0,\"yaw\":1.0095285,\"pitch\":8.7743375E-17,\"throttle\":0.0,\"enginePower\":0.032671954,\"xInput\":0.0,\"yInput\":0.0,\"zInput\":0.0,\"lastZ\":0.0,\"roll\":-0.0,\"waterLevel\":0.0},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"playerPitch\":0.0,\"exhaustion\":0.0,\"riding\":false,\"inside\":false,\"playerY\":-59.689998626708984,\"inventory\":[{\"type\":\"PAPER\",\"slot\":0,\"count\":1,\"custom\":\"cloudaircraft:biplane\"},{\"type\":\"PAPER\",\"slot\":1,\"count\":1,\"custom\":\"cloudaircraft:biplane\"}],\"playerZ\":8.208900451660156,\"food\":20,\"offhand\":\"AIR\",\"carrierPitch\":8.7743375E-17,\"nativeInput\":{\"shift\":false,\"backward\":false,\"jump\":false,\"forward\":false,\"sprint\":false},\"id\":\"8a0eb091-82c2-4777-9269-fb79a9f0c032\",\"carrierVelocity\":[0.0,0.0,0.0]}"
+  ],
+  "menus": [
+    {
+      "title": "双翼机",
+      "component": {
+        "italic": 0,
+        "extra": [
+          {
+            "color": "white",
+            "font": "cloudaircraft:aircraft_gui",
+            "text": ""
+          },
+          {
+            "color": "black",
+            "text": "双翼机"
+          }
+        ],
+        "text": ""
+      }
+    },
+    {
+      "title": "双翼机",
+      "component": {
+        "italic": 0,
+        "extra": [
+          {
+            "color": "white",
+            "font": "cloudaircraft:aircraft_gui",
+            "text": ""
+          },
+          {
+            "color": "black",
+            "text": "双翼机"
+          }
+        ],
+        "text": ""
+      }
+    }
+  ],
+  "jarSha": "d4ee9d527c94a71d78464423b4266bfdc0e02beb048b595108ad5916b55157a7",
+  "seats": [
+    {
+      "vehicleId": 10342,
+      "inside": true,
+      "riding": true,
+      "playerId": 7305,
+      "total": 1,
+      "cache": true
+    },
+    {
+      "vehicleId": -1,
+      "inside": false,
+      "riding": false,
+      "playerId": 7305,
+      "total": 0,
+      "cache": false
+    },
+    {
+      "vehicleId": 10342,
+      "inside": true,
+      "riding": true,
+      "playerId": 7305,
+      "total": 1,
+      "cache": true
+    },
+    {
+      "vehicleId": -1,
+      "inside": false,
+      "riding": false,
+      "playerId": 7305,
+      "total": 0,
+      "cache": false
+    },
+    {
+      "vehicleId": 14673,
+      "inside": true,
+      "riding": true,
+      "playerId": 7305,
+      "total": 1,
+      "cache": true
+    },
+    {
+      "vehicleId": -1,
+      "inside": false,
+      "riding": false,
+      "playerId": 7305,
+      "total": 0,
+      "cache": false
+    }
+  ]
+}

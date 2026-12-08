@@ -1,0 +1,26 @@
+const fs=require('fs');let source=fs.readFileSync(__dirname+'/client.js','utf8');source=source.slice(0,source.indexOf('(async()=>{try{'));
+source=source.replace("username:'AircraftTest'","username:'FocusF115'").replace("__dirname+'/runtime-report.json'","__dirname+'/fix115/focused-folia-report.json'");
+source+=`
+report.target='Folia 1.21.11-14 / BetterModel 3.5.1 / CraftEngine 26.9.2';
+report.jarSha=require('crypto').createHash('sha256').update(fs.readFileSync(__dirname+'/../CloudAircraft/target/CloudAircraft-1.0.15.jar')).digest('hex');
+let body=[],seat,visual,view;const passengers=new Map();c.on('set_passengers',p=>passengers.set(p.entityId,p.passengers));
+c.on('system_chat',p=>{let t=text(p.content);if(t.startsWith('PROBE_BODY '))body=JSON.parse(t.slice(11));if(t.startsWith('PROBE_SEAT '))seat=JSON.parse(t.slice(11));if(t.startsWith('AUDIT_VISUAL '))visual=JSON.parse(t.slice(13));if(t.startsWith('PROBE_GUI '))view=JSON.parse(t.slice(10));});
+c.on('action_bar',p=>{report.hud??=[];report.hud.push({at:Date.now(),text:text(p.text)});});
+async function seed(type){await chat('airprobe seed '+type,2300);await chat('airprobe near',600);}
+async function board(){await chat('airprobe body',300);c.write('use_entity',{target:body[0].id,mouse:2,x:0,y:0,z:0,hand:0,sneaking:false});await sleep(700);}
+async function seats(){await chat('airprobe seatstate',350);report.seats??=[];report.seats.push(seat);return seat;}
+async function vis(){await chat('airprobe audit visual',400);return visual;}
+async function close(){c.write('close_window',{windowId:gui.id});gui.id=0;await sleep(350);}
+async function seatClick(id){c.write('use_entity',{target:id,mouse:2,x:0,y:0,z:0,hand:0,sneaking:false});await sleep(750);}
+(async()=>{try{for(let i=0;i<150&&!ready;i++)await sleep(200);check(ready,'protocol client joins');await rcon('op FocusF115');
+for(const type of ['biplane','airship','cargo_airship','warship','gyrodyne','quadrocopter','bamboo_hopper']){await seed(type);let bones=await vis();const optional=bones.filter(b=>b.ancestors.some(a=>a.startsWith('weapon_')));check(optional.every(b=>b.invisible),type+' empty optional weapon trees hidden');check(bones.some(b=>!b.invisible&&!b.ancestors.some(a=>a.startsWith('weapon_'))),type+' base body visible');}
+await seed('biplane');await board();let before=await seats();check(before.inside&&before.cache&&before.riding,'real model interaction mounts all seat registries');
+c.write('player_input',{inputs:{jump:true}});await sleep(900);check((await status()).flight.throttle>.5,'Space increases throttle');c.write('player_input',{inputs:{shift:true}});await sleep(1000);let s=await status();check(s.inside&&s.riding&&s.flight.throttle===0,'Shift reduces throttle and keeps pilot mounted');c.write('player_input',{inputs:{}});
+await chat('airprobe do manage',500);await chat('airprobe cursor ce:heavy_crossbow 1',150);await click(2);s=await status();check(s.plane.upgrades.heavy_crossbow===1,'original weapon slot installs crossbow');let bones=await vis();check(bones.filter(b=>b.ancestors.includes('weapon_heavy_crossbow_0')).every(b=>!b.invisible),'equipped weapon subtree visible');check(bones.filter(b=>b.ancestors.some(a=>a.startsWith('weapon_')&&!a.includes('heavy_crossbow'))).every(b=>b.invisible),'other weapon subtrees remain hidden');await close();
+await chat('airprobe item ARROW 0 5',150);await chat('airprobe held 0',150);await seatClick(before.vehicleId);let after=await seats();s=await status();check(!after.inside&&!after.cache&&!after.riding,'right click current seat clears all registries');check(!(passengers.get(before.vehicleId)||[]).includes(before.playerId),'seat right click sends client passenger removal');check(s.inventory.filter(x=>x.type==='ARROW').reduce((n,x)=>n+x.count,0)===5,'seat exit with ammunition never fires');
+await board();check((await seats()).inside,'reboard works after right click exit');await chat('aircraft leave',600);check(!(await seats()).inside,'leave remains unlimited safety exit');
+await chat('airprobe do manage',500);await chat('airprobe cursor AIR 1',150);await click(2);check((await vis()).filter(b=>b.ancestors.some(a=>a.startsWith('weapon_'))).every(b=>b.invisible),'uninstall hides weapon descendants');await close();
+await seed('airship');await board();await chat('airprobe do seat 2',700);before=await seats();await seatClick(before.vehicleId);after=await seats();check(!after.inside&&!after.cache&&!after.riding,'passenger seat also exits by right click');
+await chat('airprobe item AIR 0',150);await sleep(400);for(let i=0;i<12;i++)c.chat('/aircraft give FocusF115 biplane');await sleep(700);s=await status();check(s.inventory.reduce((n,x)=>n+x.count,0)===1,'command burst grants exactly one aircraft');await sleep(400);await chat('aircraft give FocusF115 biplane',600);s=await status();check(s.inventory.reduce((n,x)=>n+x.count,0)===2,'command works again after cooldown');check(report.messages.filter(t=>t.includes('操作过于频繁')).length<=1,'cooldown feedback does not spam');
+check(!report.messages.some(t=>t.includes('PROBE_ERROR')),'no driver exceptions');finish();}catch(e){finish(e.stack||e);}})();setTimeout(()=>finish('focused timeout'),160000);
+`;new Function('require','__dirname',source)(require,__dirname);

@@ -1,0 +1,242 @@
+{
+  "target": "Folia 1.21.11-14 / BetterModel 3.5.1 / CraftEngine 26.9.2",
+  "checks": [
+    "edge client joins official Folia",
+    "actual bottom slab voxel clips vertical movement at its surface",
+    "actual fence collision extends above block and is sampled",
+    "foreign region direct sampling stays unknown",
+    "foreign region chunk-boundary query returns numeric motion without blocking",
+    "operation burst commits one complete fuel insertion",
+    "operation cooldown leaves exact fuel count retrievable",
+    "duplicate chat bursts produce one configured notice",
+    "actionbar bursts produce one message",
+    "actionbar resumes after duplicate cooldown",
+    "official Folia survival Space flight climbs",
+    "no collision or rate probe exceptions"
+  ],
+  "errors": [],
+  "states": [
+    {
+      "plane": {
+        "id": "c8fef6c6-9107-4137-881a-e80bd70ebb84",
+        "owner": "5990ad43-579a-374a-8a2a-3ffbd2b0dd11",
+        "type": "biplane",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 8.5,
+        "y": -59.93999999910593,
+        "z": 8.5,
+        "yaw": 0.5028803,
+        "fuel": 1600,
+        "health": 100,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": "",
+        "slots": {
+          "boiler:0": "rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABXQAAj09dAALRGF0YVZlcnNpb250AAJpZHQABWNvdW50dAAOc2NoZW1hX3ZlcnNpb251cQB+AAYAAAAFdAAeb3JnLmJ1a2tpdC5pbnZlbnRvcnkuSXRlbVN0YWNrc3IAEWphdmEubGFuZy5JbnRlZ2VyEuKgpPeBhzgCAAFJAAV2YWx1ZXhyABBqYXZhLmxhbmcuTnVtYmVyhqyVHQuU4IsCAAB4cAAAEj90AA5taW5lY3JhZnQ6Y29hbHNxAH4ADwAAAAdzcQB+AA8AAAAB"
+        },
+        "boilerFuel": [
+          1600
+        ]
+      },
+      "mainhand": "AIR",
+      "flight": {
+        "vx": 0,
+        "vertical": 0,
+        "vz": 0,
+        "yaw": 0.5028803,
+        "pitch": -3.999999,
+        "throttle": 0,
+        "enginePower": 0,
+        "xInput": 0,
+        "yInput": 0,
+        "zInput": 0,
+        "lastZ": 0,
+        "roll": 0,
+        "waterLevel": 0
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "playerPitch": 0,
+      "exhaustion": 0,
+      "riding": true,
+      "inside": true,
+      "playerY": -60.039998626708986,
+      "inventory": [],
+      "playerZ": 7.900022983551025,
+      "food": 20,
+      "offhand": "AIR",
+      "carrierPitch": -3.999999,
+      "nativeInput": {
+        "sprint": false,
+        "shift": false,
+        "backward": false,
+        "jump": true,
+        "forward": false
+      },
+      "id": "c8fef6c6-9107-4137-881a-e80bd70ebb84",
+      "carrierVelocity": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "plane": {
+        "id": "c8fef6c6-9107-4137-881a-e80bd70ebb84",
+        "owner": "5990ad43-579a-374a-8a2a-3ffbd2b0dd11",
+        "type": "biplane",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 5.056877496101111,
+        "y": -57.054907897864396,
+        "z": 82.12457044810935,
+        "yaw": -0.5606634,
+        "fuel": 1387,
+        "health": 100,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": "",
+        "slots": {
+          "boiler:0": "rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABXQAAj09dAALRGF0YVZlcnNpb250AAJpZHQABWNvdW50dAAOc2NoZW1hX3ZlcnNpb251cQB+AAYAAAAFdAAeb3JnLmJ1a2tpdC5pbnZlbnRvcnkuSXRlbVN0YWNrc3IAEWphdmEubGFuZy5JbnRlZ2VyEuKgpPeBhzgCAAFJAAV2YWx1ZXhyABBqYXZhLmxhbmcuTnVtYmVyhqyVHQuU4IsCAAB4cAAAEj90AA5taW5lY3JhZnQ6Y29hbHNxAH4ADwAAAAdzcQB+AA8AAAAB"
+        },
+        "boilerFuel": [
+          1387
+        ]
+      },
+      "mainhand": "AIR",
+      "flight": {
+        "vx": -0.0027448809201259896,
+        "vertical": 0.06694035087313151,
+        "vz": 0.6591095459676924,
+        "yaw": -0.5606634,
+        "pitch": -9.904306,
+        "throttle": 1,
+        "enginePower": 0.9998123,
+        "xInput": 0,
+        "yInput": 0.99999976,
+        "zInput": 0,
+        "lastZ": 0,
+        "roll": 0,
+        "waterLevel": 0
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "playerPitch": 0,
+      "exhaustion": 0,
+      "riding": true,
+      "inside": true,
+      "playerY": -57.08796844482422,
+      "inventory": [],
+      "playerZ": 82.18368530273438,
+      "food": 20,
+      "offhand": "AIR",
+      "carrierPitch": -9.904306,
+      "nativeInput": {
+        "sprint": false,
+        "shift": false,
+        "backward": false,
+        "jump": true,
+        "forward": false
+      },
+      "id": "c8fef6c6-9107-4137-881a-e80bd70ebb84",
+      "carrierVelocity": [
+        0,
+        0.06560154513245474,
+        0.5997897041164358
+      ]
+    }
+  ],
+  "messages": [
+    "",
+    "[沉浸式飞机] 已组装双翼机。",
+    "PROBE seeded biplane",
+    "",
+    "AUDIT_COLLISION {\"fence\":{\"known\":true,\"x\":0.0,\"y\":-0.5,\"z\":0.0},\"slab\":{\"known\":true,\"x\":0.0,\"y\":-0.5,\"z\":0.0},\"remoteQuery\":{\"known\":true,\"x\":0.2,\"y\":-0.1,\"z\":0.1},\"remoteDirectKnown\":false}",
+    "PROBE_GUI {\"cursor\":\"AIR\",\"slots\":[{\"slot\":9,\"material\":\"COAL\",\"lore\":[],\"name\":\"\"}],\"cursorCount\":0,\"title\":\"双翼机\"}",
+    "PROBE_GUI {\"cursor\":\"COAL\",\"slots\":[],\"cursorCount\":8,\"title\":\"双翼机\"}",
+    " [!] New BetterModel release found: 3.7.1\n [!] New BetterModel snapshot found: 3.7.2-SNAPSHOT-548",
+    "[沉浸式飞机] 操作太快，请稍后再试。",
+    "AUDIT_RATES sent",
+    "AUDIT_RATES sent",
+    "[沉浸式飞机] 操作太快，请稍后再试。",
+    "AUDIT_RATES sent",
+    "PROBE_STATE {\"plane\":{\"id\":\"c8fef6c6-9107-4137-881a-e80bd70ebb84\",\"owner\":\"5990ad43-579a-374a-8a2a-3ffbd2b0dd11\",\"type\":\"biplane\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":8.5,\"y\":-59.93999999910593,\"z\":8.5,\"yaw\":0.5028803,\"fuel\":1600.0,\"health\":100.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\",\"slots\":{\"boiler:0\":\"rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABXQAAj09dAALRGF0YVZlcnNpb250AAJpZHQABWNvdW50dAAOc2NoZW1hX3ZlcnNpb251cQB+AAYAAAAFdAAeb3JnLmJ1a2tpdC5pbnZlbnRvcnkuSXRlbVN0YWNrc3IAEWphdmEubGFuZy5JbnRlZ2VyEuKgpPeBhzgCAAFJAAV2YWx1ZXhyABBqYXZhLmxhbmcuTnVtYmVyhqyVHQuU4IsCAAB4cAAAEj90AA5taW5lY3JhZnQ6Y29hbHNxAH4ADwAAAAdzcQB+AA8AAAAB\"},\"boilerFuel\":[1600]},\"mainhand\":\"AIR\",\"flight\":{\"vx\":0.0,\"vertical\":0.0,\"vz\":0.0,\"yaw\":0.5028803,\"pitch\":-3.999999,\"throttle\":0.0,\"enginePower\":0.0,\"xInput\":0.0,\"yInput\":0.0,\"zInput\":0.0,\"lastZ\":0.0,\"roll\":-0.0,\"waterLevel\":0.0},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"playerPitch\":0.0,\"exhaustion\":0.0,\"riding\":true,\"inside\":true,\"playerY\":-60.039998626708986,\"inventory\":[],\"playerZ\":7.900022983551025,\"food\":20,\"offhand\":\"AIR\",\"carrierPitch\":-3.999999,\"nativeInput\":{\"sprint\":false,\"shift\":false,\"backward\":false,\"jump\":true,\"forward\":false},\"id\":\"c8fef6c6-9107-4137-881a-e80bd70ebb84\",\"carrierVelocity\":[0.0,0.0,0.0]}",
+    "",
+    "",
+    "PROBE_STATE {\"plane\":{\"id\":\"c8fef6c6-9107-4137-881a-e80bd70ebb84\",\"owner\":\"5990ad43-579a-374a-8a2a-3ffbd2b0dd11\",\"type\":\"biplane\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":5.056877496101111,\"y\":-57.054907897864396,\"z\":82.12457044810935,\"yaw\":-0.5606634,\"fuel\":1387.0,\"health\":100.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\",\"slots\":{\"boiler:0\":\"rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABXQAAj09dAALRGF0YVZlcnNpb250AAJpZHQABWNvdW50dAAOc2NoZW1hX3ZlcnNpb251cQB+AAYAAAAFdAAeb3JnLmJ1a2tpdC5pbnZlbnRvcnkuSXRlbVN0YWNrc3IAEWphdmEubGFuZy5JbnRlZ2VyEuKgpPeBhzgCAAFJAAV2YWx1ZXhyABBqYXZhLmxhbmcuTnVtYmVyhqyVHQuU4IsCAAB4cAAAEj90AA5taW5lY3JhZnQ6Y29hbHNxAH4ADwAAAAdzcQB+AA8AAAAB\"},\"boilerFuel\":[1387]},\"mainhand\":\"AIR\",\"flight\":{\"vx\":-0.0027448809201259896,\"vertical\":0.06694035087313151,\"vz\":0.6591095459676924,\"yaw\":-0.5606634,\"pitch\":-9.904306,\"throttle\":1.0,\"enginePower\":0.9998123,\"xInput\":0.0,\"yInput\":0.99999976,\"zInput\":0.0,\"lastZ\":0.0,\"roll\":-0.0,\"waterLevel\":0.0},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"playerPitch\":0.0,\"exhaustion\":0.0,\"riding\":true,\"inside\":true,\"playerY\":-57.08796844482422,\"inventory\":[],\"playerZ\":82.18368530273438,\"food\":20,\"offhand\":\"AIR\",\"carrierPitch\":-9.904306,\"nativeInput\":{\"sprint\":false,\"shift\":false,\"backward\":false,\"jump\":true,\"forward\":false},\"id\":\"c8fef6c6-9107-4137-881a-e80bd70ebb84\",\"carrierVelocity\":[0.0,0.06560154513245474,0.5997897041164358]}"
+  ],
+  "menus": [
+    {
+      "title": "双翼机",
+      "component": {
+        "italic": 0,
+        "extra": [
+          {
+            "color": "white",
+            "font": "cloudaircraft:aircraft_gui",
+            "text": ""
+          },
+          {
+            "color": "black",
+            "text": "双翼机"
+          }
+        ],
+        "text": ""
+      }
+    }
+  ],
+  "jarSha": "d4ee9d527c94a71d78464423b4266bfdc0e02beb048b595108ad5916b55157a7",
+  "forceLoad": "",
+  "collision": {
+    "fence": {
+      "known": true,
+      "x": 0,
+      "y": -0.5,
+      "z": 0
+    },
+    "slab": {
+      "known": true,
+      "x": 0,
+      "y": -0.5,
+      "z": 0
+    },
+    "remoteQuery": {
+      "known": true,
+      "x": 0.2,
+      "y": -0.1,
+      "z": 0.1
+    },
+    "remoteDirectKnown": false
+  },
+  "bars": [
+    {
+      "at": 1795340846969,
+      "text": "rate115"
+    },
+    {
+      "at": 1795340848868,
+      "text": "rate115"
+    }
+  ]
+}
