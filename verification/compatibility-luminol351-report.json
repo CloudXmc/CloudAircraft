@@ -1,0 +1,501 @@
+{
+  "target": "luminol351",
+  "checks": [
+    "1.0.8 protocol client joins compatibility server",
+    "places biplane with compatible model",
+    "renderer loaded biplane",
+    "biplane creates 14 original body hitboxes",
+    "places airship with compatible model",
+    "renderer loaded airship",
+    "airship creates 1 original body hitboxes",
+    "places cargo_airship with compatible model",
+    "renderer loaded cargo_airship",
+    "cargo_airship creates 1 original body hitboxes",
+    "places gyrodyne with compatible model",
+    "renderer loaded gyrodyne",
+    "gyrodyne creates 8 original body hitboxes",
+    "places quadrocopter with compatible model",
+    "renderer loaded quadrocopter",
+    "quadrocopter creates 1 original body hitboxes",
+    "places bamboo_hopper with compatible model",
+    "renderer loaded bamboo_hopper",
+    "bamboo_hopper creates 27 original body hitboxes",
+    "places warship with compatible model",
+    "renderer loaded warship",
+    "warship creates 1 original body hitboxes",
+    "existing aircraft retains independent body hitboxes",
+    "actual body-interaction packet mounts pilot",
+    "fuel menu and transaction work on compatibility target",
+    "compatible hitbox aircraft moves and climbs",
+    "configuration reload succeeds",
+    "no compatibility driver errors"
+  ],
+  "errors": [],
+  "states": [
+    {
+      "plane": {
+        "id": "bb691d95-29a9-4b3d-a4b7-b9c88e5fae1f",
+        "owner": "2da3749b-c21c-3c00-a839-6f77f35bce80",
+        "type": "biplane",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 392.5,
+        "y": -59.9,
+        "z": 8.5,
+        "yaw": 0,
+        "fuel": 0,
+        "health": 100,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": ""
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "riding": false,
+      "id": "bb691d95-29a9-4b3d-a4b7-b9c88e5fae1f",
+      "inside": false,
+      "playerY": -60,
+      "inventory": [],
+      "playerZ": 2.5
+    },
+    {
+      "plane": {
+        "id": "1f875584-0b2f-483e-9f5c-59c0b5137a6f",
+        "owner": "2da3749b-c21c-3c00-a839-6f77f35bce80",
+        "type": "airship",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 424.5,
+        "y": -59.9,
+        "z": 8.5,
+        "yaw": 0,
+        "fuel": 0,
+        "health": 160,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": ""
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "riding": false,
+      "id": "1f875584-0b2f-483e-9f5c-59c0b5137a6f",
+      "inside": false,
+      "playerY": -60,
+      "inventory": [],
+      "playerZ": 2.5
+    },
+    {
+      "plane": {
+        "id": "54e114ed-2a91-45c9-89bb-d7005d0234af",
+        "owner": "2da3749b-c21c-3c00-a839-6f77f35bce80",
+        "type": "cargo_airship",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 456.5,
+        "y": -59.9,
+        "z": 8.5,
+        "yaw": 0,
+        "fuel": 0,
+        "health": 220,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": ""
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "riding": false,
+      "id": "54e114ed-2a91-45c9-89bb-d7005d0234af",
+      "inside": false,
+      "playerY": -60,
+      "inventory": [],
+      "playerZ": 2.5
+    },
+    {
+      "plane": {
+        "id": "57c6d730-0de0-4567-afe6-efc4b1dc731c",
+        "owner": "2da3749b-c21c-3c00-a839-6f77f35bce80",
+        "type": "gyrodyne",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 488.5,
+        "y": -59.9,
+        "z": 8.5,
+        "yaw": 0,
+        "fuel": 0,
+        "health": 80,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": ""
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "riding": false,
+      "id": "57c6d730-0de0-4567-afe6-efc4b1dc731c",
+      "inside": false,
+      "playerY": -60,
+      "inventory": [],
+      "playerZ": 2.5
+    },
+    {
+      "plane": {
+        "id": "3b1edcd7-98d1-4222-ad69-5530a5e9b26d",
+        "owner": "2da3749b-c21c-3c00-a839-6f77f35bce80",
+        "type": "quadrocopter",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 520.5,
+        "y": -59.9,
+        "z": 8.5,
+        "yaw": 0,
+        "fuel": 0,
+        "health": 90,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": ""
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "riding": false,
+      "id": "3b1edcd7-98d1-4222-ad69-5530a5e9b26d",
+      "inside": false,
+      "playerY": -60,
+      "inventory": [],
+      "playerZ": 2.5
+    },
+    {
+      "plane": {
+        "id": "91787ab5-2a11-40d1-9136-a9d49adac7cb",
+        "owner": "2da3749b-c21c-3c00-a839-6f77f35bce80",
+        "type": "bamboo_hopper",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 552.5,
+        "y": -59.9,
+        "z": 8.5,
+        "yaw": 0,
+        "fuel": 0,
+        "health": 160,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": ""
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "riding": false,
+      "id": "91787ab5-2a11-40d1-9136-a9d49adac7cb",
+      "inside": false,
+      "playerY": -60,
+      "inventory": [],
+      "playerZ": 2.5
+    },
+    {
+      "plane": {
+        "id": "953be3fd-9930-4115-b12c-aeed7566ef4a",
+        "owner": "2da3749b-c21c-3c00-a839-6f77f35bce80",
+        "type": "warship",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 584.5,
+        "y": -59.9,
+        "z": 8.5,
+        "yaw": 0,
+        "fuel": 0,
+        "health": 400,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {},
+        "cargo": [],
+        "dye": "white",
+        "banner": ""
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "riding": false,
+      "id": "953be3fd-9930-4115-b12c-aeed7566ef4a",
+      "inside": false,
+      "playerY": -60,
+      "inventory": [],
+      "playerZ": 2.5
+    },
+    {
+      "plane": {
+        "id": "70e34968-9bea-4167-8088-8c24b85eeb36",
+        "owner": "2da3749b-c21c-3c00-a839-6f77f35bce80",
+        "type": "biplane",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 40.5,
+        "y": -59.9,
+        "z": 8.5,
+        "yaw": 0,
+        "fuel": 151.27934000000002,
+        "health": 100,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {
+          "heavy_crossbow": 1
+        },
+        "cargo": [
+          ""
+        ],
+        "dye": "white",
+        "banner": ""
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "riding": true,
+      "id": "70e34968-9bea-4167-8088-8c24b85eeb36",
+      "inside": true,
+      "playerY": -60.00000152587891,
+      "inventory": [],
+      "playerZ": 7.900000095367432
+    },
+    {
+      "plane": {
+        "id": "70e34968-9bea-4167-8088-8c24b85eeb36",
+        "owner": "2da3749b-c21c-3c00-a839-6f77f35bce80",
+        "type": "biplane",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 40.5,
+        "y": -59.9,
+        "z": 8.5,
+        "yaw": 0,
+        "fuel": 311.27934000000005,
+        "health": 100,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {
+          "heavy_crossbow": 1
+        },
+        "cargo": [
+          ""
+        ],
+        "dye": "white",
+        "banner": ""
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "riding": true,
+      "id": "70e34968-9bea-4167-8088-8c24b85eeb36",
+      "inside": true,
+      "playerY": -60.00000152587891,
+      "inventory": [
+        {
+          "custom": "",
+          "type": "COAL",
+          "slot": 9,
+          "count": 3
+        }
+      ],
+      "playerZ": 7.900000095367432
+    },
+    {
+      "plane": {
+        "id": "70e34968-9bea-4167-8088-8c24b85eeb36",
+        "owner": "2da3749b-c21c-3c00-a839-6f77f35bce80",
+        "type": "biplane",
+        "status": "ACTIVE",
+        "world": "aircraft-flat",
+        "x": 40.5,
+        "y": -55.5702256827498,
+        "z": 20.26000000000001,
+        "yaw": 0,
+        "fuel": 307.0803399999995,
+        "health": 100,
+        "locked": true,
+        "trusted": [],
+        "upgrades": {
+          "heavy_crossbow": 1
+        },
+        "cargo": [
+          ""
+        ],
+        "dye": "white",
+        "banner": ""
+      },
+      "models": [
+        "ca_cargo_airship",
+        "ca_bamboo_hopper",
+        "ca_warship",
+        "ca_airship",
+        "ca_quadrocopter",
+        "ca_biplane",
+        "ca_gyrodyne"
+      ],
+      "riding": true,
+      "id": "70e34968-9bea-4167-8088-8c24b85eeb36",
+      "inside": true,
+      "playerY": -55.356057739257814,
+      "inventory": [
+        {
+          "custom": "",
+          "type": "COAL",
+          "slot": 9,
+          "count": 3
+        }
+      ],
+      "playerZ": 20.139999389648438
+    }
+  ],
+  "messages": [
+    "",
+    "[沉浸式飞机] 已组装双翼机。",
+    "PROBE seeded biplane",
+    "PROBE_STATE {\"plane\":{\"id\":\"bb691d95-29a9-4b3d-a4b7-b9c88e5fae1f\",\"owner\":\"2da3749b-c21c-3c00-a839-6f77f35bce80\",\"type\":\"biplane\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":392.5,\"y\":-59.9,\"z\":8.5,\"yaw\":0.0,\"fuel\":0.0,\"health\":100.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\"},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"riding\":false,\"id\":\"bb691d95-29a9-4b3d-a4b7-b9c88e5fae1f\",\"inside\":false,\"playerY\":-60.0,\"inventory\":[],\"playerZ\":2.5}",
+    "PROBE_BODY [{\"name\":\"b_body_hitbox_13\",\"id\":703},{\"name\":\"b_body_hitbox_8\",\"id\":693},{\"name\":\"b_body_hitbox_1\",\"id\":679},{\"name\":\"b_body_hitbox_5\",\"id\":687},{\"name\":\"b_body_hitbox_12\",\"id\":701},{\"name\":\"b_body_hitbox_7\",\"id\":691},{\"name\":\"b_body_hitbox_11\",\"id\":699},{\"name\":\"b_body_hitbox_9\",\"id\":695},{\"name\":\"b_body_hitbox_4\",\"id\":685},{\"name\":\"b_body_hitbox_2\",\"id\":681},{\"name\":\"b_body_hitbox_10\",\"id\":697},{\"name\":\"b_body_hitbox_0\",\"id\":677},{\"name\":\"b_body_hitbox_3\",\"id\":683},{\"name\":\"b_body_hitbox_6\",\"id\":689}]",
+    "[沉浸式飞机] 已组装飞艇。",
+    " [!] New BetterModel release found: 3.7.1\n [!] New BetterModel snapshot found: 3.7.0-SNAPSHOT-547",
+    "PROBE seeded airship",
+    "PROBE_STATE {\"plane\":{\"id\":\"1f875584-0b2f-483e-9f5c-59c0b5137a6f\",\"owner\":\"2da3749b-c21c-3c00-a839-6f77f35bce80\",\"type\":\"airship\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":424.5,\"y\":-59.9,\"z\":8.5,\"yaw\":0.0,\"fuel\":0.0,\"health\":160.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\"},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"riding\":false,\"id\":\"1f875584-0b2f-483e-9f5c-59c0b5137a6f\",\"inside\":false,\"playerY\":-60.0,\"inventory\":[],\"playerZ\":2.5}",
+    "PROBE_BODY [{\"name\":\"b_body_hitbox_0\",\"id\":790}]",
+    "[沉浸式飞机] 已组装货运飞船。",
+    "PROBE seeded cargo_airship",
+    "PROBE_STATE {\"plane\":{\"id\":\"54e114ed-2a91-45c9-89bb-d7005d0234af\",\"owner\":\"2da3749b-c21c-3c00-a839-6f77f35bce80\",\"type\":\"cargo_airship\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":456.5,\"y\":-59.9,\"z\":8.5,\"yaw\":0.0,\"fuel\":0.0,\"health\":220.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\"},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"riding\":false,\"id\":\"54e114ed-2a91-45c9-89bb-d7005d0234af\",\"inside\":false,\"playerY\":-60.0,\"inventory\":[],\"playerZ\":2.5}",
+    "PROBE_BODY [{\"name\":\"b_body_hitbox_0\",\"id\":863}]",
+    "[沉浸式飞机] 已组装固定旋翼机。",
+    "PROBE seeded gyrodyne",
+    "PROBE_STATE {\"plane\":{\"id\":\"57c6d730-0de0-4567-afe6-efc4b1dc731c\",\"owner\":\"2da3749b-c21c-3c00-a839-6f77f35bce80\",\"type\":\"gyrodyne\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":488.5,\"y\":-59.9,\"z\":8.5,\"yaw\":0.0,\"fuel\":0.0,\"health\":80.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\"},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"riding\":false,\"id\":\"57c6d730-0de0-4567-afe6-efc4b1dc731c\",\"inside\":false,\"playerY\":-60.0,\"inventory\":[],\"playerZ\":2.5}",
+    "PROBE_BODY [{\"name\":\"b_body_hitbox_7\",\"id\":931},{\"name\":\"b_body_hitbox_2\",\"id\":921},{\"name\":\"b_body_hitbox_1\",\"id\":919},{\"name\":\"b_body_hitbox_3\",\"id\":923},{\"name\":\"b_body_hitbox_4\",\"id\":925},{\"name\":\"b_body_hitbox_0\",\"id\":917},{\"name\":\"b_body_hitbox_5\",\"id\":927},{\"name\":\"b_body_hitbox_6\",\"id\":929}]",
+    "[沉浸式飞机] 已组装四轴飞行器。",
+    "PROBE seeded quadrocopter",
+    "PROBE_STATE {\"plane\":{\"id\":\"3b1edcd7-98d1-4222-ad69-5530a5e9b26d\",\"owner\":\"2da3749b-c21c-3c00-a839-6f77f35bce80\",\"type\":\"quadrocopter\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":520.5,\"y\":-59.9,\"z\":8.5,\"yaw\":0.0,\"fuel\":0.0,\"health\":90.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\"},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"riding\":false,\"id\":\"3b1edcd7-98d1-4222-ad69-5530a5e9b26d\",\"inside\":false,\"playerY\":-60.0,\"inventory\":[],\"playerZ\":2.5}",
+    "PROBE_BODY [{\"name\":\"b_body_hitbox_0\",\"id\":986}]",
+    "[沉浸式飞机] 已组装竹制浮筒飞机。",
+    "PROBE seeded bamboo_hopper",
+    "PROBE_STATE {\"plane\":{\"id\":\"91787ab5-2a11-40d1-9136-a9d49adac7cb\",\"owner\":\"2da3749b-c21c-3c00-a839-6f77f35bce80\",\"type\":\"bamboo_hopper\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":552.5,\"y\":-59.9,\"z\":8.5,\"yaw\":0.0,\"fuel\":0.0,\"health\":160.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\"},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"riding\":false,\"id\":\"91787ab5-2a11-40d1-9136-a9d49adac7cb\",\"inside\":false,\"playerY\":-60.0,\"inventory\":[],\"playerZ\":2.5}",
+    "PROBE_BODY [{\"name\":\"b_body_hitbox_0\",\"id\":1070},{\"name\":\"b_body_hitbox_3\",\"id\":1076},{\"name\":\"b_body_hitbox_23\",\"id\":1116},{\"name\":\"b_body_hitbox_15\",\"id\":1100},{\"name\":\"b_body_hitbox_21\",\"id\":1112},{\"name\":\"b_body_hitbox_22\",\"id\":1114},{\"name\":\"b_body_hitbox_16\",\"id\":1102},{\"name\":\"b_body_hitbox_8\",\"id\":1086},{\"name\":\"b_body_hitbox_17\",\"id\":1104},{\"name\":\"b_body_hitbox_14\",\"id\":1098},{\"name\":\"b_body_hitbox_7\",\"id\":1084},{\"name\":\"b_body_hitbox_9\",\"id\":1088},{\"name\":\"b_body_hitbox_13\",\"id\":1096},{\"name\":\"b_body_hitbox_12\",\"id\":1094},{\"name\":\"b_body_hitbox_25\",\"id\":1120},{\"name\":\"b_body_hitbox_6\",\"id\":1082},{\"name\":\"b_body_hitbox_18\",\"id\":1106},{\"name\":\"b_body_hitbox_11\",\"id\":1092},{\"name\":\"b_body_hitbox_2\",\"id\":1074},{\"name\":\"b_body_hitbox_4\",\"id\":1078},{\"name\":\"b_body_hitbox_26\",\"id\":1122},{\"name\":\"b_body_hitbox_24\",\"id\":1118},{\"name\":\"b_body_hitbox_19\",\"id\":1108},{\"name\":\"b_body_hitbox_5\",\"id\":1080},{\"name\":\"b_body_hitbox_1\",\"id\":1072},{\"name\":\"b_body_hitbox_10\",\"id\":1090},{\"name\":\"b_body_hitbox_20\",\"id\":1110}]",
+    "[沉浸式飞机] 已组装战斗飞艇。",
+    "PROBE seeded warship",
+    "PROBE_STATE {\"plane\":{\"id\":\"953be3fd-9930-4115-b12c-aeed7566ef4a\",\"owner\":\"2da3749b-c21c-3c00-a839-6f77f35bce80\",\"type\":\"warship\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":584.5,\"y\":-59.9,\"z\":8.5,\"yaw\":0.0,\"fuel\":0.0,\"health\":400.0,\"locked\":true,\"trusted\":[],\"upgrades\":{},\"cargo\":[],\"dye\":\"white\",\"banner\":\"\"},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"riding\":false,\"id\":\"953be3fd-9930-4115-b12c-aeed7566ef4a\",\"inside\":false,\"playerY\":-60.0,\"inventory\":[],\"playerZ\":2.5}",
+    "PROBE_BODY [{\"name\":\"b_body_hitbox_0\",\"id\":1253}]",
+    "PROBE_BODY [{\"name\":\"b_body_hitbox_13\",\"id\":1320},{\"name\":\"b_body_hitbox_7\",\"id\":1308},{\"name\":\"b_body_hitbox_5\",\"id\":1304},{\"name\":\"b_body_hitbox_4\",\"id\":1302},{\"name\":\"b_body_hitbox_3\",\"id\":1300},{\"name\":\"b_body_hitbox_6\",\"id\":1306},{\"name\":\"b_body_hitbox_2\",\"id\":1298},{\"name\":\"b_body_hitbox_1\",\"id\":1296},{\"name\":\"b_body_hitbox_0\",\"id\":1294},{\"name\":\"b_body_hitbox_12\",\"id\":1318},{\"name\":\"b_body_hitbox_9\",\"id\":1312},{\"name\":\"b_body_hitbox_10\",\"id\":1314},{\"name\":\"b_body_hitbox_8\",\"id\":1310},{\"name\":\"b_body_hitbox_11\",\"id\":1316}]",
+    "[沉浸式飞机] W/S 调整油门，A/D 转向，鼠标控制方向，空格爬升，低头下降；Shift 下机；空手右键打开界面；/aircraft boost 使用烟花助推。",
+    "PROBE_STATE {\"plane\":{\"id\":\"70e34968-9bea-4167-8088-8c24b85eeb36\",\"owner\":\"2da3749b-c21c-3c00-a839-6f77f35bce80\",\"type\":\"biplane\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":40.5,\"y\":-59.9,\"z\":8.5,\"yaw\":0.0,\"fuel\":151.27934000000002,\"health\":100.0,\"locked\":true,\"trusted\":[],\"upgrades\":{\"heavy_crossbow\":1},\"cargo\":[\"\"],\"dye\":\"white\",\"banner\":\"\"},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"riding\":true,\"id\":\"70e34968-9bea-4167-8088-8c24b85eeb36\",\"inside\":true,\"playerY\":-60.00000152587891,\"inventory\":[],\"playerZ\":7.900000095367432}",
+    "PROBE item",
+    "[沉浸式飞机] 已添加燃料。",
+    "PROBE_STATE {\"plane\":{\"id\":\"70e34968-9bea-4167-8088-8c24b85eeb36\",\"owner\":\"2da3749b-c21c-3c00-a839-6f77f35bce80\",\"type\":\"biplane\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":40.5,\"y\":-59.9,\"z\":8.5,\"yaw\":0.0,\"fuel\":311.27934000000005,\"health\":100.0,\"locked\":true,\"trusted\":[],\"upgrades\":{\"heavy_crossbow\":1},\"cargo\":[\"\"],\"dye\":\"white\",\"banner\":\"\"},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"riding\":true,\"id\":\"70e34968-9bea-4167-8088-8c24b85eeb36\",\"inside\":true,\"playerY\":-60.00000152587891,\"inventory\":[{\"custom\":\"\",\"type\":\"COAL\",\"slot\":9,\"count\":3}],\"playerZ\":7.900000095367432}",
+    "[沉浸式飞机] 发动机已启动。",
+    "PROBE_STATE {\"plane\":{\"id\":\"70e34968-9bea-4167-8088-8c24b85eeb36\",\"owner\":\"2da3749b-c21c-3c00-a839-6f77f35bce80\",\"type\":\"biplane\",\"status\":\"ACTIVE\",\"world\":\"aircraft-flat\",\"x\":40.5,\"y\":-55.5702256827498,\"z\":20.26000000000001,\"yaw\":0.0,\"fuel\":307.0803399999995,\"health\":100.0,\"locked\":true,\"trusted\":[],\"upgrades\":{\"heavy_crossbow\":1},\"cargo\":[\"\"],\"dye\":\"white\",\"banner\":\"\"},\"models\":[\"ca_cargo_airship\",\"ca_bamboo_hopper\",\"ca_warship\",\"ca_airship\",\"ca_quadrocopter\",\"ca_biplane\",\"ca_gyrodyne\"],\"riding\":true,\"id\":\"70e34968-9bea-4167-8088-8c24b85eeb36\",\"inside\":true,\"playerY\":-55.356057739257814,\"inventory\":[{\"custom\":\"\",\"type\":\"COAL\",\"slot\":9,\"count\":3}],\"playerZ\":20.139999389648438}",
+    "[沉浸式飞机] 配置与语言已重载；已放置飞机保留当前机型参数，回收再放置后更新。"
+  ],
+  "menus": [
+    {
+      "title": "燃料槽",
+      "component": {
+        "italic": 0,
+        "extra": [
+          {
+            "color": "white",
+            "font": "cloudaircraft:gui",
+            "text": ""
+          },
+          {
+            "color": "black",
+            "text": "燃料槽"
+          }
+        ],
+        "text": ""
+      }
+    },
+    {
+      "title": "燃料槽",
+      "component": {
+        "italic": 0,
+        "extra": [
+          {
+            "color": "white",
+            "font": "cloudaircraft:gui",
+            "text": ""
+          },
+          {
+            "color": "black",
+            "text": "燃料槽"
+          }
+        ],
+        "text": ""
+      }
+    }
+  ]
+}

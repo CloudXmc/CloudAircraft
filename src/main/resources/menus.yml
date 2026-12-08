@@ -1,0 +1,393 @@
+# 原模组背包贴图的字体背景；关闭时设为空字符串。
+gui-prefix: <white><font:cloudaircraft:gui></font></white><black>
+# 本项对应 titles；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+titles:
+  # 本项对应 hangar；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  hangar: 沉浸式飞机
+  # 本项对应 catalog；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  catalog: 合成
+  # 本项对应 help；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  help: 操作说明
+  # 本项对应 manage；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  manage: <name>
+  # 货仓堆叠槽数，整数 0–54。
+  cargo: 物品栏
+  # 本项对应 upgrades；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  upgrades: 升级槽
+  # 支持的武器挂载数量，整数 0–6。
+  weapons: 武器槽
+  # 本项对应 confirm-pack；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  confirm-pack: 回收飞机
+  # 基础燃料容量，范围 1–100000。
+  fuel: 燃料槽
+  # 本项对应 dye；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  dye: 染料槽
+  # 座位数，整数 1–6；改动后须同步模型座位骨骼。
+  seats: 座位
+  # 本项对应 recipe；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  recipe: 合成
+# 本项对应 states；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+states:
+  # 本项对应 locked；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  locked: 已锁定
+  # 本项对应 public；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  public: 允许登机
+  # 本项对应 ACTIVE；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  ACTIVE: 已放置
+  # 本项对应 ITEM；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  ITEM: 已回收
+  # 本项对应 DESTROYED；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  DESTROYED: 已损毁
+# 本项对应 buttons；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+buttons:
+  # 本项对应 filler；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  filler:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: ' '
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - ' '
+  # 本项对应 hangar-info；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  hangar-info:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 沉浸式飞机
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 飞机：<count>
+  # 本项对应 catalog；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  catalog:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 合成
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 查看飞机与部件
+  # 本项对应 help；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  help:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 操作说明
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 查看驾驶操作
+  # 本项对应 recipe-help；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  recipe-help:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 合成配方
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 飞机、部件沿用原模组配方。
+    - 货运飞船使用零件配方，避免吞掉已保存飞机。
+    - 配方可在 CraftEngine 浏览器中查看。
+  # 本项对应 status；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  status:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: <name>
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 燃料：<fuel>
+    - 耐久：<hp>
+    - <lock>
+    - <world>  <x>, <z>
+  # 本项对应 engine；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  engine:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 发动机
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 启动 / 关闭发动机
+  # 基础燃料容量，范围 1–100000。
+  fuel:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 燃料槽
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 燃料：<fuel>
+    - 点击选择燃料
+  # 货仓堆叠槽数，整数 0–54。
+  cargo:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 物品栏
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 查看机载物品栏
+  # 本项对应 upgrades；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  upgrades:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 升级槽
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 安装飞机升级
+  # 本项对应 board；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  board:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 座位
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 登上空闲座位
+  # 本项对应 lock；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  lock:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 锁定
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - <lock>
+    - 切换其他玩家登机权限
+  # 本项对应 repair；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  repair:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 修复
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 使用背包中的铁锭维修
+  # 本项对应 pack；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  pack:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 回收飞机
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 保存燃料、装备和物品栏
+  # 支持的武器挂载数量，整数 0–6。
+  weapons:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 武器槽
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 安装武器后可使用
+  # 本项对应 dye；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  dye:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 染料槽
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 更改飞机颜色
+  # 本项对应 trust；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  trust:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 乘客
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 使用 /aircraft trust <飞机UUID> <玩家>
+    - 将玩家加入信任名单
+  # 本项对应 empty-cargo；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  empty-cargo:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 空槽
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 点击背包物品存入
+  # 本项对应 cargo-info；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cargo-info:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 物品栏
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 点击物品取出，点击背包物品存入
+    - 存取前请降落停稳
+  # 本项对应 upgrade；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  upgrade:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: <upgrade>
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 等级：<level>
+    - <effect>
+    - 点击安装背包中的对应部件
+    - 左键安装，右键拆卸返还
+  # 本项对应 crossbow；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  crossbow:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 重弩
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 重型弩，具有强大的冲击力，需要箭矢。
+  # 本项对应 cannon；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cannon:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 旋转炮
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 使用火药作为弹药的速射炮。
+  # 本项对应 bomb；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  bomb:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 炸弹舱
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 投掷 TNT 炸药，不会摧毁方块，但会造成大量伤害。
+  # 本项对应 confirm；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  confirm:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 回收
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 需要停稳且全部乘客下机
+  # 本项对应 cancel；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cancel:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 取消
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore: []
+  # 本项对应 previous；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  previous:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 上一页
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore: []
+  # 本项对应 next；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  next:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 下一页
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore: []
+  # 本项对应 back；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  back:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 返回
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore: []
+  # 本项对应 close；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  close:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 关闭
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore: []
+  # 本项对应 fuel-help；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  fuel-help:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 燃料槽
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 点击背包中的燃料添加
+    - 每次添加一个
+  # 本项对应 dye-help；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  dye-help:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 染料槽
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 点击背包中的染料使用
+  # 本项对应 controls；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  controls:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 操作说明
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - W/S：增加 / 减少油门
+    - A/D：转向；鼠标：控制方向
+    - 空格：爬升；低头：下降
+    - Shift：下机
+    - 空手右键：打开飞机界面
+    - 手持箭 / 火药 / TNT 右键：使用对应武器
+  # 本项对应 booster；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  booster:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 助推火箭槽
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 消耗背包中一枚烟花火箭
+    - 提供 5 秒助推
+  # 本项对应 banner；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  banner:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 旗帜槽
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 手持旗帜后点击安装
+    - 再次安装时返还原旗帜
+  # 本项对应 recover；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  recover:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 取回残骸
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 取回货仓、已安装部件与旗帜
+    - 损毁飞机不能重新放置
+  # 本项对应 seat；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  seat:
+    # 沿用 Immersive Aircraft 简体中文翻译。
+    name: 座位 <seat>
+    # 沿用原模组简介或操作说明；MiniMessage 文本列表。
+    lore:
+    - 点击切换到此座位
+    - 座位 1 为驾驶位
+# 本项对应 plane-lore；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+plane-lore:
+- <state>
+- 燃料：<fuel>  耐久：<hp>
+- <world>  <x>, <z>
+- 点击查看飞机
+# 本项对应 catalog-lore；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+catalog-lore:
+- <name>
+- 座位：<seats>
+- 点击查看配方
+# 本项对应 upgrade-names；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+upgrade-names:
+  # 本项对应 enhanced_propeller；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  enhanced_propeller: 增强型螺旋桨
+  # 本项对应 eco_engine；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  eco_engine: 经济型发动机
+  # 本项对应 nether_engine；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  nether_engine: 下界发动机
+  # 本项对应 steel_boiler；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  steel_boiler: 钢制锅炉
+  # 本项对应 industrial_gears；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  industrial_gears: 工业齿轮
+  # 本项对应 sturdy_pipes；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  sturdy_pipes: 加固管道
+  # 本项对应 gyroscope；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  gyroscope: 陀螺仪
+  # 本项对应 gyroscope_hud；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  gyroscope_hud: 电子陀螺仪
+  # 本项对应 gyroscope_dials；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  gyroscope_dials: 高级陀螺仪
+  # 本项对应 hull_reinforcement；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  hull_reinforcement: 机身加固板
+  # 本项对应 improved_landing_gear；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  improved_landing_gear: 改良起落架
+  # 本项对应 heavy_crossbow；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  heavy_crossbow: 重弩
+  # 本项对应 rotary_cannon；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  rotary_cannon: 旋转炮
+  # 本项对应 bomb_bay；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  bomb_bay: 炸弹舱
+# 本项对应 upgrade-effects；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+upgrade-effects:
+  # 本项对应 enhanced_propeller；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  enhanced_propeller: 提高加速度，每级 12%
+  # 本项对应 eco_engine；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  eco_engine: 降低燃料消耗
+  # 本项对应 nether_engine；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  nether_engine: 提高最大速度，每级 12%
+  # 本项对应 steel_boiler；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  steel_boiler: 增加燃料容量，每级 30%
+  # 本项对应 industrial_gears；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  industrial_gears: 提高加速度，每级 12%
+  # 本项对应 sturdy_pipes；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  sturdy_pipes: 降低燃料消耗
+  # 本项对应 gyroscope；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  gyroscope: 限制俯仰变化速度，提高飞行稳定性
+  # 本项对应 gyroscope_hud；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  gyroscope_hud: 电子仪表盘
+  # 本项对应 gyroscope_dials；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  gyroscope_dials: 机械仪表盘
+  # 本项对应 hull_reinforcement；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  hull_reinforcement: 提高机体抗伤害能力
+  # 本项对应 improved_landing_gear；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  improved_landing_gear: 降低碰撞损伤
+  # 本项对应 heavy_crossbow；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  heavy_crossbow: 重型弩，具有强大的冲击力，需要箭矢。
+  # 本项对应 rotary_cannon；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  rotary_cannon: 使用火药作为弹药的速射炮。
+  # 本项对应 bomb_bay；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  bomb_bay: 投掷 TNT 炸药，不会摧毁方块，但会造成大量伤害。
+# 本项对应 ammo；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+ammo:
+  # 本项对应 ARROW；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  ARROW: 箭
+  # 本项对应 GUNPOWDER；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  GUNPOWDER: 火药
+  # 本项对应 TNT；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  TNT: TNT
+
+# 配方预览中，标签原料表示可用同类材料替换；MiniMessage 文本。
+ingredient-tag: "<gray>可用同类材料替换</gray>"
