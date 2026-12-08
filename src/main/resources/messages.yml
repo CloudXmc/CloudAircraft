@@ -1,0 +1,192 @@
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+prefix: <gray>[沉浸式飞机] </gray>
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+enabled: CloudAircraft 已启用，飞机数据正在异步恢复。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+dependency-missing: 缺少依赖 <dependency>，请安装后重新启动。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+storage-fatal: 飞机数据库加载失败，已停止飞机操作；请检查损坏数据文件与服务器日志。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+storage-error: <red>数据保存失败，操作未完成，请检查磁盘与日志。</red>
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+not-ready: 飞机数据仍在加载或系统已停止。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+no-permission: 你没有执行此操作的权限。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+player-only: 此操作只能由玩家执行。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+location-blocked: '@immersive_aircraft.tooltip.no_space'
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+model-missing: 飞机模型尚未加载：<model>。请检查 BetterModel。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+limit: 已达到飞机数量上限。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+token-used: 这架飞机已被放置、损毁或不属于你。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+busy: 飞机正在处理另一项操作，请稍候。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+changed: 物品或位置已改变，请重试。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+placed: 已组装<name>。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+model-load-error: 飞机模型加载失败：
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+not-active: 这架飞机当前未放置。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+too-far: 请靠近飞机后操作。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+not-owner: 只有机主可以执行此操作。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+locked: 飞机已上锁，你不在信任名单中。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+already-riding: 你已乘坐其他载具。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+seats-full: 没有可用座位。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+seat-not-ready: 座位尚未就绪，请稍后重试。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+controls: '双翼机/竹制跳跃机：空格加油门，Shift 减油门，W 压机头，S 拉机头，A/D 转向；/aircraft leave 下机。'
+# 原版固定翼键位；R 为客户端模组专用按键，纯服务端由已有指令提供下机入口。
+controls-fixed: '空格加油门，Shift 减油门/刹车，W 压机头，S 拉机头，A/D 转向；/aircraft manage 打开机载界面，/aircraft leave 下机。'
+# 原版飞艇/四旋翼键位；飞艇自动启动，四旋翼随头部朝向，A/D 横移。
+controls-rotor: '发动机自动启动；W/S 前后，空格/Shift 上下，A/D 转向（四旋翼为横移）；/aircraft manage 打开界面，/aircraft leave 下机。'
+# 原版旋翼机靠 W 蹬踏蓄力，且食物等级须大于 5；不是无条件无限动力。
+controls-gyro: '按住 W 蹬踏蓄力，食物等级须大于 5；空格/Shift 上下，A/D 转向；/aircraft manage 打开界面，/aircraft leave 下机。'
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+pilot-only: 此操作仅限驾驶员或机主。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+no-fuel: '@immersive_aircraft.fuel.none'
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+engine-on: 发动机已启动。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+engine-off: 发动机已关闭。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+land-empty: 请先停稳并让全部乘客下机。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+land-first: 请先降落停稳。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+inventory-full: 背包空间不足。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+item-missing: CraftEngine 飞机资源尚未加载。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+packed: 飞机已回收，燃料、升级和货仓保留。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+invalid-fuel: 请选择背包中的煤、木炭等原版燃料。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+fuel-full: 燃料已满。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+refueled: '已添加燃料：<fuel> / <capacity>。'
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+upgrade-max: 已达到该升级的上限。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+weapon-unsupported: 该机型没有武器挂载点。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+missing-component: 需要升级部件：<name>。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+upgraded: 已安装飞机升级。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+health-full: 飞机耐久已满。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+repair-cost: 维修需要铁锭。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+repaired: 已修复！
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+lock-on: 飞机已上锁。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+lock-off: 飞机已向其他玩家开放。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+trust-full: 信任名单最多 32 人。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+trust-changed: 信任名单已更新。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+invalid-dye: 请选择背包中的染料。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+dyed: 已更改飞机颜色。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+cargo-full: 货仓已满。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+cargo-deposited: 已存入货仓。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+cargo-withdrawn: 已从货仓取出。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+combat-disabled: 机载武器已禁用或你没有使用权限。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+board-first: 请先登机。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+weapon-missing: 飞机尚未安装该武器。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+no-ammo: '@immersive_aircraft.out_of_ammo'
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+craft-single: 飞机请逐个左键合成，不能批量或快捷合成。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+craft-packed: 不能把已有身份的飞机用作合成材料，请使用零件配方。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+reloaded: 配置与语言已重载；已放置飞机保留当前机型参数，回收再放置后更新。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+config-error: 配置存在错误，请检查日志和 YAML 格式。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+give-usage: /aircraft give <在线玩家> <物品标识>
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+player-offline: 玩家不在线。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+received: 已获得飞机或部件。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+select-plane: 请从飞机列表选择，或在指令后填写完整飞机 UUID。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+fire-usage: /aircraft fire [飞机UUID] <heavy_crossbow|rotary_cannon|bomb_bay>
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+trust-usage: /aircraft trust 或 untrust [飞机UUID] <在线玩家>
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+usage: /aircraft menu | catalog | manage | engine | cargo | fuel | upgrade | pack | seat | boost | banner | recover | trust
+  | fire | leave
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+hud: <white><name>  <speed> km/h  油门 <throttle>%  燃料 <fuel>  耐久 <hp></white>
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+hud-advanced: <white><name>  <speed> km/h  高度 <altitude>  航向 <heading>°  油量 <percentage>%  耐久 <hp></white>
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+upgrade-slots-full: 飞机的升级槽已满，请先拆下其他升级。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+weapon-slots-full: 飞机的武器槽已满，请先拆下其他武器。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+removed-upgrade: 已拆下升级部件并返还。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+upgrade-absent: 飞机没有安装这个部件。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+booster-unsupported: 该机型没有助推器槽。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+booster-empty: 助推需要背包中的烟花火箭。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+boosted: 已消耗一枚烟花火箭，助推持续 5 秒。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+banner-unsupported: 该机型没有旗帜槽。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+invalid-banner: 请手持一面旗帜。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+banner-set: 已安装旗帜；旧旗帜已返还。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+seat-switched: 已切换到座位 <seat>。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+seat-usage: /aircraft seat [飞机UUID] <1–6>；1 为驾驶位。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+booster-usage: /aircraft boost [飞机UUID]；消耗背包中一枚烟花火箭。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+destroyed: 飞机已损毁，货仓可在飞机菜单中领取。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+recovered: 已取回损毁飞机中的物品。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+recover-usage: 损毁后点击飞机列表中的飞机领取货仓和已安装部件。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+config-load-error: 配置加载失败，请检查配置文件后重新启动 CloudAircraft。
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+store-corrupt: 飞机数据文件损坏，保留原文件并拒绝自动覆盖：
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+store-write-error: 飞机数据写入失败：
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+hud-basic: '<white><name>  <speed> km/h  油门 <throttle>%  <engine>  燃料 <fuel></white>'
+# 界面/消息配置；文本支持 MiniMessage，@ 开头读取原模组语言键，<变量> 由插件替换。
+hud-dials: <white><name>  速度 <speed>  油门 <throttle>%  油量 <fuel>  耐久 <hp></white>
+
+# 放入的材料不匹配对应槽位；纯文本，无取值范围。
+invalid-slot: '<red>这种物品不能放入该槽位。</red>'
+# 异种物品交换采用两步以保证离线事务可回退；纯文本。
+slot-occupied: '<yellow>请先取出槽内物品，再放入新物品。</yellow>'

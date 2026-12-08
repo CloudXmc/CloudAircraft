@@ -1,0 +1,707 @@
+# 本项对应 recipes；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+recipes:
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:airship:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - SSS
+    - SSS
+    - HHE
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 S；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      S:
+      - cloudaircraft:sail
+      # 本项对应 H；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      H:
+      - cloudaircraft:hull
+      # 本项对应 E；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      E:
+      - cloudaircraft:engine
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:airship
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:bamboo_hopper:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - PHP
+    - BEB
+    - BBB
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 B；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      B:
+      - minecraft:bamboo_block
+      # 本项对应 H；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      H:
+      - cloudaircraft:hull
+      # 本项对应 E；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      E:
+      - cloudaircraft:engine
+      # 本项对应 P；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      P:
+      - cloudaircraft:biplane
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:bamboo_hopper
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:biplane:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - ' H '
+    - HEP
+    - ' H '
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 H；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      H:
+      - cloudaircraft:hull
+      # 本项对应 E；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      E:
+      - cloudaircraft:engine
+      # 本项对应 P；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      P:
+      - cloudaircraft:propeller
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:biplane
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:boiler:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - CCC
+    - C C
+    - CFC
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 C；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      C:
+      - minecraft:copper_ingot
+      # 本项对应 F；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      F:
+      - minecraft:furnace
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:boiler
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:bomb_bay:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - ITI
+    - I I
+    - '   '
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 T；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      T:
+      - minecraft:tnt
+      # 本项对应 I；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      I:
+      - minecraft:iron_ingot
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:bomb_bay
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:cargo_airship:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - CSC
+    - CHC
+    - ' E '
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 C；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      C:
+      - minecraft:chest
+      # 本项对应 S；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      S:
+      - cloudaircraft:sail
+      # 本项对应 H；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      H:
+      - cloudaircraft:hull
+      # 本项对应 E；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      E:
+      - cloudaircraft:engine
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:cargo_airship
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:eco_engine:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - CNC
+    - NEN
+    - RRR
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 C；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      C:
+      - minecraft:slime_ball
+      # 本项对应 R；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      R:
+      - minecraft:brick
+      # 本项对应 N；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      N:
+      - minecraft:gold_ingot
+      # 本项对应 E；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      E:
+      - cloudaircraft:engine
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:eco_engine
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:engine:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - ' C '
+    - PFP
+    - CIC
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 F；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      F:
+      - minecraft:blast_furnace
+      # 本项对应 C；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      C:
+      - minecraft:cobblestone
+      # 本项对应 I；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      I:
+      - cloudaircraft:boiler
+      # 本项对应 P；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      P:
+      - minecraft:piston
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:engine
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:enhanced_propeller:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - 'CC '
+    - ' P '
+    - ' CC'
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 C；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      C:
+      - minecraft:copper_ingot
+      # 本项对应 P；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      P:
+      - cloudaircraft:propeller
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:enhanced_propeller
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:gyrodyne:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - ' S '
+    - HPH
+    - ' S '
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 S；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      S:
+      - cloudaircraft:sail
+      # 本项对应 H；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      H:
+      - cloudaircraft:hull
+      # 本项对应 P；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      P:
+      - cloudaircraft:propeller
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:gyrodyne
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:gyroscope:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - RCR
+    - '   '
+    - '   '
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 C；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      C:
+      - minecraft:compass
+      # 本项对应 R；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      R:
+      - minecraft:comparator
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:gyroscope
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:gyroscope_dials:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - CCC
+    - SGV
+    - '   '
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 S；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      S:
+      - minecraft:note_block
+      # 本项对应 G；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      G:
+      - cloudaircraft:gyroscope
+      # 本项对应 C；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      C:
+      - minecraft:clock
+      # 本项对应 V；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      V:
+      - minecraft:lever
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:gyroscope_dials
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:gyroscope_hud:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - NPN
+    - ILI
+    - SGV
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 S；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      S:
+      - minecraft:note_block
+      # 本项对应 G；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      G:
+      - cloudaircraft:gyroscope
+      # 本项对应 I；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      I:
+      - minecraft:gold_ingot
+      # 本项对应 L；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      L:
+      - minecraft:redstone_lamp
+      # 本项对应 N；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      N:
+      - minecraft:gold_nugget
+      # 本项对应 P；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      P:
+      - minecraft:glass_pane
+      # 本项对应 V；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      V:
+      - minecraft:lever
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:gyroscope_hud
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:heavy_crossbow:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - 'CH '
+    - 'W  '
+    - '   '
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 C；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      C:
+      - minecraft:crossbow
+      # 本项对应 H；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      H:
+      - minecraft:tripwire_hook
+      # 本项对应 W；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      W:
+      - '#minecraft:logs'
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:heavy_crossbow
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:hull:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - LLL
+    - III
+    - LLL
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 L；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      L:
+      - '#minecraft:logs'
+      # 本项对应 I；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      I:
+      - minecraft:iron_ingot
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:hull
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:hull_reinforcement:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - III
+    - HHH
+    - III
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 H；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      H:
+      - cloudaircraft:hull
+      # 本项对应 I；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      I:
+      - minecraft:iron_ingot
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:hull_reinforcement
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:improved_landing_gear:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - ' II'
+    - CCI
+    - 'CC '
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 C；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      C:
+      - minecraft:coal
+      # 本项对应 I；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      I:
+      - minecraft:iron_ingot
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:improved_landing_gear
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:industrial_gears:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - ' II'
+    - CLI
+    - 'CC '
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 C；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      C:
+      - minecraft:copper_ingot
+      # 本项对应 I；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      I:
+      - minecraft:iron_ingot
+      # 本项对应 L；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      L:
+      - minecraft:lever
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:industrial_gears
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:nether_engine:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - CNC
+    - BEB
+    - RRR
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 C；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      C:
+      - minecraft:magma_cream
+      # 本项对应 B；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      B:
+      - minecraft:blaze_rod
+      # 本项对应 R；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      R:
+      - minecraft:nether_brick
+      # 本项对应 N；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      N:
+      - minecraft:netherite_ingot
+      # 本项对应 E；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      E:
+      - cloudaircraft:engine
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:nether_engine
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:propeller:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - 'II '
+    - ' I '
+    - ' II'
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 I；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      I:
+      - minecraft:iron_ingot
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:propeller
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:quadrocopter:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - PBP
+    - BEB
+    - PBP
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 E；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      E:
+      - cloudaircraft:engine
+      # 本项对应 B；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      B:
+      - minecraft:bamboo
+      # 本项对应 P；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      P:
+      - cloudaircraft:propeller
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:quadrocopter
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:rotary_cannon:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - ' D '
+    - ' G '
+    - ' C '
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 D；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      D:
+      - minecraft:dispenser
+      # 本项对应 G；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      G:
+      - cloudaircraft:industrial_gears
+      # 本项对应 C；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      C:
+      - minecraft:copper_ingot
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:rotary_cannon
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:sail:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - CCS
+    - CCS
+    - CCS
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 S；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      S:
+      - minecraft:string
+      # 本项对应 C；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      C:
+      - minecraft:white_carpet
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:sail
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:steel_boiler:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - CCC
+    - CBC
+    - CFC
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 C；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      C:
+      - minecraft:iron_ingot
+      # 本项对应 F；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      F:
+      - minecraft:blast_furnace
+      # 本项对应 B；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      B:
+      - cloudaircraft:boiler
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:steel_boiler
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:sturdy_pipes:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - '  C'
+    - ICI
+    - 'C  '
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 C；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      C:
+      - minecraft:copper_ingot
+      # 本项对应 I；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      I:
+      - minecraft:iron_ingot
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:sturdy_pipes
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:telescope:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - 'T  '
+    - 'C  '
+    - '   '
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 T；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      T:
+      - minecraft:spyglass
+      # 本项对应 C；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      C:
+      - minecraft:copper_ingot
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:telescope
+      # 产物数量，正整数 1–64。
+      count: 1
+  # 本项对应 cloudaircraft；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+  cloudaircraft:warship:
+    # 资源定义类型；配方使用 shaped/shapeless。
+    type: shaped
+    # 有序配方，最多 3 行，每行最多 3 个字符，空格代表空槽。
+    pattern:
+    - SHS
+    - EAE
+    - HGH
+    # 配方原料映射或列表；命名空间替换为 cloudaircraft。
+    ingredients:
+      # 本项对应 S；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      S:
+      - cloudaircraft:sail
+      # 本项对应 H；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      H:
+      - cloudaircraft:hull
+      # 本项对应 E；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      E:
+      - cloudaircraft:engine
+      # 本项对应 G；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      G:
+      - cloudaircraft:industrial_gears
+      # 本项对应 A；文本支持 MiniMessage 和 <变量>，数值按所属分区说明设置。
+      A:
+      - cloudaircraft:cargo_airship
+    # 配方产物定义。
+    result:
+      # 完整命名空间标识。
+      id: cloudaircraft:warship
+      # 产物数量，正整数 1–64。
+      count: 1
